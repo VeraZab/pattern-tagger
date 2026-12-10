@@ -1,0 +1,20 @@
+[project]
+name = "pattern-tagger"
+version = "0.1.0"
+description = "Image → Spoonflower title and 13 tags, with an LLM judge calibrated against human labels"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2",
+    "instructor",
+    "matplotlib",
+    "seaborn",
+    "pandas",
+    "python-dotenv",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

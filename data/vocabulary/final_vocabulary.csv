@@ -1,0 +1,534 @@
+term,category,source
+black,color,spoonflower
+black and white,color,spoonflower
+blue,color,spoonflower
+blue and white,color,other
+bold,color,spoonflower
+bright,color,spoonflower
+brown,color,spoonflower
+champagne,color,other
+chocolate brown,color,other
+cool tone,color,spoonflower
+earth tone,color,spoonflower
+gold,color,other
+grayscale,color,spoonflower
+green,color,spoonflower
+grey,color,spoonflower
+iridescent,color,other
+jewel tone,color,spoonflower
+mocha,color,other
+monochromatic,color,spoonflower
+multicolored,color,spoonflower
+mustard yellow,color,other
+muted,color,spoonflower
+neon,color,spoonflower
+neutral,color,other
+orange,color,spoonflower
+pastel,color,spoonflower
+pink,color,spoonflower
+primary colors,color,other
+purple,color,spoonflower
+red,color,spoonflower
+solid,color,spoonflower
+tonal,color,spoonflower
+variegated,color,other
+vibrant,color,spoonflower
+warm tone,color,spoonflower
+white,color,spoonflower
+yellow,color,spoonflower
+adventurous,mood,other
+airy,mood,other
+bookish,mood,other
+breezy,mood,other
+calm,mood,other
+calming,mood,other
+charming,mood,other
+cheeky,mood,other
+cheerful,mood,other
+chic,mood,other
+colorful,mood,other
+cool,mood,other
+cozy,mood,other
+cute,mood,other
+dark,mood,other
+decorative,mood,other
+dopamine,mood,other
+dramatic,mood,other
+dreamy,mood,other
+elegant,mood,other
+elevated,mood,other
+enchanted,mood,other
+energetic,mood,other
+ethereal,mood,other
+festive,mood,other
+fresh,mood,other
+fun,mood,other
+funky,mood,other
+funny,mood,other
+gentle,mood,other
+girly,mood,other
+glam,mood,other
+glamorous,mood,other
+glamour,mood,other
+groovy,mood,other
+grounded,mood,other
+handmade,mood,other
+happy,mood,other
+haunted,mood,other
+imperfect,mood,other
+innocent,mood,other
+joyful,mood,other
+laid-back,mood,other
+layered,mood,other
+light,mood,other
+lived in,mood,other
+lush,mood,other
+luxe,mood,other
+luxurious,mood,other
+luxury,mood,other
+magical,mood,other
+misty,mood,other
+moody,mood,other
+mysterious,mood,other
+mystical,mood,other
+nostalgic,mood,other
+opulent,mood,other
+peaceful,mood,other
+playful,mood,spoonflower
+polished,mood,other
+pretty,mood,other
+quiet,mood,other
+quirky,mood,other
+refined,mood,other
+relaxed,mood,other
+relaxing,mood,other
+romantic,mood,other
+rugged,mood,other
+serene,mood,other
+silly,mood,other
+simple,mood,other
+soft,mood,other
+soothing,mood,other
+sophisticated,mood,other
+statement,mood,other
+stormy,mood,other
+striking,mood,other
+stylish,mood,other
+subtle,mood,other
+summery,mood,other
+sunbaked,mood,other
+sunlit,mood,other
+sunny,mood,other
+sweet,mood,other
+textured,mood,other
+timeless,mood,spoonflower
+tranquil,mood,other
+trendy,mood,other
+understated,mood,other
+warm,mood,other
+wild,mood,other
+zen,mood,other
+abstract,pattern,spoonflower
+animal print,pattern,spoonflower
+argyle,pattern,spoonflower
+arrows,pattern,spoonflower
+botanical,pattern,spoonflower
+camouflage,pattern,spoonflower
+check,pattern,spoonflower
+checkerboard,pattern,other
+checkered,pattern,spoonflower
+cheetah print,pattern,other
+chevrons,pattern,spoonflower
+chinoiserie,pattern,spoonflower
+cow print,pattern,other
+damask,pattern,spoonflower
+diamonds,pattern,spoonflower
+dots,pattern,spoonflower
+floral,pattern,spoonflower
+frames,pattern,other
+geometric,pattern,spoonflower
+gingham,pattern,spoonflower
+graffiti,pattern,spoonflower
+grid,pattern,other
+herringbone,pattern,spoonflower
+houndstooth,pattern,spoonflower
+landscape,pattern,spoonflower
+leopard print,pattern,other
+paisley,pattern,spoonflower
+patchwork,pattern,spoonflower
+plaid,pattern,spoonflower
+postage stamps,pattern,other
+scalloped,pattern,other
+snake print,pattern,other
+stripes,pattern,spoonflower
+tiger stripes,pattern,other
+tile,pattern,spoonflower
+toile,pattern,spoonflower
+typography,pattern,spoonflower
+wavy,pattern,other
+wiggle,pattern,other
+windowpane check,pattern,other
+zebra print,pattern,other
+zig zag,pattern,spoonflower
+1920s,style,other
+19th century,style,other
+2000s,style,other
+50s,style,other
+60s,style,spoonflower
+70s,style,spoonflower
+80s,style,spoonflower
+90s,style,spoonflower
+african,style,spoonflower
+american craftsman,style,other
+americana,style,other
+anthropomorphic,style,other
+antique,style,other
+apres ski,style,other
+art deco,style,spoonflower
+art nouveau,style,spoonflower
+arts and crafts,style,other
+asian,style,spoonflower
+asian inspired,style,other
+aztec,style,spoonflower
+balletcore,style,other
+baroque,style,other
+bauhaus,style,other
+beachy,style,other
+biophilic,style,other
+block print,style,other
+boho,style,spoonflower
+boho chic,style,other
+bucolic,style,other
+bungalow,style,other
+cabana,style,other
+cabin,style,other
+cabincore,style,other
+california bungalow,style,other
+cartoon,style,other
+castlecore,style,other
+celestial,style,other
+celtic,style,spoonflower
+chateaucore,style,other
+chinese,style,spoonflower
+chintz,style,other
+classic,style,spoonflower
+classy,style,other
+coastal,style,other
+coastal cowgirl,style,other
+coastal granddaughter,style,other
+coastal grandma,style,other
+colonial,style,other
+contemporary,style,other
+conversational,style,other
+coquette,style,other
+cotswolds,style,other
+cottage,style,spoonflower
+cottagecore,style,spoonflower
+country,style,spoonflower
+countryside,style,other
+cowboy,style,other
+cowgirl,style,other
+craftsman,style,other
+dark academia,style,other
+dark feminine,style,other
+denim,style,other
+disco,style,other
+dollhouse,style,other
+dopamine decor,style,other
+early american,style,other
+earthy,style,spoonflower
+eclectic,style,other
+enchanted forest,style,other
+english cottage,style,other
+english country,style,other
+equestrian,style,other
+fairycore,style,other
+fairytale,style,other
+fantasy,style,other
+farmcore,style,other
+farmhouse,style,spoonflower
+farmstead,style,other
+fisherman,style,other
+folk,style,other
+folk art,style,other
+french,style,spoonflower
+french chateau,style,other
+french country,style,other
+french farmhouse,style,other
+french provincial,style,other
+futuristic,style,other
+gentleman,style,other
+geography,style,spoonflower
+goblincore,style,other
+goth,style,other
+gothic,style,spoonflower
+grandmacore,style,other
+grandmillennial,style,other
+granny chic,style,other
+graphic,style,other
+greek,style,other
+greek key,style,other
+hawaiian,style,spoonflower
+heirloom,style,other
+heritage,style,other
+high contrast,style,other
+historic,style,other
+historical,style,spoonflower
+hollywood regency,style,other
+homestead,style,other
+indian,style,spoonflower
+indian block print,style,other
+jacobean,style,other
+japandi,style,other
+japanese,style,spoonflower
+jungle,style,other
+kawaii,style,spoonflower
+kidult,style,other
+kitsch,style,other
+kitschy,style,other
+lake house,style,other
+lodge,style,other
+london,style,spoonflower
+mandala,style,spoonflower
+maritime,style,other
+maximal,style,spoonflower
+maximalist,style,other
+medieval,style,spoonflower
+mediterranean,style,other
+memento mori,style,other
+memphis,style,other
+mexican,style,spoonflower
+mid-century,style,spoonflower
+mid-century modern,style,spoonflower
+midmod,style,other
+military,style,other
+minimal,style,spoonflower
+minimalist,style,spoonflower
+mission style,style,other
+mod,style,other
+modern,style,spoonflower
+modern farmhouse,style,other
+monochrome,style,other
+moroccan,style,spoonflower
+mountain,style,other
+native american,style,spoonflower
+nautical,style,spoonflower
+neo-traditional,style,other
+new farmhouse,style,other
+nordic,style,other
+norwegian,style,other
+novelty,style,spoonflower
+old money,style,other
+organic,style,other
+ornamental,style,other
+ornate,style,other
+outdoorsy,style,other
+paris,style,spoonflower
+parisian,style,other
+pastoral,style,other
+pattern mixing,style,other
+persian,style,spoonflower
+prairie style,style,other
+preppy,style,spoonflower
+primitive,style,other
+provencal,style,other
+ranch,style,other
+regency,style,other
+regencycore,style,other
+renaissance,style,other
+retro,style,spoonflower
+riviera,style,other
+rococo,style,spoonflower
+rustic,style,spoonflower
+safari,style,other
+scandi,style,other
+scandinavian,style,spoonflower
+shabby chic,style,other
+skater,style,other
+southern,style,other
+southwestern,style,spoonflower
+spanish revival,style,other
+steampunk,style,spoonflower
+storybook,style,other
+stylized,style,other
+thrifted,style,other
+tiki,style,other
+toile de jouy,style,other
+traditional,style,spoonflower
+transitional,style,other
+tribal,style,spoonflower
+tropical,style,spoonflower
+turkish,style,spoonflower
+tuscan,style,other
+urban homestead,style,other
+victorian,style,spoonflower
+vintage,style,spoonflower
+wabi-sabi,style,other
+warm minimalism,style,other
+western,style,other
+whimsical,style,spoonflower
+whimsigoth,style,other
+william morris,style,other
+witchy,style,other
+woodland,style,other
+worldly,style,spoonflower
+y2k,style,other
+alcohol ink,technique,other
+artistic,technique,spoonflower
+blurred,technique,other
+brush strokes,technique,spoonflower
+cross stitch,technique,other
+doodle,technique,other
+embroidered,technique,other
+embroidery,technique,other
+faux embroidery,technique,other
+hand drawn,technique,spoonflower
+hand stamped,technique,other
+ikat,technique,spoonflower
+ink,technique,other
+lace,technique,spoonflower
+linen,technique,spoonflower
+linocut,technique,other
+marble,technique,spoonflower
+marbled,technique,other
+marbling,technique,other
+mudcloth,technique,spoonflower
+paint splatter,technique,other
+pour paint,technique,other
+shibori,technique,spoonflower
+sketch,technique,other
+stained glass,technique,spoonflower
+stitched,technique,other
+texture,technique,spoonflower
+tie dye,technique,spoonflower
+watercolor,technique,spoonflower
+woodgrain,technique,spoonflower
+woven,technique,other
+accent wall,use,other
+activewear,use,other
+apartment,use,other
+apparel,use,other
+autumn,use,spoonflower
+baby,use,other
+baby boy,use,spoonflower
+baby girl,use,spoonflower
+baby shower,use,spoonflower
+back to school,use,spoonflower
+bags,use,spoonflower
+bar,use,other
+bathroom,use,spoonflower
+beach house,use,other
+bedroom,use,spoonflower
+birthday,use,spoonflower
+birthday party,use,other
+border,use,spoonflower
+bottom weight,use,spoonflower
+boy,use,other
+bunting,use,spoonflower
+calendar tea towels,use,spoonflower
+camper,use,other
+ceiling,use,other
+chanukah,use,spoonflower
+cheater quilts,use,spoonflower
+child,use,other
+christmas,use,spoonflower
+cinco de mayo,use,spoonflower
+college,use,other
+commercial,use,other
+cookout,use,spoonflower
+costume,use,other
+craft,use,other
+cut and sew,use,spoonflower
+dining room,use,spoonflower
+diwali,use,spoonflower
+dorm room,use,other
+dresses,use,other
+easter,use,spoonflower
+entryway,use,spoonflower
+fall,use,spoonflower
+families,use,other
+father's day,use,spoonflower
+feminine,use,other
+game room,use,other
+gender neutral,use,other
+gift,use,other
+girl,use,other
+graduation,use,spoonflower
+halloween,use,spoonflower
+hallway,use,other
+hannukah,use,spoonflower
+holi,use,spoonflower
+holiday,use,spoonflower
+home,use,other
+home office,use,spoonflower
+horse girl,use,other
+hotel,use,other
+independence day,use,spoonflower
+july 4th,use,spoonflower
+juneteenth,use,spoonflower
+keepsake,use,other
+kids,use,spoonflower
+kids room,use,spoonflower
+kitchen,use,spoonflower
+kwanzaa,use,spoonflower
+laundry room,use,spoonflower
+library,use,other
+living room,use,spoonflower
+lobby,use,other
+lunar new year,use,spoonflower
+man cave,use,other
+masculine,use,other
+men,use,other
+mom,use,other
+mother's day,use,spoonflower
+mudroom,use,other
+new year's,use,spoonflower
+newborn,use,other
+nurse,use,other
+nursery,use,spoonflower
+occasion,use,spoonflower
+office,use,other
+pantry,use,other
+passover,use,spoonflower
+patriotic,use,spoonflower
+pencil pouch,use,spoonflower
+picnic,use,spoonflower
+playroom,use,other
+plushies,use,spoonflower
+poolside,use,other
+powder room,use,other
+projects,use,spoonflower
+quilt,use,spoonflower
+quilt labels,use,spoonflower
+quilting,use,other
+ramadan,use,spoonflower
+ranch house,use,other
+reading nook,use,other
+reading room,use,other
+resort,use,other
+saint patrick's day,use,spoonflower
+seasonal,use,spoonflower
+small room,use,other
+spa,use,other
+sports fans,use,other
+spring,use,spoonflower
+summer,use,spoonflower
+swimwear,use,other
+tea towels,use,spoonflower
+teen,use,other
+thanksgiving,use,spoonflower
+toddler,use,other
+top weight,use,spoonflower
+tween,use,other
+upholstery,use,other
+valentine's day,use,spoonflower
+veterans day,use,spoonflower
+veterinarian,use,other
+walk in closet,use,other
+wedding,use,spoonflower
+wide format,use,spoonflower
+winter,use,spoonflower
+women,use,other
+yacht,use,other
+young adults,use,other
+zipper pouch,use,spoonflower

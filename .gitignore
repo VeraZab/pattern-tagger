@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Secrets
+.env
+
+# Real designs are the artist's own work: keep them out of the repo
+data/benchmark/images/*
+!data/benchmark/images/.gitkeep
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+data/vocabulary/*
+!data/vocabulary/final_vocabulary.csv
+!data/vocabulary/README.md

@@ -78,6 +78,9 @@ PATTERN_NAMES = {
     "textures": "textured blender",
 }
 
+# Blender is a makers' (fabric) word; a textures design for interiors is a textured wallpaper.
+INTERIORS_TEXTURES = ("textured wallpaper", "textures: a low-contrast, tonal surface that reads as one calm texture on the wall")
+
 PATTERN_DESCRIPTIONS = {
     "florals": "florals: flowers and botanicals",
     "geometric": "geometric: shapes and lines",
@@ -161,9 +164,12 @@ def grid() -> list[dict]:
                     occasion = HOLIDAYS[s] if pattern_type == "holiday" else ""
                     if occasion:
                         palette = f"the holiday's own colors, in a {style} take"
+                    name, text = PATTERN_NAMES[pattern_type], PATTERN_DESCRIPTIONS[pattern_type]
+                    if pattern_type == "textures" and audience == "interiors":
+                        name, text = INTERIORS_TEXTURES
                     slots = {
-                        "design_name": PATTERN_NAMES[pattern_type],
-                        "pattern_type_text": PATTERN_DESCRIPTIONS[pattern_type],
+                        "design_name": name,
+                        "pattern_type_text": text,
                         "style_look": STYLE_LOOK[style],
                         "occasion": occasion,
                         "palette": palette,

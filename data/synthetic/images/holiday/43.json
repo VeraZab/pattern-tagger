@@ -1,0 +1,37 @@
+{
+  "slot": 43,
+  "pattern_type": "holiday",
+  "style": "maximal",
+  "audience": "makers",
+  "kind": "motif",
+  "typicality": "typical",
+  "palette": "cherry red, hot pink, blush and cream",
+  "scale": "medium",
+  "occasion": "Valentine's Day",
+  "bestseller_search": "https://www.spoonflower.com/en/shop?sort=bestSelling&on=fabric&viewAs=product&fabric=petal_signature_cotton&q=maximal%20valentine",
+  "motifs": "hearts of every size with roses, lovebirds, ribbons and plain candy hearts",
+  "template_version": "image_v3",
+  "prompt": "You are a senior surface pattern designer working with an expert fabric buyer.\nDesign one bestseller for quilters, sewists and small maker businesses: the most typical, most loved holiday design\nin quilting and sewing fabric right now, with the widest appeal.\n\nThe design:\n- Style: maximal.\n- Look: kitsch, retro and densely packed, like a vintage Valentine card collage with no empty ground.\n- Pattern type: holiday: a seasonal or occasion design.\n- Occasion: Valentine's Day.\n- Kind: motif: recognizable drawn things.\n- Popular motifs in this category's bestsellers right now: hearts of every size with roses, lovebirds, ribbons and plain candy hearts.\n- Colors: cherry red, hot pink, blush and cream.\n- Scale: medium.\n\nThe image is the artwork itself, as a single square tile:\n- a seamless repeat: the left edge continues into the right edge and the top\n  into the bottom, so it tiles in a plain grid with no visible seam;\n- flat artwork filling the whole square, edge to edge: no mockup, no photo of\n  fabric or a room, no folds, shadows, border, frame, text, signature or\n  watermark;\n- an original design, not a copy of any known design, artist, brand or\n  character.\n",
+  "model": "openai/gpt-image-2",
+  "settings": {
+    "image_size": {
+      "width": 1024,
+      "height": 1024
+    },
+    "quality": "medium",
+    "num_images": 1,
+    "output_format": "png"
+  },
+  "same_prompt_as": null,
+  "size": [
+    1024,
+    1024
+  ],
+  "seams": {
+    "left_right": 2.0,
+    "top_bottom": 1.49
+  },
+  "seamless": true,
+  "response": {},
+  "created": "2026-12-13T20:39:55+00:00"
+}

@@ -176,7 +176,11 @@ checked by code in `schema.py`, not graded.
    quality). Against Nano Banana 2 on the same prompts it followed the style
    better (a modern geometric came out modern, not boho), had cleaner seams, and
    is a different model family from the tagger (Gemini), so the test data
-   doesn't share its blind spots. Slower (minutes per image). ← pilot next
+   doesn't share its blind spots. Slower (minutes per image). Also compared
+   with Nano Banana 3 (`google/nano-banana-3`, about $0.06) on 4 prompts: it tiled
+   better, but GPT Image 2 was kept: its designs are truer to the real styles
+   (judged by eye against the bestsellers), and it's also a different family
+   from the tagger. ← pilot next
 7. Pilot on 5 designs: generate them with the chosen model, run the tagger, and
    label the 5 listings with the rubric. Accepted pilot images join the
    synthetic set (`data/synthetic/images/`) as their grid slots. The 5 cover the hard cases: a motif

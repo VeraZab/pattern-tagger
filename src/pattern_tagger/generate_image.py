@@ -46,6 +46,9 @@ ATTEMPTS = Path(__file__).parents[2] / "data" / "synthetic" / "attempts.jsonl"
 ROOT = Path(__file__).parents[2]
 MODELS = {
     "nano-banana-2": ("fal-ai/nano-banana-2", {"aspect_ratio": "1:1", "resolution": "1K", "num_images": 1, "output_format": "png"}),
+    "nano-banana-3": ("google/nano-banana-3", {"aspect_ratio": "1:1", "resolution": "1K", "num_images": 1, "output_format": "png",
+                                               # off: the bestseller lookup is ours and on record, not hidden in the model
+                                               "enable_web_search": False, "enable_image_search": False}),
     "gpt-image-2": ("openai/gpt-image-2", {"image_size": {"width": 1024, "height": 1024}, "quality": "medium",  # high is slower and pricier; not needed for tagging
                                            "num_images": 1, "output_format": "png"}),
 }

@@ -3,7 +3,7 @@
     python -m pattern_tagger.run data/synthetic/images
     python -m pattern_tagger.run data/synthetic/images --prompt tagger_a_v1 --limit 5
 
-Images can sit in one folder per pattern category (data/synthetic/images/florals/...);
+Images can sit in one folder per category, the pattern type (data/synthetic/images/florals/...);
 the folder name becomes the item's category. Images directly in the folder get
 category "uncategorized".
 

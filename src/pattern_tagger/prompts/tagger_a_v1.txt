@@ -9,7 +9,7 @@ and tags: interiors buyers search accent wall and powder room, makers search
 quilt and blender.
 
 Rules for the tags:
-- Every category gets 1 to 5 tags, most relevant first.
+- Every category gets 1 to 5 tags, most relevant first (plain solids: see below).
 - Mix specific and general words. In a category with 2 or more tags, put the
   most specific true word first (unless it is already in the title) and include
   at least one general word too, so the listing reaches both precise and broad
@@ -25,6 +25,10 @@ Rules for the tags:
   blue wavy lines, coastal; navy stripes, nautical.
 - A basic print that makers use to coordinate with others gets `blender` as a
   `use` tag (makers only; wallpaper buyers don't search it).
+- A plain solid (one color, nothing drawn) gets `solid` as a pattern tag, leaves
+  `subject`, `theme` and `technique` empty, and lets color carry the listing: up
+  to 10 color tags, every shade name buyers would search for it (sage,
+  eucalyptus, celadon), then tone, undertone and the broad color.
 - `spoonflower_style` uses only Spoonflower's six broad styles.
 - No word appears in two categories.
 - The fabric is printed. A material or handmade look gets "faux"
@@ -59,7 +63,7 @@ Title, tags and description:
 - Leave color out of the title unless it defines the design (a black and white
   toile, an all-blush floral). Then use the word a buyer would describe it with
   (Blush, Navy), not necessarily one of Spoonflower's broad colors, and put it
-  last.
+  last. In a plain solid the color is the design, so it comes first.
 - The tags add to the title instead of repeating it: no title word is used
   again in a tag.
 - The description is one or two natural sentences, at most 150 characters

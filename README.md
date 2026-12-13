@@ -13,7 +13,7 @@ Mini-Project 1 of the newline AI Accelerator (2026): the original brief
 |---|---|
 | Synthetic DIY repair Q&A | Synthetic pattern images → generated listings |
 | 7 Q&A fields | 7 listing fields |
-| 5 repair categories | 5 pattern categories |
+| 5 repair categories (20% each) | 5 pattern types (20% each) |
 | 6 quality dimensions | 7 listing dimensions |
 | Public benchmark dataset | ~50 of the author's real designs + gold tags |
 
@@ -33,7 +33,7 @@ Defined in `src/pattern_tagger/schema.py`.
 
 ### Tag categories
 
-Every category gets 1 to 5 tags, most relevant first.
+Every category gets 1 to 5 tags, most relevant first. The one exception is a **plain solid** (one color, nothing drawn): pattern says `solid`, subject, theme and technique stay empty, and color gets up to 10 tags, since the color is the design.
 
 | Category | What it holds | Examples |
 |---|---|---|
@@ -41,7 +41,7 @@ Every category gets 1 to 5 tags, most relevant first.
 | `spoonflower_style` | One or more of Spoonflower's six broad styles (fixed list) | minimal, classic, whimsical, maximal, modern, earthy |
 | `theme` | The world the design belongs to or evokes. In abstract designs, what it reminds you of | woodland, nautical, space; desert (terracotta arches), coastal (blue waves) |
 | `style` | The interior, decor or trend look the design suits | grandmillennial, japandi, art deco, cottagecore |
-| `pattern` | Pattern type and layout. Add a scale tag only when the scale is unusually small or large | floral, damask, gingham, toile de jouy; micro mini, oversized |
+| `pattern` | Pattern type and layout. Add a scale tag only when the scale is unusually small or large | floral, damask, gingham, toile de jouy, solid; micro mini, oversized |
 | `mood` | The feeling it gives, specific before general | romantic, nostalgic, playful; cute, pretty |
 | `color` | Designer color names, then tone and undertone, plus at least one of Spoonflower's 11 broad colors (blue, green, pink, black, yellow, white, brown, purple, red, grey, orange) | sage, terracotta, dusty rose; warm, muted; green |
 | `technique` | How the artwork looks made. Material looks get "faux", since the fabric is printed | watercolor, linocut, hand-drawn, faux linen |
@@ -66,7 +66,7 @@ cp .env.example .env   # then add API keys
 
 ```
 data/vocabulary/     tagging vocabulary
-data/synthetic/      generated images, prompts, categories and intended audience
+data/synthetic/      generated images and prompts, each with pattern type, intended style, audience and kind
 data/benchmark/      real designs (images git-ignored) + gold tags
 data/labels/         human pass/fail labels
 data/runs/           listings and judge scores, one folder per run

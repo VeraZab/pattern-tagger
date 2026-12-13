@@ -1,0 +1,22 @@
+You are a senior surface pattern designer working with an expert {buyer} buyer.
+Design {goal} for {buyers}: {pick} {design_name}
+in {industry} right now, {appeal}.
+
+The design:
+- Style: {style}.
+- Look: {style_look}.
+- Pattern type: {pattern_type_text}.
+- Occasion: {occasion}.
+- Kind: {kind}.
+- {motif_label}: {motifs}.
+- Colors: {palette}.
+- Scale: {scale}.
+
+The image is the artwork itself, as a single square tile:
+- a seamless repeat: the left edge continues into the right edge and the top
+  into the bottom, so it tiles in a plain grid with no visible seam;
+- flat artwork filling the whole square, edge to edge: no mockup, no photo of
+  fabric or a room, no folds, shadows, border, frame, text, signature or
+  watermark;
+- an original design, not a copy of any known design, artist, brand or
+  character.

@@ -1,0 +1,37 @@
+{
+  "slot": 29,
+  "pattern_type": "kids",
+  "style": "whimsical",
+  "audience": "makers",
+  "kind": "motif",
+  "typicality": "typical",
+  "palette": "soft watercolor colors on a cream ground: sage, blush pink and dusty blue",
+  "scale": "medium",
+  "occasion": "",
+  "bestseller_search": "https://www.spoonflower.com/en/shop?sort=bestSelling&on=fabric&viewAs=product&fabric=petal_signature_cotton&q=whimsical%20kids",
+  "motifs": "woodland animals, in watercolor storybook scenes",
+  "template_version": "image_v2",
+  "prompt": "You are a senior surface pattern designer working with an expert fabric buyer.\nDesign one bestseller for quilters, sewists and small maker businesses: the most typical, most loved kids and novelty design\nin quilting and sewing fabric right now, with the widest appeal.\n\nThe design:\n- Style: whimsical.\n- Look: playful, cute and light-hearted, with a hand-drawn, storybook feel.\n- Pattern type: kids and novelty: motifs and characters.\n- Kind: motif: recognizable drawn things.\n- Popular motifs in this category's bestsellers right now: woodland animals, in watercolor storybook scenes.\n- Colors: soft watercolor colors on a cream ground: sage, blush pink and dusty blue.\n- Scale: medium.\n\nThe image is the artwork itself, as a single square tile:\n- a seamless repeat: the left edge continues into the right edge and the top\n  into the bottom, so it tiles in a plain grid with no visible seam;\n- flat artwork filling the whole square, edge to edge: no mockup, no photo of\n  fabric or a room, no folds, shadows, border, frame, text, signature or\n  watermark;\n- an original design, not a copy of any known design, artist, brand or\n  character.\n",
+  "model": "fal-ai/nano-banana-2",
+  "settings": {
+    "aspect_ratio": "1:1",
+    "resolution": "1K",
+    "num_images": 1,
+    "output_format": "png"
+  },
+  "size": [
+    1024,
+    1024
+  ],
+  "seams": {
+    "left_right": 1.15,
+    "top_bottom": 3.99
+  },
+  "seamless": false,
+  "response": {
+    "description": "",
+    "conversations": [],
+    "grounding_metadata": []
+  },
+  "created": "2026-12-13T02:29:06+00:00"
+}

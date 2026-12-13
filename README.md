@@ -66,7 +66,11 @@ cp .env.example .env   # then add API keys
 
 ```
 data/vocabulary/     tagging vocabulary
-data/synthetic/      generated images and prompts, each with pattern type, intended style, audience and kind
+data/synthetic/      images/<pattern type>/: the synthetic set, each image with a .json
+                     (prompt, model, pattern type, intended style, audience, kind,
+                     typicality); attempts.jsonl logs every generation with its accept
+                     or reject reason; model_tests/ holds comparisons (previews/, the
+                     2 x 2 repeat views, stays local)
 data/benchmark/      real designs (images git-ignored) + gold tags
 data/labels/         human pass/fail labels
 data/runs/           listings and judge scores, one folder per run

@@ -19,3 +19,9 @@ data/benchmark/images/*
 data/vocabulary/*
 !data/vocabulary/final_vocabulary.csv
 !data/vocabulary/README.md
+
+# Bestseller lookups: notes from Spoonflower searches, kept private like trend notes
+data/bestsellers/
+
+# 2 x 2 repeat views: derived from the tiles, large, kept local
+data/synthetic/previews/

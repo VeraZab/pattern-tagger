@@ -1,7 +1,7 @@
 """The listing a model produces for one design image.
 
-Output fields are the title, the tags (1 to 5 per category, most relevant
-first) and the description. They are compared against the benchmark. Supporting fields exist so the judge can grade
+Output fields are the audience, the title, the tags (1 to 5 per category, most
+relevant first) and the description. They are compared against the benchmark. Supporting fields exist so the judge can grade
 and so failures can be explained; they have no real-data counterpart.
 """
 
@@ -14,6 +14,7 @@ from pydantic import BaseModel, Field, field_validator, model_validator
 MAX_PER_CATEGORY = 5
 TITLE_MIN_CHARS = 3
 TITLE_MAX_CHARS = 66
+DESCRIPTION_MAX_CHARS = 150  # Spoonflower's limit
 
 
 # Spoonflower's six broad styles (top menu: Wallpaper > Styles, Decor > Styles).
@@ -38,13 +39,13 @@ class TagKind(str, Enum):
     # SEO side
     SUBJECT = "subject"  # what is drawn, named freely from the image (fox, lemon)
     THEME = "theme"  # the world the subjects belong to (woodland, nautical)
-    PATTERN = "pattern"  # pattern type and layout (floral, damask, stripes, gingham, leopard-print)
+    PATTERN = "pattern"  # pattern type and layout (floral, damask, stripes, gingham, leopard print)
     COLOR = "color"  # designer color names, tone and undertone, plus a Spoonflower broad color (sage, warm, green)
-    TECHNIQUE = "technique"  # how the artwork looks made (watercolor, linocut, flat, faux-linen)
+    TECHNIQUE = "technique"  # how the artwork looks made (watercolor, linocut, flat, faux linen)
     # Interior side
     SPOONFLOWER_STYLE = "spoonflower_style"  # Spoonflower's six broad styles (minimal, classic, whimsical, maximal, modern, earthy)
-    STYLE = "style"  # an interior, decor or trend look (boho, art-deco, cottagecore, japandi)
-    USE = "use"  # room, project, season, occasion or who it is for (nursery, quilt, christmas, baby-girl)
+    STYLE = "style"  # an interior, decor or trend look (boho, art deco, cottagecore, japandi)
+    USE = "use"  # room, project, season, occasion or who it is for (nursery, quilt, christmas, baby girl)
     MOOD = "mood"  # the feeling it gives, specific first, then general (romantic, cozy, cute)
 
 
@@ -53,8 +54,9 @@ def _ranked(definition: str) -> object:
         min_length=1,
         description=(
             f"{definition} 1 to {MAX_PER_CATEGORY} tags. With 2 or more, mix specific and general words: "
-            "the most specific true word first, and at least one general word too (chintz, then floral). "
-            "At least one; add more only if they fit. Join the words of a multi-word tag with hyphens (art-nouveau)."
+            "the most specific true word first (unless it is already in the title), and at least one general word too (chintz, then floral). "
+            "At least one; add more only if they fit. Write a multi-word tag with spaces, as buyers type it (art nouveau), "
+            "never with hyphens; keep a hyphen only in a word that normally has one (hand-drawn)."
         ),
     )
 
@@ -65,7 +67,7 @@ class Tags(BaseModel):
     both specific and general words, specific first (grandmillennial, then traditional)."""
 
     subject: list[str] = _ranked(
-        "What is actually drawn in the design, most prominent first (fox, lemon, mushroom). Only things "
+        "What is actually drawn in the design (fox, lemon, mushroom), or what it is doing (sleeping). Only things "
         "visible in the image: no themes, settings or guesses (woodland, forest, autumn)."
     )
     # Not _ranked: the model picks from six fixed words, so the shared free-text wording doesn't apply
@@ -74,27 +76,27 @@ class Tags(BaseModel):
         description="Which of Spoonflower's six broad styles the design fits, best fit first. At least one.",
     )
     theme: list[str] = _ranked("The world the subjects belong to (fox + mushroom + fern -> woodland; anchor + shell -> nautical; planets -> space).")
-    style: list[str] = _ranked("The interior, decor or trend look the design suits (grandmillennial, japandi, art-deco, cottagecore, boho). Not a theme or a subject.")
+    style: list[str] = _ranked("The interior, decor or trend look the design suits (grandmillennial, japandi, art deco, cottagecore, boho). Not a theme or a subject.")
     pattern: list[str] = _ranked(
-        "The pattern type and layout (floral, stripes, damask, gingham, ditsy, toile-de-jouy, leopard-print). "
-        "Add a scale tag only when the scale is unusually small (micro-mini, small-scale) or unusually "
-        "large (large-scale, oversized); never tag a normal, medium scale."
+        "The pattern type and layout (floral, stripes, damask, gingham, ditsy, toile de jouy, leopard print). "
+        "Add a scale tag only when the scale is unusually small (micro mini, small scale) or unusually "
+        "large (large scale, oversized); never tag a normal, medium scale."
     )
     mood: list[str] = _ranked("The feeling the design gives (romantic, nostalgic, moody, playful; general: cute, pretty, fun).")
     color: list[str] = _ranked(
         "The colors as an interior designer would name them: specific color names, most dominant first "
-        "(sage, terracotta, dusty-rose, navy, ochre), then tone and undertone (warm, cool, muted, jewel-tone, "
+        "(sage, terracotta, dusty rose, navy, ochre), then tone and undertone (warm, cool, muted, jewel tone, "
         f"dusty). Also include at least one of Spoonflower's broad colors: {', '.join(SPOONFLOWER_COLORS)}."
     )
-    technique: list[str] = _ranked("How the artwork looks made (watercolor, block-print, linocut, gouache, flat, hand-drawn). The fabric is printed, so a material look gets 'faux' (faux-linen, faux-embroidery).")
-    use: list[str] = _ranked("Where or for whom buyers would use it: room, project, season, occasion or who it is for (nursery, kitchen, quilt, christmas, baby-girl).")
+    technique: list[str] = _ranked("How the artwork looks made (watercolor, block print, linocut, gouache, flat, hand-drawn). The fabric is printed, so a material look gets 'faux' (faux linen, faux embroidery).")
+    use: list[str] = _ranked("Where or for whom buyers would use it: room, project, season, occasion or who it is for (nursery, kitchen, quilt, christmas, baby girl).")
 
     @field_validator("*")
     @classmethod
     def clean(cls, words: list[str], info) -> list[str]:
-        # Multi-word tags stay together as one tag: "art nouveau" -> "art-nouveau".
+        # Multi-word tags keep single spaces, as buyers type them ("art nouveau").
         # Spoonflower spells it grey: "gray" -> "grey".
-        words = [re.sub(r"[\s-]+", "-", w.strip().lower()) for w in words]
+        words = [re.sub(r"\s+", " ", w.strip().lower()) for w in words]
         words = [re.sub(r"(?<![a-z])gray(?![a-z])", "grey", w) for w in words]
         if len(words) > MAX_PER_CATEGORY:
             raise ValueError(f"{info.field_name}: at most {MAX_PER_CATEGORY} tags, got {len(words)}")
@@ -133,7 +135,7 @@ class Listing(BaseModel):
     # Fields are in the order the model writes them: it looks first, decides who the
     # design is for, then titles, tags, and describes.
     # Supporting field (judge-only)
-    design_summary: str = Field(description="What is visibly in the design: motif, pattern type, colors, layout, scale. Facts only.")
+    design_summary: str = Field(description="What is visibly in the design: every drawn thing and what it is doing (a fox sleeping, leaves scattered), pattern type, colors, layout, scale. Facts only.")
     audience: list[Audience] = Field(
         min_length=1,
         max_length=len(AUDIENCES),
@@ -150,20 +152,26 @@ class Listing(BaseModel):
         min_length=TITLE_MIN_CHARS,
         max_length=TITLE_MAX_CHARS,
         description=(
-            "Spoonflower design title: ideally the single most prominent word from each tag category "
-            "(subject, theme, style, pattern, mood, color, technique, use), most relevant first and colors "
-            "always last, with no filler words like in, with, and, the (Cozy Cottagecore Woodland Fox Toss Watercolor Nursery Sage). Drop the least "
+            "Spoonflower design title: ideally the single most specific true word from each tag category "
+            "(subject, theme, style, pattern, mood, technique, use), most relevant first, with no filler words like "
+            "in, with, and, the (Cozy Cottagecore Woodland Fox Toss Watercolor Nursery). Add a color only when it defines "
+            "the design (a black and white toile, an all-blush floral), in the word a buyer would describe it with (Blush, "
+            "Navy), not necessarily one of Spoonflower's broad colors, and put it last. Drop the least "
             f"relevant categories when they don't fit. {TITLE_MIN_CHARS} to {TITLE_MAX_CHARS} characters. "
-            "No punctuation, except hyphens that keep a multi-word term together (Mid-Century-Modern, Lily-of-the-Valley)."
+            "No punctuation; multi-word terms keep their spaces (Mid Century Modern, Lily of the Valley), and only a word that "
+            "normally has a hyphen keeps it (Hand-Drawn). "
+            "Title words are not used again in the tags."
         ),
     )
     tags: Tags
     description: str = Field(
+        max_length=DESCRIPTION_MAX_CHARS,
         description=(
-            "Spoonflower design description for buyers, 2 to 4 sentences. Cover still more search terms: use "
-            "synonyms and related words instead of repeating the title or the tags (tags say dusty-rose, so "
-            "the description says blush pink). Natural sentences, no keyword lists."
-        )
+            f"Spoonflower design description for buyers: 1 or 2 natural sentences, at most {DESCRIPTION_MAX_CHARS} "
+            "characters, that help buyers picture using the design. Use words the title and tags don't already "
+            "use (tags say dusty rose, so the description says blush); search already matches plurals and "
+            "spelling variants, so those add nothing. No keyword lists."
+        ),
     )
 
     @field_validator("title")
@@ -171,7 +179,7 @@ class Listing(BaseModel):
     def no_punctuation(cls, title: str) -> str:
         found = sorted(set(re.findall(r"[^\w -]|_", title)))
         if found:
-            raise ValueError(f"title has punctuation {found}: only hyphens are allowed, to join a multi-word term")
+            raise ValueError(f"title has punctuation {found}: only a hyphen inside a normally hyphenated word is allowed")
         return title
 
     # Supporting fields (judge-only)

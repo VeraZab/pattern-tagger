@@ -1,14 +1,14 @@
 # Vocabulary
 
-`final_vocabulary.csv`: 556 terms (498 active), built from Spoonflower's taxonomy
+`final_vocabulary.csv`: 557 terms (499 active), built from Spoonflower's taxonomy
 and our own research. The baseline tagger (version A) doesn't see it; it is used to
 measure the tags, and giving it to the tagger is a later iteration (version B).
 
 | Column | Values |
 |---|---|
 | `term` | The term, lowercase. Multi-word terms are written with spaces, as buyers search them (`art nouveau`, `dusty rose`); Spoonflower search treats hyphenated and spaced forms differently. Only words that normally have a hyphen keep it (`hand-drawn`, `wabi-sabi`). Material and handmade words carry `faux` (`faux linen`, `faux embroidery`), because the fabric is printed |
-| `category` | `spoonflower_style` (Spoonflower's six broad styles: minimal, classic, whimsical, maximal, modern, earthy; every design gets at least one), `theme` (the world the subjects belong to: woodland, nautical, celestial), `style` (an interior, decor or trend look: boho, art deco, cottagecore, japandi), `use`, `mood`, `pattern`, `color`, `technique` |
-| `source` | `spoonflower` (214 terms that are Spoonflower's own) or `other` (342) |
+| `category` | `spoonflower_style` (Spoonflower's six broad styles: minimal, classic, whimsical, maximal, modern, earthy; every design gets at least one), `theme` (the world or collection the design belongs to: woodland, nautical, celestial, blender), `style` (an interior, decor or trend look: boho, art deco, cottagecore, japandi), `use`, `mood`, `pattern`, `color`, `technique` |
+| `source` | `spoonflower` (214 terms that are Spoonflower's own) or `other` (343) |
 | `skipped` | `true` for terms the tagger must not use, otherwise `false`. Skipped: synonyms of a kept term (`calming`, `serene` → `calm`; `autumn` → `fall`; the shortest word is kept, or Spoonflower's own word when there is one, except that a style is always kept under its full name: `toile` → `toile de jouy`, `mid-century` → `mid century modern`); words too vague to help (`home`, `projects`, `families`); and `william morris`, which implies the design is his or a Morris & Co. product |
 
 ## How it is used

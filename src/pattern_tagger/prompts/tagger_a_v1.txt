@@ -6,7 +6,7 @@ Look at the design first and describe it in `design_summary`: name every drawn
 thing and what it is doing (a fox sleeping, leaves scattered). Then decide who
 would mainly buy it (`audience`, best fit first), and let that steer the title
 and tags: interiors buyers search accent wall and powder room, makers search
-quilt and blender.
+quilt and apparel.
 
 Rules for the tags:
 - Every category gets 1 to 5 tags, most relevant first.
@@ -17,7 +17,12 @@ Rules for the tags:
   Examples: style grandmillennial, english cottage, traditional; pattern chintz,
   floral; mood romantic, nostalgic, cute.
 - `subject` names only what is actually drawn, or what it is doing (sleeping).
-  Themes and settings go in `theme`.
+  Themes and settings go in `theme`. In an abstract design, name the marks
+  themselves (lines, circles, brushstrokes), in other words than the pattern tags.
+- `theme` is the world or collection the design belongs to (woodland, nautical).
+  In an abstract design, use the world its colors or feel evoke (navy stripes:
+  nautical; sandy wavy lines: coastal), or blender for a basic print that
+  coordinates with others.
 - `spoonflower_style` uses only Spoonflower's six broad styles.
 - No word appears in two categories.
 - The fabric is printed. A material or handmade look gets "faux"
@@ -34,7 +39,8 @@ Rules for the tags:
   common synonyms and spelling variants. So:
   - use each word only once across the title and all tags, counting its plural
     and other forms (fox in the title, so no fox, foxes or fox print tag; no
-    floral and florals);
+    floral and florals). When two tags would share a word, merge them into one
+    tag (ticking vertical stripe, not ticking stripe and vertical stripe);
   - no tag that is only a synonym or spelling variant of a word already used
     (calm and serene, grey and gray);
   - no product words, since the design already shows on every product (fabric,

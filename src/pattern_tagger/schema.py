@@ -6,7 +6,6 @@ and so failures can be explained; they have no real-data counterpart.
 """
 
 import re
-from enum import Enum
 from typing import Literal
 
 from pydantic import BaseModel, Field, field_validator, model_validator
@@ -35,20 +34,6 @@ AUDIENCES = {
 SPOONFLOWER_COLORS = ("blue", "green", "pink", "black", "yellow", "white", "brown", "purple", "red", "grey", "orange")
 
 
-class TagKind(str, Enum):
-    # SEO side
-    SUBJECT = "subject"  # what is drawn or what it is doing, named freely from the image (fox, lemon, sleeping)
-    THEME = "theme"  # the world the subjects belong to (woodland, nautical)
-    PATTERN = "pattern"  # pattern type and layout (floral, damask, stripes, gingham, leopard print)
-    COLOR = "color"  # designer color names, tone and undertone, plus a Spoonflower broad color (sage, warm, green)
-    TECHNIQUE = "technique"  # how the artwork looks made (watercolor, linocut, flat, faux linen)
-    # Interior side
-    SPOONFLOWER_STYLE = "spoonflower_style"  # Spoonflower's six broad styles (minimal, classic, whimsical, maximal, modern, earthy)
-    STYLE = "style"  # an interior, decor or trend look (boho, art deco, cottagecore, japandi)
-    USE = "use"  # room, project, season, occasion or who it is for (nursery, quilt, christmas, baby girl)
-    MOOD = "mood"  # the feeling it gives, specific first, then general (romantic, cozy, cute)
-
-
 def _ranked(definition: str) -> object:
     return Field(
         min_length=1,
@@ -67,7 +52,8 @@ class Tags(BaseModel):
     both specific and general words, specific first (grandmillennial, then traditional)."""
 
     subject: list[str] = _ranked(
-        "What is actually drawn in the design (fox, lemon, mushroom), or what it is doing (sleeping). Only things "
+        "What is actually drawn in the design (fox, lemon, mushroom), or what it is doing (sleeping). In an abstract "
+        "design, the marks themselves (lines, circles, brushstrokes), in other words than the pattern tags. Only things "
         "visible in the image: no themes, settings or guesses (woodland, forest, autumn)."
     )
     # Not _ranked: the model picks from six fixed words, so the shared free-text wording doesn't apply
@@ -75,7 +61,11 @@ class Tags(BaseModel):
         min_length=1,
         description="Which of Spoonflower's six broad styles the design fits, best fit first. At least one.",
     )
-    theme: list[str] = _ranked("The world the subjects belong to (fox + mushroom + fern -> woodland; anchor + shell -> nautical; planets -> space).")
+    theme: list[str] = _ranked(
+        "The world or collection the design belongs to (fox + mushroom + fern -> woodland; anchor + shell -> nautical; "
+        "planets -> space). In an abstract design, the world its colors or feel evoke (navy stripes -> nautical, "
+        "sandy wavy lines -> coastal), or blender for a basic print that coordinates with others."
+    )
     style: list[str] = _ranked("The interior, decor or trend look the design suits (grandmillennial, japandi, art deco, cottagecore, boho). Not a theme or a subject.")
     pattern: list[str] = _ranked(
         "The pattern type and layout (floral, stripes, damask, gingham, ditsy, toile de jouy, leopard print). "
@@ -127,7 +117,6 @@ class Tags(BaseModel):
 
 class TagReason(BaseModel):
     tag: str
-    kind: TagKind
     why: str = Field(description="One line: why this tag fits this design")
 
 

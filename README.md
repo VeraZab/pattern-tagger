@@ -28,7 +28,7 @@ Defined in `src/pattern_tagger/schema.py`.
 | `description` | Spoonflower description for buyers: 1 or 2 sentences, at most 150 characters, that help buyers picture using the design, in words the title and tags don't already use |
 | `tags` | 1 to 5 tags in each of 9 categories, see [Tag categories](#tag-categories) |
 | `design_summary` | What's visibly in the design: every drawn thing and what it is doing (for the judge) |
-| `tag_rationale` | Each tag's kind and why (for the judge) |
+| `tag_rationale` | Each tag and one line on why it fits (for the judge, and for reading later) |
 | `ip_risk` | Risky terms, or "none" plus a reason |
 
 ### Tag categories
@@ -37,9 +37,9 @@ Every category gets 1 to 5 tags, most relevant first.
 
 | Category | What it holds | Examples |
 |---|---|---|
-| `subject` | What is actually drawn, or what it is doing. Only things visible in the image | fox, lemon, mushroom, sleeping |
+| `subject` | What is actually drawn, or what it is doing. Only things visible in the image. In abstract designs, the marks themselves | fox, lemon, mushroom, sleeping; lines, brushstrokes |
 | `spoonflower_style` | One or more of Spoonflower's six broad styles (fixed list) | minimal, classic, whimsical, maximal, modern, earthy |
-| `theme` | The world the subjects belong to | woodland, nautical, space |
+| `theme` | The world or collection the design belongs to. In abstract designs, the world its colors or feel evoke, or blender for a coordinating basic | woodland, nautical, space; blender |
 | `style` | The interior, decor or trend look the design suits | grandmillennial, japandi, art deco, cottagecore |
 | `pattern` | Pattern type and layout. Add a scale tag only when the scale is unusually small or large | floral, damask, gingham, toile de jouy; micro mini, oversized |
 | `mood` | The feeling it gives, specific before general | romantic, nostalgic, playful; cute, pretty |
@@ -49,7 +49,7 @@ Every category gets 1 to 5 tags, most relevant first.
 
 Rules across all categories:
 - **Specific and general:** with 2 or more tags, a category mixes specific and general words, specific first (grandmillennial, english cottage, traditional).
-- **No word twice:** each word is used once across the title and all tags, counting plurals and other forms. No tag that is only a synonym or spelling variant of another (calm and serene), no word in two categories.
+- **No word twice:** each word is used once across the title and all tags, counting plurals and other forms. Tags that would share a word merge into one (ticking vertical stripe, not ticking stripe and vertical stripe). No tag that is only a synonym or spelling variant of another (calm and serene), no word in two categories.
 - **No product words:** fabric, wallpaper, print, pattern, design, textile. Terms like leopard print are fine.
 - **Spelling:** multi-word tags use spaces (art nouveau), only normally hyphenated words keep a hyphen (hand-drawn). Spoonflower's spelling (grey).
 

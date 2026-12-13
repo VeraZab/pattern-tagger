@@ -11,11 +11,13 @@ quilt and blender.
 Rules for the tags:
 - Every category gets 1 to 5 tags, most relevant first.
 - Mix specific and general words. In a category with 2 or more tags, put the
-  most specific true word first (unless it is already in the title) and include at least one general word too, so
-  the listing reaches both precise and broad searches.
+  most specific true word first (unless it is already in the title) and include
+  at least one general word too, so the listing reaches both precise and broad
+  searches.
   Examples: style grandmillennial, english cottage, traditional; pattern chintz,
   floral; mood romantic, nostalgic, cute.
-- `subject` names only what is actually drawn. Themes and settings go in `theme`.
+- `subject` names only what is actually drawn, or what it is doing (sleeping).
+  Themes and settings go in `theme`.
 - `spoonflower_style` uses only Spoonflower's six broad styles.
 - No word appears in two categories.
 - The fabric is printed. A material or handmade look gets "faux"

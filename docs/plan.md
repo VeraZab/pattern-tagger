@@ -48,7 +48,7 @@ Florals · Geometric · Kids/novelty · Holiday · Textures/blenders
 ## Dimensions (pass/fail)
 
 See [rubric.md](rubric.md): D1 visual accuracy, D2 right classification,
-D3 best words, specific and general mix, D4 consistency, D5 title, D6 description and IP.
+D3 specific and general mix, D4 consistency, D5 title, D6 description, D7 IP safety.
 Format (title ≤ 66 characters, description ≤ 150, 1 to 5 tags per category) is
 checked by code in `schema.py`, not graded.
 
@@ -79,8 +79,8 @@ checked by code in `schema.py`, not graded.
 
 - Search for a public benchmark and record the result in the README.
 - Get the options in Spoonflower's three upload dropdowns (Styles, Patterns &
-  Techniques, Seasons, Holidays & Occasions). Needed before labeling: you and the
-  judge use them, with `final_vocabulary.csv`, to grade D3 word choice. Version A's prompt doesn't use them (only
-  spoonflower_style and the broad colors); version B can.
+  Techniques, Seasons, Holidays & Occasions) for version B and for taxonomy
+  coverage. Version A's prompt doesn't use them (only spoonflower_style and the
+  broad colors).
 - How to collect suggested keywords: manually, with Claude in Chrome, or via
   the extension.

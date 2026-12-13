@@ -16,8 +16,6 @@ measure the tags, and giving it to the tagger is a later iteration (version B).
 - **Tagging (version B only):** tags come from this list. The design's motif
   (fox, mushroom…) is not in the list: the tagger names it freely from the image
   as a `subject` tag.
-- **Grading D3:** you and the judge use it to check word choice: general words
-  should be Spoonflower's own terms, specific words established decor terms.
 - **Taxonomy coverage:** the share of tags with `source = spoonflower`, reported
   next to the rubric, because Spoonflower's shop filters only find designs whose
   tags use its terms.

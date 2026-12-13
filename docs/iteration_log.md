@@ -9,7 +9,7 @@ Targets (MP1 brief):
   Don't touch the tagger until this holds.
 - Phase B, tagger correction: baseline failure rate ≥ 15%, then a drop of more than
   80% (improvement = (baseline - corrected) / baseline ≥ 0.80), and ≥ 80% of
-  listings passing all 6 dimensions.
+  listings passing all 7 dimensions.
 - At least 4 entries.
 
 ## Summary
@@ -25,7 +25,7 @@ Targets (MP1 brief):
 - **Phase**: Baseline
 - **Change**: none, first run. Tagger prompt `tagger_a_v1`, judge prompt `judge_v1`, model `fal/google/gemini-3.8-flash` at temperature 0.7.
 - **Run**:
-- **Hypothesis**: without a vocabulary the tagger uses vague or misfiled words, so D3 (best words, specific and general mix) and D2 (right classification) fail most, D3 also fails where a general word isn't Spoonflower's term, and taxonomy coverage is low.
+- **Hypothesis**: without a vocabulary the tagger uses vague or misfiled words, so D3 (specific and general mix) and D2 (right classification) fail most, and taxonomy coverage is low.
 - **Result**: per-dimension pass rates, human/judge agreement per dimension, overall failure rate
 - **Decision**: establish baseline
 - **Next step**:

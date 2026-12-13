@@ -37,7 +37,7 @@ SPOONFLOWER_COLORS = ("blue", "green", "pink", "black", "yellow", "white", "brow
 
 class TagKind(str, Enum):
     # SEO side
-    SUBJECT = "subject"  # what is drawn, named freely from the image (fox, lemon)
+    SUBJECT = "subject"  # what is drawn or what it is doing, named freely from the image (fox, lemon, sleeping)
     THEME = "theme"  # the world the subjects belong to (woodland, nautical)
     PATTERN = "pattern"  # pattern type and layout (floral, damask, stripes, gingham, leopard print)
     COLOR = "color"  # designer color names, tone and undertone, plus a Spoonflower broad color (sage, warm, green)

@@ -53,7 +53,8 @@ class Tags(BaseModel):
 
     subject: list[str] = _ranked(
         "What is actually drawn in the design (fox, lemon, mushroom), or what it is doing (sleeping). In an abstract "
-        "design, the marks themselves (lines, circles, brushstrokes), in other words than the pattern tags. Only things "
+        "design, the shapes or marks, named as buyers search them (arches, waves, squiggles, brushstrokes, confetti), in "
+        "other words than the pattern tags. Only things "
         "visible in the image: no themes, settings or guesses (woodland, forest, autumn)."
     )
     # Not _ranked: the model picks from six fixed words, so the shared free-text wording doesn't apply
@@ -62,9 +63,9 @@ class Tags(BaseModel):
         description="Which of Spoonflower's six broad styles the design fits, best fit first. At least one.",
     )
     theme: list[str] = _ranked(
-        "The world or collection the design belongs to (fox + mushroom + fern -> woodland; anchor + shell -> nautical; "
-        "planets -> space). In an abstract design, the world its colors or feel evoke (navy stripes -> nautical, "
-        "sandy wavy lines -> coastal), or blender for a basic print that coordinates with others."
+        "The world the design belongs to or evokes (fox + mushroom + fern -> woodland; anchor + shell -> nautical; "
+        "planets -> space). For an abstract design, what it reminds you of (terracotta arches -> desert, blue wavy "
+        "lines -> coastal, navy stripes -> nautical)."
     )
     style: list[str] = _ranked("The interior, decor or trend look the design suits (grandmillennial, japandi, art deco, cottagecore, boho). Not a theme or a subject.")
     pattern: list[str] = _ranked(
@@ -79,7 +80,7 @@ class Tags(BaseModel):
         f"dusty). Also include at least one of Spoonflower's broad colors: {', '.join(SPOONFLOWER_COLORS)}."
     )
     technique: list[str] = _ranked("How the artwork looks made (watercolor, block print, linocut, gouache, flat, hand-drawn). The fabric is printed, so a material look gets 'faux' (faux linen, faux embroidery).")
-    use: list[str] = _ranked("Where or for whom buyers would use it: room, project, season, occasion or who it is for (nursery, kitchen, quilt, christmas, baby girl).")
+    use: list[str] = _ranked("Where or for whom buyers would use it: room, project, season, occasion or who it is for (nursery, kitchen, quilt, christmas, baby girl; blender for a basic print makers use to coordinate).")
 
     @field_validator("*")
     @classmethod

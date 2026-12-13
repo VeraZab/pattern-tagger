@@ -37,15 +37,15 @@ Every category gets 1 to 5 tags, most relevant first.
 
 | Category | What it holds | Examples |
 |---|---|---|
-| `subject` | What is actually drawn, or what it is doing. Only things visible in the image. In abstract designs, the marks themselves | fox, lemon, mushroom, sleeping; lines, brushstrokes |
+| `subject` | What is actually drawn, or what it is doing. Only things visible in the image. In abstract designs, the shapes or marks, as buyers search them | fox, lemon, mushroom, sleeping; arches, waves, brushstrokes |
 | `spoonflower_style` | One or more of Spoonflower's six broad styles (fixed list) | minimal, classic, whimsical, maximal, modern, earthy |
-| `theme` | The world or collection the design belongs to. In abstract designs, the world its colors or feel evoke, or blender for a coordinating basic | woodland, nautical, space; blender |
+| `theme` | The world the design belongs to or evokes. In abstract designs, what it reminds you of | woodland, nautical, space; desert (terracotta arches), coastal (blue waves) |
 | `style` | The interior, decor or trend look the design suits | grandmillennial, japandi, art deco, cottagecore |
 | `pattern` | Pattern type and layout. Add a scale tag only when the scale is unusually small or large | floral, damask, gingham, toile de jouy; micro mini, oversized |
 | `mood` | The feeling it gives, specific before general | romantic, nostalgic, playful; cute, pretty |
 | `color` | Designer color names, then tone and undertone, plus at least one of Spoonflower's 11 broad colors (blue, green, pink, black, yellow, white, brown, purple, red, grey, orange) | sage, terracotta, dusty rose; warm, muted; green |
 | `technique` | How the artwork looks made. Material looks get "faux", since the fabric is printed | watercolor, linocut, hand-drawn, faux linen |
-| `use` | Room, project, season, occasion, or who it is for | nursery, quilt, christmas, wedding, baby girl |
+| `use` | Room, project, season, occasion, or who it is for. Blender for a basic print makers use to coordinate | nursery, quilt, christmas, wedding, baby girl, blender |
 
 Rules across all categories:
 - **Specific and general:** with 2 or more tags, a category mixes specific and general words, specific first (grandmillennial, english cottage, traditional).

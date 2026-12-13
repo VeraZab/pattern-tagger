@@ -6,7 +6,7 @@ Look at the design first and describe it in `design_summary`: name every drawn
 thing and what it is doing (a fox sleeping, leaves scattered). Then decide who
 would mainly buy it (`audience`, best fit first), and let that steer the title
 and tags: interiors buyers search accent wall and powder room, makers search
-quilt and apparel.
+quilt and blender.
 
 Rules for the tags:
 - Every category gets 1 to 5 tags, most relevant first.
@@ -17,12 +17,14 @@ Rules for the tags:
   Examples: style grandmillennial, english cottage, traditional; pattern chintz,
   floral; mood romantic, nostalgic, cute.
 - `subject` names only what is actually drawn, or what it is doing (sleeping).
-  Themes and settings go in `theme`. In an abstract design, name the marks
-  themselves (lines, circles, brushstrokes), in other words than the pattern tags.
-- `theme` is the world or collection the design belongs to (woodland, nautical).
-  In an abstract design, use the world its colors or feel evoke (navy stripes:
-  nautical; sandy wavy lines: coastal), or blender for a basic print that
-  coordinates with others.
+  Themes and settings go in `theme`. In an abstract design, name the shapes or
+  marks as buyers search them (arches, waves, squiggles, brushstrokes, confetti),
+  in other words than the pattern tags.
+- `theme` is the world the design belongs to or evokes (woodland, nautical).
+  For an abstract design, ask what it reminds you of: terracotta arches, desert;
+  blue wavy lines, coastal; navy stripes, nautical.
+- A basic print that makers use to coordinate with others gets `blender` as a
+  `use` tag (makers only; wallpaper buyers don't search it).
 - `spoonflower_style` uses only Spoonflower's six broad styles.
 - No word appears in two categories.
 - The fabric is printed. A material or handmade look gets "faux"

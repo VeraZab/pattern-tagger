@@ -67,6 +67,17 @@ pip install -e .
 cp .env.example .env   # then add API keys
 ```
 
+## Two tries
+
+The prompt work is split into two separate experiments. Both start from the same baseline,
+`tagger_a_v3`, and are graded by the same judge on the same designs.
+
+| | Where | What it is |
+|---|---|---|
+| **First try** | `src/pattern_tagger/`, `data/runs/`, `data/runs_real_designs/`, `docs/iteration_log.md` | `tagger_a_v3` to `v10`, with the second look and refill. Kept as the reference |
+| **Second try** | `second_try/`, everything in one folder | Starts again from `tagger_a_v3`, with its own prompts, code, runs and log |
+| **Shared, frozen** | `judge.py`, `judge_v5`, `docs/rubric.md`, `data/synthetic/` | What both are measured with |
+
 ## Layout
 
 ```
@@ -84,5 +95,6 @@ outputs/             charts
 src/pattern_tagger/  one module per pipeline step
 docs/plan.md         decisions and step order
 docs/rubric.md       the seven pass/fail dimensions
-docs/iteration_log.md  one entry per prompt change, with before/after numbers
+docs/iteration_log.md  the first try: one entry per prompt change, with before/after numbers
+second_try/          the second try: its prompts, code, runs and log
 ```

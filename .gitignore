@@ -55,5 +55,5 @@ data/benchmark/pages/
 data/benchmark/results*.html
 # Which shop listing each real design is (real-01 -> listing link): keep private
 data/benchmark/real_designs.json
-# Runs on real designs hold shop numbers; data/runs_real_designs/ has the anonymized copies
-data/runs/tagger_a_v8_*/
+# Runs on real designs hold shop numbers; first_try/runs_real_designs/ has the anonymized copies
+first_try/runs/tagger_a_v8_*/

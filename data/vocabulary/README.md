@@ -3,7 +3,7 @@
 `final_vocabulary.csv`: 928 terms (882 active), built from Spoonflower's taxonomy, the
 author's own working vocabulary and our research, and approved word by word (2026-12-19).
 The baseline tagger (version A) doesn't see it. It is used to measure the tags, and the
-second look (`src/pattern_tagger/review.py`) may only put in active words from it, each in
+second look (`first_try/step1_generate/review.py`) may only put in active words from it, each in
 its own category. Giving it to the tagger is a later iteration (version B).
 
 A term can have two rows when it belongs to two categories: seasons and holidays (`use`

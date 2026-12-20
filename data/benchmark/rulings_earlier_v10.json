@@ -1,0 +1,27 @@
+{
+ "geometric/16|D1|chinoiserie": {
+  "v": "agree",
+  "note": "",
+  "when": "v5"
+ },
+ "kids/25|D1|block print": {
+  "v": "agree",
+  "note": "",
+  "when": "v5"
+ },
+ "kids/25|D1|stamped": {
+  "v": "agree",
+  "note": "",
+  "when": "v5"
+ },
+ "florals/3|D5": {
+  "v": "wrong",
+  "note": "you accepted damask here: a modern, deconstructed damask",
+  "when": "v7 + second look v1"
+ },
+ "textures/57|D3": {
+  "v": "wrong",
+  "note": "our rules let a plain solid repeat solid",
+  "when": "the rubric"
+ }
+}

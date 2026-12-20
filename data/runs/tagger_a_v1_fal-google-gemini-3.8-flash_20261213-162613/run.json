@@ -1,0 +1,18 @@
+{
+  "run_id": "tagger_a_v1_fal-google-gemini-3.8-flash_20261213-162613",
+  "started": "2026-12-13T21:26:13+00:00",
+  "note": "pilot: the 5 hard cases",
+  "step": "generation",
+  "prompt": "tagger_a_v1",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.7,
+  "image_folder": "data/synthetic/images",
+  "images": 5,
+  "git": {
+    "commit": "d9067c4",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-13T21:29:41+00:00",
+  "ok": 5,
+  "failed": 0
+}

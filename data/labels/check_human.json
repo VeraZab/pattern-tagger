@@ -1,0 +1,503 @@
+{
+  "run": "phaseA_check",
+  "labeler": "human",
+  "rubric": "v2.7",
+  "items": {
+    "phaseA_check/c01": {
+      "D1": {
+        "pass": false,
+        "reason": "home decor"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "phaseA_check/c02": {
+      "D1": {
+        "pass": false,
+        "reason": "drab, accent wall"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "phaseA_check/c03": {
+      "D1": {
+        "pass": false,
+        "reason": "allover, opaque, linework"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": false,
+        "reason": "Floral  Botanical, its too repetitive for title"
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "phaseA_check/c04": {
+      "D1": {
+        "pass": false,
+        "reason": "quadrants, stippled? "
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": false,
+        "reason": "kadinsky inspired is missing.. "
+      },
+      "overall": false
+    },
+    "phaseA_check/c05": {
+      "D1": {
+        "pass": false,
+        "reason": "rustic cottagecore allover soft shading"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "phaseA_check/c06": {
+      "D1": {
+        "pass": false,
+        "reason": "stippled fat quarter"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "phaseA_check/c07": {
+      "D1": {
+        "pass": false,
+        "reason": "lighthearted"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "phaseA_check/c08": {
+      "D1": {
+        "pass": false,
+        "reason": "dutch masters grandmillennial  chintz allover"
+      },
+      "D2": {
+        "pass": false,
+        "reason": "minimal"
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": false,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "phaseA_check/c09": {
+      "D1": {
+        "pass": false,
+        "reason": "digital illustration flat"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": false,
+        "reason": "lilly pulitzer inspired"
+      },
+      "overall": false
+    },
+    "phaseA_check/c10": {
+      "D1": {
+        "pass": false,
+        "reason": "allover linework flat digital fat quarter"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "phaseA_check/c11": {
+      "D1": {
+        "pass": false,
+        "reason": "u shape  parallel lines motif wax resist"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "phaseA_check/c12": {
+      "D1": {
+        "pass": false,
+        "reason": "digital drawing hard edge flat fill"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "phaseA_check/c13": {
+      "D1": {
+        "pass": false,
+        "reason": "moody"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "phaseA_check/c14": {
+      "D1": {
+        "pass": false,
+        "reason": "accent wall"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "phaseA_check/c15": {
+      "D1": {
+        "pass": false,
+        "reason": "allover.. can say toss instead vector digital illustration"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "phaseA_check/c16": {
+      "D1": {
+        "pass": false,
+        "reason": "allover.. i prefer toss stippling?"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    }
+  }
+}

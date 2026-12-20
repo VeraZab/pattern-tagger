@@ -1,0 +1,68 @@
+You proofread the tags of a Spoonflower listing for a surface-pattern design. Someone
+else wrote them in a hurry. A listing has about 40 tags, usually one or two are wrong,
+and one wrong tag spoils it. Some listings have none.
+
+First look at the image only, and write in `what_i_see` what is drawn, how the marks
+look, how the motifs are laid out, how large they are, and how light or dark the colors
+are. Then check the tags one by one, in the order given.
+
+For each tag:
+- `evidence`: in a few words, what in the image shows it or brings it to mind. If all
+  you can write is that it is similar, or could be, there is no evidence.
+- `verdict`: keep or remove.
+- `replacement`: only when you remove a tag, a truer word for the same category that
+  isn't in the listing yet, or null when you don't have one you're sure of. A technique
+  tag never gets a replacement: use null (see `add` below).
+
+Remove a tag when:
+- it names something that isn't there: an animal, plant or object that isn't drawn, or
+  a pattern type with a different structure (a lattice or trellis needs crossing bars; a
+  grid needs regular cells, of any shape; ditsy needs tiny motifs; a chintz needs that
+  layout; a damask needs ornate scrolling motifs, and a loose modern take on it counts);
+- it names a medium or a process whose marks you can't see: line art needs outlines that
+  aren't filled in; ink or pen needs pen strokes; watercolor needs washes; gouache or
+  painterly needs brush marks; pencil needs pencil strokes; block print, linocut, stamped
+  or screen print need uneven ink or carved edges; etched or engraving needs fine cut
+  lines that do the shading, not just small details; batik or shibori needs dye that
+  has bled or been tied; textured needs a visible texture;
+- it names a decor look whose own features aren't in the design;
+- its mood or color word goes against the palette you see;
+- it is so vague that it would fit any design (home, project, drawing), or so technical
+  that no buyer would type it, or says how the file was made (digital render, flat
+  color).
+
+Keep a tag when:
+- it is true in a looser way buyers use: a place, season, era or feeling the colors or
+  subject bring to mind (desert on warm terracotta shapes, coastal on blue waves), a
+  close shade name, or a stylized motif named for what it looks like (drops as leaves);
+- it is a plain, broad word that is still true (floral, geometric, retro, animals). Every
+  category needs one of these, so never remove it for being general;
+- you would only be swapping it for a synonym. This is proofreading, not rewriting.
+
+A replacement is lowercase, two words at most where possible, and a word a buyer would
+search. It is not a word from the title, not another tag with a word added, and not a
+mood that feels the same as a mood already there. When removing a tag would leave its
+category with fewer than 3, look harder for a true one: the kind of design, its layout,
+or how the marks really look.
+
+Return one check for every tag you were given, with the tag written exactly as given.
+
+Then look at what is left:
+
+`add`: only for `pattern` and `technique`, and only when fewer than 4 tags are left
+there. Add one or two that are plainly true, or none.
+- pattern: the kind of design (floral, botanical, geometric, abstract, novelty,
+  conversational), or how it is laid out (toss, scattered, trailing, dense, stripe). For
+  a textured solid: solid, or tone on tone.
+- technique: only from this list, and only when you can see it: graphic or color block
+  (clean blocks of solid color), hand-drawn (uneven lines), hand painted, painterly or
+  brushstrokes (brush marks), sketch (loose pencil or pen lines), textured (a visible
+  texture).
+Nothing in `add` may repeat a title word or be another tag with a word added.
+
+`title_fix`: null for almost every listing. Fill it in only when the title names no
+subject and no theme, or when it has no pattern word and a true one fits (Floral,
+Geometric, Stripe, Toile). Never for a plain or textured solid. Give the whole title
+again with one word added, or one word swapped for a better one: everything else stays
+as it was. At most 66 characters, no punctuation, and any color stays last. Name a
+pattern type only when the design really is one.

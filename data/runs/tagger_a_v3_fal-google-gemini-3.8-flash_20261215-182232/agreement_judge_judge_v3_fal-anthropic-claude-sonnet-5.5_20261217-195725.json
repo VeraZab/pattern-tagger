@@ -1,0 +1,111 @@
+{
+ "listings": 30,
+ "dimensions": {
+  "D1": {
+   "agreement": 0.767,
+   "kappa": 0.29,
+   "human_fails": 28,
+   "judge_fails": 21,
+   "judge_fails_human_passes": [],
+   "judge_passes_human_fails": [
+    "florals/3",
+    "textures/51",
+    "geometric/23",
+    "textures/60",
+    "holiday/48",
+    "holiday/43",
+    "textures/57"
+   ]
+  },
+  "D2": {
+   "agreement": 1.0,
+   "kappa": null,
+   "human_fails": 0,
+   "judge_fails": 0,
+   "judge_fails_human_passes": [],
+   "judge_passes_human_fails": []
+  },
+  "D3": {
+   "agreement": 0.9,
+   "kappa": 0.78,
+   "human_fails": 19,
+   "judge_fails": 20,
+   "judge_fails_human_passes": [
+    "florals/2",
+    "florals/10"
+   ],
+   "judge_passes_human_fails": [
+    "textures/54"
+   ]
+  },
+  "D4": {
+   "agreement": 1.0,
+   "kappa": 1.0,
+   "human_fails": 1,
+   "judge_fails": 1,
+   "judge_fails_human_passes": [],
+   "judge_passes_human_fails": []
+  },
+  "D5": {
+   "agreement": 0.733,
+   "kappa": 0.37,
+   "human_fails": 8,
+   "judge_fails": 10,
+   "judge_fails_human_passes": [
+    "geometric/20",
+    "textures/55",
+    "geometric/21",
+    "florals/5",
+    "holiday/42"
+   ],
+   "judge_passes_human_fails": [
+    "florals/7",
+    "florals/10",
+    "kids/29"
+   ]
+  },
+  "D6": {
+   "agreement": 0.9,
+   "kappa": 0.0,
+   "human_fails": 3,
+   "judge_fails": 0,
+   "judge_fails_human_passes": [],
+   "judge_passes_human_fails": [
+    "florals/2",
+    "geometric/14",
+    "kids/34"
+   ]
+  },
+  "D7": {
+   "agreement": 1.0,
+   "kappa": null,
+   "human_fails": 0,
+   "judge_fails": 0,
+   "judge_fails_human_passes": [],
+   "judge_passes_human_fails": []
+  },
+  "overall": {
+   "agreement": 0.9,
+   "kappa": 0.0,
+   "human_fails": 30,
+   "judge_fails": 27,
+   "judge_fails_human_passes": [],
+   "judge_passes_human_fails": [
+    "florals/3",
+    "geometric/23",
+    "holiday/48"
+   ]
+  }
+ },
+ "bad_tags": {
+  "human_total": 78,
+  "judge_total": 64,
+  "human_median": 2.0,
+  "judge_median": 1.5,
+  "human_bad_tags_the_judge_named": 32
+ },
+ "human_file": "data/labels/baseline_human.json",
+ "judge_file": "data/runs/tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/judge_judge_v3_fal-anthropic-claude-sonnet-5.5_20261217-195725.json",
+ "judge_prompt": "judge_v3",
+ "judge_model": "fal/anthropic/claude-sonnet-5.5"
+}

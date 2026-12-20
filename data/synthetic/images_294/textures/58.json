@@ -1,0 +1,37 @@
+{
+  "slot": 58,
+  "pattern_type": "textures",
+  "style": "modern",
+  "audience": "interiors",
+  "kind": "abstract",
+  "typicality": "typical",
+  "palette": "tonal warm beige lines on warm white",
+  "scale": "large",
+  "occasion": "",
+  "bestseller_search": "https://www.spoonflower.com/en/shop?sort=bestSelling&on=wallpaper&viewAs=product&wallpaper=wallpaper_peel_and_stick&q=modern%20texture",
+  "motifs": "hand-drawn organic wavy lines, like raked sand",
+  "template_version": "image_v3",
+  "prompt": "You are a senior surface pattern designer working with an expert wallpaper buyer.\nDesign one bestseller for interior designers decorating homes and commercial spaces: the most typical, most loved textured wallpaper\nin interior design and wallpaper right now, with the widest appeal.\n\nThe design:\n- Style: modern.\n- Look: calm, Japandi-modern and tonal, with a soft hand-drawn texture and low contrast.\n- Pattern type: textures: a low-contrast, tonal surface that reads as one calm texture on the wall.\n- Kind: abstract: shapes, lines or marks, nothing recognizable.\n- Popular motifs in this category's bestsellers right now: hand-drawn organic wavy lines, like raked sand.\n- Colors: tonal warm beige lines on warm white.\n- Scale: large.\n\nThe image is the artwork itself, as a single square tile:\n- a seamless repeat: the left edge continues into the right edge and the top\n  into the bottom, so it tiles in a plain grid with no visible seam;\n- flat artwork filling the whole square, edge to edge: no mockup, no photo of\n  fabric or a room, no folds, shadows, border, frame, text, signature or\n  watermark;\n- an original design, not a copy of any known design, artist, brand or\n  character.\n",
+  "model": "openai/gpt-image-2",
+  "settings": {
+    "image_size": {
+      "width": 1024,
+      "height": 1024
+    },
+    "quality": "medium",
+    "num_images": 1,
+    "output_format": "png"
+  },
+  "same_prompt_as": null,
+  "size": [
+    1024,
+    1024
+  ],
+  "seams": {
+    "left_right": 1.06,
+    "top_bottom": 1.56
+  },
+  "seamless": true,
+  "response": {},
+  "created": "2026-12-13T03:50:52+00:00"
+}

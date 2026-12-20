@@ -1,0 +1,167 @@
+{
+  "run": "tagger_a_v2_fal-google-gemini-3.8-flash_20261213-174213",
+  "labeler": "human",
+  "rubric": "v2",
+  "items": {
+    "tagger_a_v2_fal-google-gemini-3.8-flash_20261213-174213/geometric/22": {
+      "D1": {
+        "pass": false,
+        "reason": "odd untrue words: pillars, canyon, adobe, crayon, apartment"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v2_fal-google-gemini-3.8-flash_20261213-174213/kids/29": {
+      "D1": {
+        "pass": true,
+        "reason": ""
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": true
+    },
+    "tagger_a_v2_fal-google-gemini-3.8-flash_20261213-174213/holiday/40": {
+      "D1": {
+        "pass": false,
+        "reason": "words that have nothing to do with this design; weak tags: craft, table runner"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": false,
+        "reason": "Primitive, Star: not right, not the best words"
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v2_fal-google-gemini-3.8-flash_20261213-174213/textures/49": {
+      "D1": {
+        "pass": true,
+        "reason": ""
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": false,
+        "reason": "title not long enough"
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v2_fal-google-gemini-3.8-flash_20261213-174213/textures/59": {
+      "D1": {
+        "pass": false,
+        "reason": "really weird terms: interlaced lines"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    }
+  },
+  "notes": [
+    "D2 changed during pilot 2: audience is graded by fit and consistency, not against the intended audience.",
+    "Open: #49 title failed as too short; the plain solid title rule needs a decision.",
+    "Rubric change (2026-12-13): odd and weak words are D1, not D3; earlier D3 fails for them moved to D1."
+  ]
+}

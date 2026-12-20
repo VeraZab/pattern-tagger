@@ -1,0 +1,18 @@
+{
+  "run_id": "tagger_a_v8_fal-google-gemini-3.8-flash_20261219-125310",
+  "started": "2026-12-19T17:53:10+00:00",
+  "note": "other 25 real designs, never used before",
+  "step": "generation",
+  "prompt": "tagger_a_v8",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.7,
+  "image_folder": "data/benchmark/images",
+  "images": 25,
+  "git": {
+    "commit": "d9067c4",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-19T17:57:00+00:00",
+  "ok": 25,
+  "failed": 0
+}

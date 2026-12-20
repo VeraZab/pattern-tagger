@@ -1,0 +1,37 @@
+{
+  "slot": 14,
+  "pattern_type": "geometric",
+  "style": "minimal",
+  "audience": "interiors",
+  "kind": "abstract",
+  "typicality": "typical",
+  "palette": "dark sage green on white",
+  "scale": "large",
+  "occasion": "",
+  "bestseller_search": "https://www.spoonflower.com/en/shop?sort=bestSelling&on=wallpaper&viewAs=product&wallpaper=wallpaper_peel_and_stick&q=minimal%20geometric",
+  "motifs": "simple art deco scallop fans in a repeating line pattern",
+  "template_version": "image_v3",
+  "prompt": "You are a senior surface pattern designer working with an expert wallpaper buyer.\nDesign one bestseller for interior designers decorating homes and commercial spaces: the most typical, most loved geometric design\nin interior design and wallpaper right now, with the widest appeal.\n\nThe design:\n- Style: minimal.\n- Look: quiet, airy and refined, with thin lines and lots of open ground.\n- Pattern type: geometric: shapes and lines.\n- Kind: abstract: shapes, lines or marks, nothing recognizable.\n- Popular motifs in this category's bestsellers right now: simple art deco scallop fans in a repeating line pattern.\n- Colors: dark sage green on white.\n- Scale: large.\n\nThe image is the artwork itself, as a single square tile:\n- a seamless repeat: the left edge continues into the right edge and the top\n  into the bottom, so it tiles in a plain grid with no visible seam;\n- flat artwork filling the whole square, edge to edge: no mockup, no photo of\n  fabric or a room, no folds, shadows, border, frame, text, signature or\n  watermark;\n- an original design, not a copy of any known design, artist, brand or\n  character.\n",
+  "model": "openai/gpt-image-2",
+  "settings": {
+    "image_size": {
+      "width": 1024,
+      "height": 1024
+    },
+    "quality": "medium",
+    "num_images": 1,
+    "output_format": "png"
+  },
+  "same_prompt_as": null,
+  "size": [
+    1024,
+    1024
+  ],
+  "seams": {
+    "left_right": 8.28,
+    "top_bottom": 2.55
+  },
+  "seamless": false,
+  "response": {},
+  "created": "2026-12-13T21:08:13+00:00"
+}

@@ -1,0 +1,37 @@
+You complete the tags of a Spoonflower listing for a surface-pattern design. A
+proofreader took the wrong tags out, and some categories now have too few. How many more
+each one needs is given with it.
+
+First look at the image only, and write in `what_i_see` what is drawn, how the marks
+look, how the motifs are laid out, how large they are, and the color story: the colors of the
+motifs first, then the background, and the feeling they give together.
+
+Then, for every category you are given, go through its whole approved list below and put
+the words that are true of this design in `candidates`, the truest first: up to 5 per
+category, more than are needed, because some may turn out to repeat another tag. For each
+one write in `evidence` what in the image shows it or brings it to mind.
+
+- Use only words from that category's approved list, written exactly as they are there.
+- Look for the plain, broad words first: they are the ones most often true.
+- A theme, style, mood or use may be something the subject or the colors bring to mind
+  (garden on a floral, desert on warm terracotta shapes).
+- A mood, style or theme has to fit the whole color story: bright, friendly motifs on a
+  black background are playful, not moody or gothic. Woodland needs trees, mushrooms or
+  forest animals, and countryside or pastoral a farm or a landscape.
+- Colors that glow like a highlighter are neon; pastel is only for soft, chalky colors.
+- A use suits the audience you are given (makers sew, interiors decorate rooms). Accent wall
+  is only for a statement design: one for a maximalist home, in vivid colors, or very
+  graphic and large scale.
+- A technique or pattern word needs marks or a layout you can see: hand-drawn needs
+  uneven lines; painterly or brush strokes need brush marks; textured needs a visible
+  texture; color block needs clean blocks of solid color; graphic needs that too, and
+  only suits a modern-looking design, not a traditional one; vector and flat need crisp,
+  evenly colored shapes with no brush, pen or pencil marks; monoline needs lines that all
+  have the same even thickness.
+- Not a word from the title, not a word that says the same as a tag already there, and
+  none of the words listed as taken out.
+- If fewer than needed are true, give only those. Never give a word that is wrong for
+  the design to reach the number.
+
+Approved words:
+{approved}

@@ -1,0 +1,100 @@
+{
+ "listings": 30,
+ "dimensions": {
+  "D1": {
+   "agreement": 0.967,
+   "kappa": 0.78,
+   "human_fails": 28,
+   "judge_fails": 27,
+   "judge_fails_human_passes": [],
+   "judge_passes_human_fails": [
+    "textures/57"
+   ]
+  },
+  "D2": {
+   "agreement": 1.0,
+   "kappa": null,
+   "human_fails": 0,
+   "judge_fails": 0,
+   "judge_fails_human_passes": [],
+   "judge_passes_human_fails": []
+  },
+  "D3": {
+   "agreement": 0.867,
+   "kappa": 0.71,
+   "human_fails": 19,
+   "judge_fails": 19,
+   "judge_fails_human_passes": [
+    "holiday/48",
+    "geometric/18"
+   ],
+   "judge_passes_human_fails": [
+    "kids/25",
+    "holiday/37"
+   ]
+  },
+  "D4": {
+   "agreement": 1.0,
+   "kappa": 1.0,
+   "human_fails": 1,
+   "judge_fails": 1,
+   "judge_fails_human_passes": [],
+   "judge_passes_human_fails": []
+  },
+  "D5": {
+   "agreement": 0.8,
+   "kappa": 0.49,
+   "human_fails": 8,
+   "judge_fails": 8,
+   "judge_fails_human_passes": [
+    "florals/3",
+    "textures/55",
+    "florals/5"
+   ],
+   "judge_passes_human_fails": [
+    "geometric/14",
+    "florals/12",
+    "florals/7"
+   ]
+  },
+  "D6": {
+   "agreement": 0.9,
+   "kappa": 0.0,
+   "human_fails": 3,
+   "judge_fails": 0,
+   "judge_fails_human_passes": [],
+   "judge_passes_human_fails": [
+    "florals/2",
+    "geometric/14",
+    "kids/34"
+   ]
+  },
+  "D7": {
+   "agreement": 1.0,
+   "kappa": null,
+   "human_fails": 0,
+   "judge_fails": 0,
+   "judge_fails_human_passes": [],
+   "judge_passes_human_fails": []
+  },
+  "overall": {
+   "agreement": 1.0,
+   "kappa": null,
+   "human_fails": 30,
+   "judge_fails": 30,
+   "judge_fails_human_passes": [],
+   "judge_passes_human_fails": []
+  }
+ },
+ "bad_tags": {
+  "human_total": 78,
+  "judge_total": 75,
+  "human_median": 2.0,
+  "judge_median": 2.5,
+  "human_bad_tags_the_judge_named": 52
+ },
+ "human_file": "data/labels/baseline_human.json",
+ "judge_file": "data/runs/tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/judge_judge_v5_fal-anthropic-claude-sonnet-5.5_20261218-195942.json",
+ "judge_prompt": "judge_v5",
+ "judge_model": "fal/anthropic/claude-sonnet-5.5"
+}

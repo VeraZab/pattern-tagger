@@ -1,0 +1,135 @@
+{
+ "$defs": {
+  "Addition": {
+   "properties": {
+    "category": {
+     "enum": [
+      "pattern",
+      "technique"
+     ],
+     "title": "Category",
+     "type": "string"
+    },
+    "tag": {
+     "title": "Tag",
+     "type": "string"
+    },
+    "evidence": {
+     "description": "A few words: what in the image shows it",
+     "title": "Evidence",
+     "type": "string"
+    }
+   },
+   "required": [
+    "category",
+    "tag",
+    "evidence"
+   ],
+   "title": "Addition",
+   "type": "object"
+  },
+  "TagCheck": {
+   "properties": {
+    "tag": {
+     "description": "The tag, exactly as given",
+     "title": "Tag",
+     "type": "string"
+    },
+    "evidence": {
+     "description": "A few words: what in the image shows it or brings it to mind, or 'none'",
+     "title": "Evidence",
+     "type": "string"
+    },
+    "verdict": {
+     "enum": [
+      "keep",
+      "remove"
+     ],
+     "title": "Verdict",
+     "type": "string"
+    },
+    "replacement": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "Only for a removed tag: a truer word for the same category, or null",
+     "title": "Replacement"
+    }
+   },
+   "required": [
+    "tag",
+    "evidence",
+    "verdict"
+   ],
+   "title": "TagCheck",
+   "type": "object"
+  },
+  "TitleFix": {
+   "properties": {
+    "problem": {
+     "description": "What the title is missing",
+     "title": "Problem",
+     "type": "string"
+    },
+    "title": {
+     "description": "The whole title with one word added or swapped",
+     "title": "Title",
+     "type": "string"
+    }
+   },
+   "required": [
+    "problem",
+    "title"
+   ],
+   "title": "TitleFix",
+   "type": "object"
+  }
+ },
+ "properties": {
+  "what_i_see": {
+   "description": "From the image alone: what is drawn, the marks, layout, scale and palette",
+   "title": "What I See",
+   "type": "string"
+  },
+  "checks": {
+   "description": "One per tag, in the order given",
+   "items": {
+    "$ref": "#/$defs/TagCheck"
+   },
+   "title": "Checks",
+   "type": "array"
+  },
+  "add": {
+   "description": "Missing pattern or technique tags; usually empty",
+   "items": {
+    "$ref": "#/$defs/Addition"
+   },
+   "title": "Add",
+   "type": "array"
+  },
+  "title_fix": {
+   "anyOf": [
+    {
+     "$ref": "#/$defs/TitleFix"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "description": "Null unless the title names no subject or theme, or no pattern"
+  }
+ },
+ "required": [
+  "what_i_see",
+  "checks"
+ ],
+ "title": "Review",
+ "type": "object"
+}

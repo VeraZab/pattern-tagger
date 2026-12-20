@@ -1,0 +1,140 @@
+{
+ "run": "tagger_a_v8_fal-google-gemini-3.8-flash_20261219-125310+reviewer_v5_20261219-125701",
+ "labeler": "judge",
+ "rubric": "v2.7",
+ "prompt": "judge_v5",
+ "model": "fal/anthropic/claude-sonnet-5.5",
+ "temperature": 0.0,
+ "made_as": false,
+ "note": "the 2 listings that hit a rate limit in the 125924 grading",
+ "started": "2026-12-19T18:03:46+00:00",
+ "git": {
+  "commit": "d9067c4",
+  "uncommitted_changes": true
+ },
+ "items": {
+  "tagger_a_v8_fal-google-gemini-3.8-flash_20261219-125310+reviewer_v5_20261219-125701/florals/real-34": {
+   "D1": {
+    "pass": true,
+    "reason": "The tags match the image: nodding snowdrop blooms, slender leaves and stems, off-white on a sage green textured ground. Buds are visible on some stalks. Moss, olive green and eucalyptus are close enough shades for a muted sage. The linocut, stamped and hand-drawn tags fit the block-print look. Garden, woodland and meadow are themes the subject evokes. Outdoors and nature are vague but still true and searched.",
+    "close_call": false,
+    "bad_tags": []
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Interiors suits a quiet botanical print. The spoonflower_style values earthy, classic and whimsical fit the hand-printed nodding flowers.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "The subject category is mostly specific words (leaves, stems, petals, buds) with flowers as the general one. Snowdrops is in the title, so it is correctly not a tag. No title word is repeated in a tag except broad green as the color tag, which is allowed. The mood tags (serene, charming, nostalgic, understated, graceful) name different feelings and are not near-synonyms. Every category has about 5 tags or is close enough.",
+    "close_call": false
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Interiors audience, classic and earthy styles, cottage and traditional style tags, calm moods, a green and off-white palette and home-decor uses all tell the same story.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the main subject (Snowdrops), the technique (Block Print), the season and style (Spring, Cottagecore), and the defining color last (Sage Green). There is no filler and no wrong flower name. Snowdrops matches the drooping bell-shaped blooms in the image.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "Two natural sentence-like phrases that paint a picture, with nodding blooms, a calming backdrop and a reading nook. It does not just repeat the tags and matches the design. Accent wall is a slight stretch for a quiet print, but the rubric only restricts it in tags and titles.",
+    "close_call": true
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named.",
+    "close_call": false
+   },
+   "overall": true,
+   "usage": {
+    "completion_tokens": 2023,
+    "prompt_tokens": 7384,
+    "total_tokens": 9407,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.034998
+   }
+  },
+  "tagger_a_v8_fal-google-gemini-3.8-flash_20261219-125310+reviewer_v5_20261219-125701/geometric/real-33": {
+   "D1": {
+    "pass": false,
+    "reason": "The summary and nearly all tags fit the slate-navy watercolor herringbone dashes on white. Chevron, stripe, indigo, denim, nautical and japandi are plausibly true and searched. 'marks' is too vague to say anything about this design, and no buyer would search it. 'lines' is borderline but acceptable.",
+    "close_call": true,
+    "bad_tags": [
+     "marks"
+    ]
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Interiors suits a wallpaper-scale herringbone. The minimal and modern styles fit the sparse two-tone layout.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "Each category mixes specific and general words. No title word is repeated in a tag except broad 'blue', which is allowed. Overlaps such as nautical/maritime and lines/marks are not mood tags, so they pass. Technique has only 3 tags, which is slightly short, but few additional true tags are easy to add.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Interiors audience, minimal/modern styles, calm moods, coastal themes, blue colors and home uses all tell one coherent story. The mixed decor styles are acceptable.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the main subject (Herringbone) and adds true theme, style and technique words (Coastal, Scandi, Watercolor). The defining color comes last as 'Slate Blue'. There is no filler and no wrong motif.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "Two natural sentences-worth of evocative text that picture the design in a sunny entryway or kitchen nook. It doesn't repeat tag words. 'Chalky pigment' is a loose but fair description of the soft strokes.",
+    "close_call": true
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 1892,
+    "prompt_tokens": 7067,
+    "total_tokens": 8959,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.033054
+   }
+  }
+ },
+ "failed": {},
+ "finished": "2026-12-19T18:04:17+00:00",
+ "cost": 0.0681
+}

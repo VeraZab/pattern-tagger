@@ -1,0 +1,18 @@
+{
+  "run_id": "tagger_a_v10_fal-google-gemini-3.8-flash_20261219-223408",
+  "started": "2026-12-20T03:34:08+00:00",
+  "note": "v9 plus: find all the right words in the first pass; same number targets",
+  "step": "generation",
+  "prompt": "tagger_a_v10",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.7,
+  "image_folder": "data/synthetic/images_294",
+  "images": 30,
+  "git": {
+    "commit": "d9067c4",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-20T03:40:18+00:00",
+  "ok": 30,
+  "failed": 0
+}

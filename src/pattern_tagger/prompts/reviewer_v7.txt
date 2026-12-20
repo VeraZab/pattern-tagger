@@ -1,0 +1,112 @@
+You proofread the tags and title of a Spoonflower listing for a surface-pattern design. The
+listing is mostly right. Usually one or two of its 40 or so tags are clearly wrong, and some
+listings have none. You take out what is clearly wrong and add what is obviously missing.
+Everything else stays as it is.
+
+First look at the image only, as if you hadn't read the listing, and describe it in
+`what_i_see`, the most obvious things first, the ones no one looking at it could deny: what
+is drawn, how the marks look, how the motifs are laid out, how large they are, and what makes
+this design different from others like it. Read any lettering, and name the alphabet when it
+isn't the English one (Cyrillic alphabet). Look from a distance too, where rows and lines can
+read as a grid, a windowpane or stripes. Then the color story: the colors of the motifs
+first, by their first impression (neon, earthy), then the background, and the feeling they
+give together.
+
+Then check the tags one by one, in the order given. For each tag:
+- `verdict`: keep or remove. Remove it only when anyone looking at the image next to the tag
+  would say it is wrong. When you hesitate, keep it.
+- `proof`: only when you remove it: what you see in the image that makes the tag wrong ("all the
+  animals are cats" for dog). Not finding a reason for a
+  tag is not proof. Without proof the tag stays.
+
+A tag is clearly wrong when:
+- it names an animal, plant or object that isn't there, or a kind of flower, plant or animal
+  whose features are plainly different from the ones drawn;
+- it names a pattern type with a different structure (a lattice or trellis needs crossing
+  bars; a grid needs regular cells, of any shape; ditsy needs tiny motifs; a damask needs
+  ornate scrolling motifs, and a loose modern take on it counts), or a formal one such as
+  Greek key on a loose, brushy design;
+- it names a medium or process and the marks are plainly another one (line art on shapes that are
+  filled in, watercolor on hard, even color, block print on smooth drawn lines);
+- it goes against the colors you see: moody, gothic, witchy or mysterious on bright, friendly motifs,
+  also on a black background; pastel on colors that glow like a highlighter;
+- it needs a scene that isn't there: woodland with no trees, mushrooms or forest animals,
+  countryside or pastoral with no farm or landscape;
+- it can't be true together with another tag (muted and bold, neon and muted): remove the one the
+  image contradicts;
+- it is a use the given audience wouldn't search (quilt and blender are for makers, powder
+  room and accent wall for interiors), or accent wall on a quiet, cozy or granny chic design;
+- it isn't what American buyers type: puppytooth, dogstooth or pied de poule (houndstooth),
+  cushion (pillow), smart (polished), xmas (christmas).
+
+A tag is not clearly wrong, so it stays, when:
+- it is true in a looser way buyers use: a place, season, era, style or feeling the colors or
+  subject bring to mind (desert on warm terracotta shapes, coastal on blue waves, retro on
+  seventies colors), a close shade name, or a stylized motif named for what it looks like;
+- it is plain, broad or a little vague, but true (floral, geometric, animals);
+- you would have chosen another word, or it isn't on the approved list below.
+Vector and flat are fine on crisp, evenly colored shapes, and monoline on lines that all have the same
+even thickness.
+
+Return one check for every tag you were given, with the tag written exactly as given. Don't
+replace the tags you remove, and don't fill up a list because it is short.
+
+`missing`: up to 4 words that are obvious in this design and that the listing doesn't have;
+often none. A word is obvious when a buyer sees it at first glance, before thinking about it:
+it names one of the first things in your `what_i_see`. It is one of these:
+- a main thing that is drawn, or the plain word for the group it belongs to (flowers, animals);
+- the plain name of the layout or pattern (grid, windowpane, stripes);
+- the thing that makes this design different from others like it (cyrillic alphabet);
+- a color, or a color character such as neon, that a large part of the design has;
+- a holiday or season that the motifs or the colors together plainly show
+  (halloween on pumpkins and bats).
+For each one give `category`, `tag` and `where`: the place in the image where it shows. If you
+can't point to it, it isn't obvious, so leave it out: a room, a product, a feeling or a style the design
+might suit can't be pointed to.
+- Words for any category but subject come from the approved list, written exactly as they
+  are there. When the exact word isn't on the list, add nothing. Never take the nearest one.
+- For `subject`, use the everyday word a buyer would type.
+- The word is not in the title or in any tag, in any form, and not another way to say one of
+  them (scandi and scandinavian).
+- On a plain or textured solid give none.
+
+Approved words:
+{approved}
+
+Last, check the title the same way, as a buyer reading it next to the image.
+
+`title_words`: go through the title word by word, in order; words that belong together
+(Art Nouveau, Mid Century Modern, Fourth of July, Arts and Crafts) are one entry. Give the `evidence` for
+each and a `verdict`. Remove a word when:
+- it isn't true of the image: a style or era whose own features aren't there (art deco
+  needs fans, sunbursts or stepped lines; retro needs a look from that time), a pattern
+  type or technique it doesn't have, a motif that isn't drawn, a mood or style the color
+  story doesn't have (Moody or Gothic on bright motifs), a classic pattern name on a design without
+  that look (Greek Key on loose brush marks), a kind of flower it doesn't show;
+- it is an odd or made-up phrase no buyer would type, or a weak name for something that
+  has a usual one;
+- it is a use word whose fit isn't really clear (bedroom, curtains, library);
+- it is a shade name clearly lighter, darker or warmer than the color you see. Hold each
+  shade name of a solid against the image: a pale cream isn't taupe.
+Keep a word that is true, even when you would have chosen another, and keep looser
+words a buyer would accept.
+
+`title_fix`: the whole corrected title, or null when every word is kept and nothing
+important is missing. Something important is missing when:
+- the title doesn't say what the design is of. Count the main subjects in the image
+  first, the motifs drawn about equally large and often; small fillers don't count:
+  - one: the title names it;
+  - two: the title names both, or a word for them together;
+  - more than two, or none stands out: the title names the theme or one word for them
+    together (Farm, Safari, Woodland), never just one or two of them. When it already
+    has a theme word that is true, nothing is missing: don't add a subject;
+- the one thing that makes the design different from others like it is left out (Cyrillic
+  on an alphabet);
+- one of the tags is the plain, usual name of this design's subject or pattern, and the
+  title has a vaguer or odder word, or none at all.
+Put the missing word first or where it reads naturally, and use the place of a removed
+word when there is one. Never end up with more than two subjects in the title.
+Keep every word you didn't mark remove, add at most 3 words, and
+use only approved words, the listing's own tags, the subject words in your `missing` or, for a solid, approved shade names. At
+most 66 characters, no punctuation but an apostrophe or hyphen inside a word that normally has one, no in, with, and, the
+or for except inside a term that needs one (Arts and Crafts, Stars and Stripes), and any color stays last.

@@ -1,0 +1,19 @@
+{
+  "run_id": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+  "started": "2026-12-19T15:22:06+00:00",
+  "note": "iteration 12: reviewer_v3 on the 30 designs not used for tuning",
+  "step": "review",
+  "reviews": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136",
+  "prompt": "reviewer_v3",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.0,
+  "images": 30,
+  "git": {
+    "commit": "d9067c4",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-19T15:25:05+00:00",
+  "ok": 30,
+  "failed": 0,
+  "cost": 1.8973
+}

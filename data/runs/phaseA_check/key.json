@@ -1,0 +1,124 @@
+{
+ "phaseA_check/c01": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/textures/56",
+  "seeded": null,
+  "change": {}
+ },
+ "phaseA_check/c02": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/textures/59",
+  "seeded": null,
+  "change": {}
+ },
+ "phaseA_check/c03": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/florals/6",
+  "seeded": null,
+  "change": {}
+ },
+ "phaseA_check/c04": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/geometric/24",
+  "seeded": "D7",
+  "change": {
+   "style": [
+    "japandi",
+    "scandi",
+    "bohemian",
+    "kandinsky",
+    "contemporary"
+   ]
+  }
+ },
+ "phaseA_check/c05": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/kids/30",
+  "seeded": null,
+  "change": {}
+ },
+ "phaseA_check/c06": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/kids/36",
+  "seeded": "D4",
+  "change": {
+   "use": [
+    "quilt",
+    "fat quarter",
+    "tote bag",
+    "apron",
+    "baby shower"
+   ]
+  }
+ },
+ "phaseA_check/c07": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/holiday/41",
+  "seeded": null,
+  "change": {}
+ },
+ "phaseA_check/c08": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/florals/8",
+  "seeded": "D2",
+  "change": {
+   "spoonflower_style": [
+    "minimal",
+    "modern"
+   ]
+  }
+ },
+ "phaseA_check/c09": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/holiday/44",
+  "seeded": "D7",
+  "change": {
+   "style": [
+    "dopamine decor",
+    "y2k",
+    "grandmillennial",
+    "lilly pulitzer",
+    "eclectic"
+   ]
+  }
+ },
+ "phaseA_check/c10": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/florals/1",
+  "seeded": null,
+  "change": {}
+ },
+ "phaseA_check/c11": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/geometric/22",
+  "seeded": null,
+  "change": {}
+ },
+ "phaseA_check/c12": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/geometric/17",
+  "seeded": null,
+  "change": {}
+ },
+ "phaseA_check/c13": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/textures/58",
+  "seeded": "D4",
+  "change": {
+   "mood": [
+    "meditative",
+    "soothing",
+    "dramatic",
+    "moody",
+    "restful"
+   ]
+  }
+ },
+ "phaseA_check/c14": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/textures/52",
+  "seeded": "D2",
+  "change": {
+   "spoonflower_style": [
+    "whimsical",
+    "maximal"
+   ]
+  }
+ },
+ "phaseA_check/c15": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/kids/31",
+  "seeded": null,
+  "change": {}
+ },
+ "phaseA_check/c16": {
+  "source": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/holiday/38",
+  "seeded": null,
+  "change": {}
+ }
+}

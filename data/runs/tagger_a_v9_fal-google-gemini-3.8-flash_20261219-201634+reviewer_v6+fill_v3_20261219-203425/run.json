@@ -1,0 +1,40 @@
+{
+  "run_id": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6+fill_v3_20261219-203425",
+  "started": "2026-12-20T01:20:23+00:00",
+  "note": "refill v3 on the same v9 + second look v6 answers",
+  "step": "refill",
+  "reviews": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634",
+  "prompt": "reviewer_v6",
+  "fill_prompt": "fill_v3",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.0,
+  "images": 30,
+  "git": {
+    "commit": "d9067c4",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-20T01:34:55+00:00",
+  "ok": 30,
+  "failed": 0,
+  "cost": 0.0752,
+  "redone": [
+    {
+      "why": "error 429",
+      "listings": [
+        "florals/5",
+        "florals/7",
+        "geometric/14",
+        "geometric/16",
+        "geometric/18",
+        "geometric/21",
+        "geometric/23",
+        "holiday/37",
+        "holiday/39",
+        "kids/25",
+        "kids/29"
+      ],
+      "started": "2026-12-20T01:24:17+00:00"
+    }
+  ],
+  "refills": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6_20261219-202023"
+}

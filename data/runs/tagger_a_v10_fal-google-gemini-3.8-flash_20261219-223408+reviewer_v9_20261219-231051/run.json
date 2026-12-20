@@ -1,0 +1,49 @@
+{
+  "run_id": "tagger_a_v10_fal-google-gemini-3.8-flash_20261219-223408+reviewer_v9_20261219-231051",
+  "started": "2026-12-20T04:10:51+00:00",
+  "note": "",
+  "step": "review",
+  "reviews": "tagger_a_v10_fal-google-gemini-3.8-flash_20261219-223408",
+  "prompt": "reviewer_v9",
+  "fill_prompt": "",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.0,
+  "images": 30,
+  "git": {
+    "commit": "d9067c4",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-20T04:22:16+00:00",
+  "ok": 30,
+  "failed": 0,
+  "cost": 1.8042,
+  "short_lists": {
+    "found": 7,
+    "still_short": {
+      "geometric/14": [
+        {
+          "category": "theme",
+          "tags": [
+            "1920s",
+            "jazz age"
+          ],
+          "reason": "Nothing more is obvious on this abstract geometric design.",
+          "refused": []
+        }
+      ],
+      "textures/51": [
+        {
+          "category": "subject",
+          "tags": [
+            "rattan",
+            "wicker"
+          ],
+          "reason": "",
+          "refused": [
+            "cane: repeats: the title says cane"
+          ]
+        }
+      ]
+    }
+  }
+}

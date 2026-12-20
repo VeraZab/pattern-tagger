@@ -1,0 +1,138 @@
+{
+ "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6+fill_v3_20261219-203425",
+ "labeler": "judge",
+ "rubric": "v2.7",
+ "prompt": "judge_v5",
+ "model": "fal/anthropic/claude-sonnet-5.5",
+ "temperature": 0.0,
+ "made_as": false,
+ "note": "refill v3, changed listings only",
+ "started": "2026-12-20T01:34:55+00:00",
+ "git": {
+  "commit": "d9067c4",
+  "uncommitted_changes": true
+ },
+ "items": {
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6+fill_v3_20261219-203425/holiday/45": {
+   "D1": {
+    "pass": true,
+    "reason": "The squares, the burnt orange, olive, mustard and cream colors, and the hand-drawn, textured look all match the image. Theme and style tags (harvest, thanksgiving, 1970s, picnic, cabin, cottagecore, boho) are evoked by the palette and check look, and buyers search them. No tag is a technical, file-making or vague word.",
+    "close_call": false,
+    "bad_tags": []
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Makers suits a quilt or blender-type check. The spoonflower_style tags earthy, classic and modern fit a simple earthy grid.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": false,
+    "reason": "The subject category has only one tag (squares), and technique has only three (textured, wobbly, color block). Both stop well short of about 5, though more true tags could have been added: checks or blocks for subject, hand painted or painterly for technique. The other categories are fine, and the mood tags (warm, comforting) are close but different enough to pass.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Makers, the earthy palette, retro and rustic styles, warm moods and the home-textile and quilt uses all agree. Mixing modern with traditional passes.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "It names the main subject (Checkerboard) and uses true look and mood words (Retro, Fall, Hand-Drawn, Cozy). Quilt is a clear fit for makers. There is no filler and no color before other words.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "It is one natural sentence with new words (ochre, terracotta, moss, cushions, placemats, patchwork) that suggest the look and uses. It is true to the design.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 2134,
+    "prompt_tokens": 7307,
+    "total_tokens": 9441,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.035954
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6+fill_v3_20261219-203425/kids/25": {
+   "D1": {
+    "pass": true,
+    "reason": "Every tag fits the image: fish, seaweed sprigs, a few scallop shells, bubbles, wavy lines and pebble dots are all drawn. The blue and tan/sand palette is accurate. The sea themes, the hand-drawn look, and the baby and nursery uses are all searched words. Folk art is a slight stretch for the striped fish, but it is plausible.",
+    "close_call": false,
+    "bad_tags": []
+   },
+   "D2": {
+    "pass": true,
+    "reason": "A nursery fish print suits makers sewing bedding and apparel. Whimsical fits the friendly little fish.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "Each category mixes specific and general words. No tag repeats a title word. The mood tags (calm, playful, sweet, understated, charming) are not near-synonyms. Fish is in the title, so it correctly has no subject tag. Every multi-tag category has about 5 tags, and technique has only 3 because nothing else true and useful comes easily.",
+    "close_call": false
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Makers, whimsical, minimalist and contemporary style, calm and sweet mood, baby and nursery uses, and the blue and sand colors all describe the same soft nursery print.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the main subject (Fish) and the theme (Ocean), plus true style and mood words (Gentle, Scandi, Toss) and a clear use (Nursery). It has no filler and no color. No more specific true word is missing.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "Two short natural sentences that suggest the look and the use (children's bedding and apparel), in words the title and tags don't use. 'Soft sky backdrop' is a loose reading of the pale blue ground of an underwater scene, but it fairly suggests the look.",
+    "close_call": true
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named.",
+    "close_call": false
+   },
+   "overall": true,
+   "usage": {
+    "completion_tokens": 1966,
+    "prompt_tokens": 7090,
+    "total_tokens": 9056,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.03384
+   }
+  }
+ },
+ "failed": {},
+ "finished": "2026-12-20T01:35:14+00:00",
+ "cost": 0.0698
+}

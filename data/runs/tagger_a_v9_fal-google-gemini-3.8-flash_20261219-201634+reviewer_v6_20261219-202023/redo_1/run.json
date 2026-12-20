@@ -1,0 +1,20 @@
+{
+  "run_id": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6_20261219-202417",
+  "started": "2026-12-20T01:24:17+00:00",
+  "note": "redo of listings refused with error 429",
+  "step": "review",
+  "reviews": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634",
+  "prompt": "reviewer_v6",
+  "fill_prompt": "fill_v2",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.0,
+  "images": 11,
+  "git": {
+    "commit": "d9067c4",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-20T01:29:28+00:00",
+  "ok": 11,
+  "failed": 0,
+  "cost": 0.793
+}

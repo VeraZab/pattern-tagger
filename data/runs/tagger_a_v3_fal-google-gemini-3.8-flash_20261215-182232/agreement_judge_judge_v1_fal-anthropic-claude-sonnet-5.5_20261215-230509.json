@@ -1,0 +1,144 @@
+{
+ "listings": 30,
+ "dimensions": {
+  "D1": {
+   "agreement": 0.933,
+   "kappa": 0.0,
+   "human_fails": 28,
+   "judge_fails": 30,
+   "judge_fails_human_passes": [
+    "textures/49",
+    "kids/28"
+   ],
+   "judge_passes_human_fails": []
+  },
+  "D2": {
+   "agreement": 0.867,
+   "kappa": 0.0,
+   "human_fails": 0,
+   "judge_fails": 4,
+   "judge_fails_human_passes": [
+    "geometric/20",
+    "textures/57",
+    "geometric/18",
+    "textures/54"
+   ],
+   "judge_passes_human_fails": []
+  },
+  "D3": {
+   "agreement": 0.6,
+   "kappa": -0.07,
+   "human_fails": 19,
+   "judge_fails": 29,
+   "judge_fails_human_passes": [
+    "florals/2",
+    "florals/3",
+    "geometric/16",
+    "geometric/23",
+    "kids/35",
+    "holiday/48",
+    "florals/7",
+    "geometric/20",
+    "holiday/43",
+    "florals/10",
+    "geometric/18"
+   ],
+   "judge_passes_human_fails": [
+    "textures/49"
+   ]
+  },
+  "D4": {
+   "agreement": 0.6,
+   "kappa": 0.09,
+   "human_fails": 1,
+   "judge_fails": 13,
+   "judge_fails_human_passes": [
+    "florals/2",
+    "geometric/14",
+    "kids/25",
+    "holiday/37",
+    "textures/51",
+    "geometric/23",
+    "geometric/20",
+    "textures/55",
+    "florals/10",
+    "geometric/21",
+    "holiday/45",
+    "geometric/18"
+   ],
+   "judge_passes_human_fails": []
+  },
+  "D5": {
+   "agreement": 0.4,
+   "kappa": 0.06,
+   "human_fails": 8,
+   "judge_fails": 24,
+   "judge_fails_human_passes": [
+    "kids/25",
+    "florals/3",
+    "geometric/16",
+    "kids/28",
+    "textures/51",
+    "holiday/39",
+    "geometric/23",
+    "kids/35",
+    "holiday/48",
+    "geometric/20",
+    "textures/55",
+    "geometric/21",
+    "kids/34",
+    "holiday/45",
+    "florals/5",
+    "textures/54",
+    "holiday/42"
+   ],
+   "judge_passes_human_fails": [
+    "kids/29"
+   ]
+  },
+  "D6": {
+   "agreement": 0.833,
+   "kappa": -0.09,
+   "human_fails": 3,
+   "judge_fails": 2,
+   "judge_fails_human_passes": [
+    "geometric/23",
+    "geometric/18"
+   ],
+   "judge_passes_human_fails": [
+    "florals/2",
+    "geometric/14",
+    "kids/34"
+   ]
+  },
+  "D7": {
+   "agreement": 0.967,
+   "kappa": 0.0,
+   "human_fails": 0,
+   "judge_fails": 1,
+   "judge_fails_human_passes": [
+    "geometric/14"
+   ],
+   "judge_passes_human_fails": []
+  },
+  "overall": {
+   "agreement": 1.0,
+   "kappa": null,
+   "human_fails": 30,
+   "judge_fails": 30,
+   "judge_fails_human_passes": [],
+   "judge_passes_human_fails": []
+  }
+ },
+ "bad_tags": {
+  "human_total": 78,
+  "judge_total": 158,
+  "human_median": 2.0,
+  "judge_median": 4.0,
+  "human_bad_tags_the_judge_named": 25
+ },
+ "human_file": "data/labels/baseline_human.json",
+ "judge_file": "data/runs/tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/judge_judge_v1_fal-anthropic-claude-sonnet-5.5_20261215-230509.json",
+ "judge_prompt": "judge_v1",
+ "judge_model": "fal/anthropic/claude-sonnet-5.5"
+}

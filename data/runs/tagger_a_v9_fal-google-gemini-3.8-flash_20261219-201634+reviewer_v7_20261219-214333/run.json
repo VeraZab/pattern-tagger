@@ -1,0 +1,20 @@
+{
+  "run_id": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333",
+  "started": "2026-12-20T02:43:33+00:00",
+  "note": "only obvious words in, only proven-wrong words out; no refill",
+  "step": "review",
+  "reviews": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634",
+  "prompt": "reviewer_v7",
+  "fill_prompt": "",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.0,
+  "images": 30,
+  "git": {
+    "commit": "d9067c4",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-20T02:49:17+00:00",
+  "ok": 30,
+  "failed": 0,
+  "cost": 1.071
+}

@@ -10,6 +10,8 @@ __pycache__/
 # Real designs are the artist's own work: keep them out of the repo
 data/benchmark/images/*
 !data/benchmark/images/.gitkeep
+# Benchmark picks link to the author's shop: keep private
+data/benchmark/picks.md
 
 # OS / editor
 .DS_Store
@@ -25,3 +27,33 @@ data/bestsellers/
 
 # 2 x 2 repeat views: derived from the tiles, large, kept local
 data/synthetic/previews/
+# Labeling page with the real designs embedded: keep private
+data/benchmark/style_audience.html
+data/benchmark/maximal_candidates.html
+data/benchmark/picks.html
+data/benchmark/gold.html
+data/benchmark/vocabulary.html
+data/benchmark/gold_*.json
+data/benchmark/run_view.html
+data/benchmark/old_tags.json
+data/benchmark/label.html
+data/benchmark/labels_wip.json
+data/benchmark/compare.html
+data/benchmark/check.html
+data/benchmark/compare_check.html
+data/benchmark/badtags.html
+data/benchmark/fails*.html
+data/benchmark/fails*.json
+data/benchmark/notes*.json
+data/benchmark/newwords.html
+data/benchmark/latest_run.html
+data/benchmark/prompts.html
+data/benchmark/prompts_side.html
+data/benchmark/prompts_all.html
+data/benchmark/tagger.html
+data/benchmark/pages/
+data/benchmark/results*.html
+# Which shop listing each real design is (real-01 -> listing link): keep private
+data/benchmark/real_designs.json
+# Runs on real designs hold shop numbers; data/runs_real_designs/ has the anonymized copies
+data/runs/tagger_a_v8_*/

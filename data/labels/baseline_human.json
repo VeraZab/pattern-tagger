@@ -1,0 +1,1074 @@
+{
+  "run": "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232",
+  "labeler": "human",
+  "rubric": "v2.7",
+  "items": {
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/florals/2": {
+      "D1": {
+        "pass": false,
+        "reason": "accent wall, japandi, but pretty good, just i dont think those two words are representative; allover is a bad word on any design (Phase A review, 2026-12-18)",
+        "bad_tags": [
+          "japandi",
+          "allover"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": false,
+        "reason": "accent wall (moved from D1: title word)"
+      },
+      "D6": {
+        "pass": false,
+        "reason": "hand-rendered thats a weird ai word"
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/geometric/14": {
+      "D1": {
+        "pass": false,
+        "reason": "japandi? ogee? lattice? monoline? vector.. no dont say, digital illustration no, home decor no, plume motifs..; accent wall: not a statement design (rubric v2.7, 2026-12-18)",
+        "bad_tags": [
+          "japandi",
+          "ogee",
+          "lattice",
+          "monoline",
+          "vector",
+          "digital illustration",
+          "home decor",
+          "accent wall"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "calm and serene are near-synonyms in mood (Phase A review, 2026-12-16)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": false,
+        "reason": "\"Geometric\" is too general while Scallop, just as true and more specific, is missing from the title (rubric v2.7; Phase A review, 2026-12-18)"
+      },
+      "D6": {
+        "pass": false,
+        "reason": "plume motifs"
+      },
+      "D7": {
+        "pass": true,
+        "reason": "well it wrote gatsby, i like it, but wonder what the ip thought there was"
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/kids/25": {
+      "D1": {
+        "pass": false,
+        "reason": "allover is not a great descriptor word, its not vector, flat, it looks more like drawn with crayon, digital art no, ",
+        "bad_tags": [
+          "allover",
+          "vector",
+          "flat",
+          "digital art"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "subject tags have no general word such as sea life (Phase A review, 2026-12-18)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/textures/49": {
+      "D1": {
+        "pass": true,
+        "reason": "",
+        "bad_tags": []
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "peaceful, quiet and relaxing are equally close moods (Phase A review, 2026-12-17)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/holiday/37": {
+      "D1": {
+        "pass": false,
+        "reason": "digital graphic, vector; allover is a bad word on any design (Phase A review, 2026-12-18)",
+        "bad_tags": [
+          "digital graphic",
+          "vector",
+          "allover"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "subject tags have no general word such as stars (Phase A review, 2026-12-18)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/florals/3": {
+      "D1": {
+        "pass": false,
+        "reason": "period drama, ",
+        "bad_tags": [
+          "period drama"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/geometric/16": {
+      "D1": {
+        "pass": false,
+        "reason": "chinoiserie, vector, flat graphic, digital illustration, crisp edges",
+        "bad_tags": [
+          "chinoiserie",
+          "vector",
+          "flat graphic",
+          "digital illustration",
+          "crisp edges"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/kids/28": {
+      "D1": {
+        "pass": true,
+        "reason": "",
+        "bad_tags": []
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "serene and tranquil are equally close moods (Phase A review, 2026-12-17)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/textures/51": {
+      "D1": {
+        "pass": false,
+        "reason": " chinoiserie, allover, pen sketch; accent wall: not a bold statement design (rubric v2.7, 2026-12-18)",
+        "bad_tags": [
+          "chinoiserie",
+          "allover",
+          "pen sketch",
+          "accent wall"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "\"traditional\" is used twice: style \"southern traditional\" and style \"traditional\", \"weave\" is used twice: subject \"weave\" and pattern \"open weave\" for rooms can be allowed"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/holiday/39": {
+      "D1": {
+        "pass": false,
+        "reason": "allover is a bad word on any design (Phase A review, 2026-12-18); creepy: the pumpkins and cats are smiling and friendly (Phase A review, 2026-12-18)",
+        "bad_tags": [
+          "allover",
+          "creepy"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "playful and fun are equally close moods (Phase A review, 2026-12-17)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": "two main subjects are allowed (rubric v2.7, 2026-12-18)"
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/florals/12": {
+      "D1": {
+        "pass": false,
+        "reason": "fat quarter, reproduction fabric; reproduction fabric moved to D3 (2026-12-18)",
+        "bad_tags": [
+          "fat quarter"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "reproduction fabric is a product word (moved from D1) (Phase A review, 2026-12-18)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": false,
+        "reason": "Botanical is too broad while Floral, more specific and true, is missing from the title (agreed with the judge in Phase A review, 2026-12-18)"
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/geometric/23": {
+      "D1": {
+        "pass": false,
+        "reason": "allover is a bad word on any design (Phase A review, 2026-12-18); accent wall: not a statement design (rubric v2.7, 2026-12-18)",
+        "bad_tags": [
+          "allover",
+          "accent wall"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": "\"room\" is used twice: use \"powder room\" and use \"living room\".. if words really belong together should be fine"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/kids/35": {
+      "D1": {
+        "pass": false,
+        "reason": "i understand why subject does not contain words from summary, because title has them, and i said not to reuse words, so thats an incompatible rule, and im fine with subject + title being evaaluated for this. , bovine, foliage, digital illustration; allover is a bad word on any design (Phase A review, 2026-12-18)",
+        "bad_tags": [
+          "bovine",
+          "foliage",
+          "digital illustration",
+          "allover"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/textures/60": {
+      "D1": {
+        "pass": false,
+        "reason": "accent wall: not a statement design (rubric v2.7, 2026-12-18)",
+        "bad_tags": [
+          "accent wall"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "calm and peaceful are equally close moods (Phase A review, 2026-12-17)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/holiday/48": {
+      "D1": {
+        "pass": false,
+        "reason": "crisscross",
+        "bad_tags": [
+          "crisscross"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/florals/7": {
+      "D1": {
+        "pass": false,
+        "reason": "grandmillennial, art nouveau, tapestry (chintz moved to D5: title word); allover is a bad word on any design (Phase A review, 2026-12-18)",
+        "bad_tags": [
+          "grandmillennial",
+          "art nouveau",
+          "tapestry",
+          "allover"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": false,
+        "reason": "chintz: the design isn't a chintz (confirmed in Phase A review, 2026-12-18)"
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/geometric/20": {
+      "D1": {
+        "pass": false,
+        "reason": "hard edge, digital vector; art deco and quadrants too (agreed with the judge in Phase A review, 2026-12-16)",
+        "bad_tags": [
+          "digital vector",
+          "hard edge",
+          "art deco",
+          "quadrants"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/kids/32": {
+      "D1": {
+        "pass": false,
+        "reason": "digital illustration; allover is a bad word on any design (Phase A review, 2026-12-18)",
+        "bad_tags": [
+          "digital illustration",
+          "allover"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "playful and fun are equally close moods (Phase A review, 2026-12-17)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/textures/55": {
+      "D1": {
+        "pass": false,
+        "reason": "digital illustration",
+        "bad_tags": [
+          "digital illustration"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "reptile scales + reptile: one tag is the other with a word added (D3 rule, 2026-12-15). Earlier note: \"reptile\" is used twice: subject \"reptile scales\" and subject \"reptile\" \"animal\" is used twice: theme \"wild animal\" and pattern \"animal print\" \"room\" is used twice: use \"powder room\" and use \"dining room\".. im ok with all those repeats, how to incorporate that?"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/holiday/43": {
+      "D1": {
+        "pass": false,
+        "reason": "illustration, frock; allover is a bad word on any design (Phase A review, 2026-12-18); lithograph cleared: fits the old printed card look (2026-12-18)",
+        "bad_tags": [
+          "illustration",
+          "frock",
+          "allover"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": false,
+        "reason": "Floral is too broad while Roses, more specific and true, is missing from the title (agreed with the judge in Phase A review, 2026-12-18)"
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/florals/10": {
+      "D1": {
+        "pass": false,
+        "reason": "grandmillennial? allover  (peony moved to D5: title word)",
+        "bad_tags": [
+          "grandmillennial",
+          "allover"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": false,
+        "reason": "peony: the flower isn't a peony or a rose (confirmed in Phase A review, 2026-12-18)"
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/geometric/21": {
+      "D1": {
+        "pass": false,
+        "reason": "stripes parallel lines  vector flat digital; almost all the words in the technique are useless, but description gave a nice word, like graphic.. (moved from D3, 2026-12-15)",
+        "bad_tags": [
+          "stripes",
+          "parallel lines",
+          "vector",
+          "flat",
+          "digital"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "energetic and lively are equally close moods (Phase A review, 2026-12-17)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/kids/34": {
+      "D1": {
+        "pass": false,
+        "reason": "vector digital illustration flat; allover is a bad word on any design (Phase A review, 2026-12-18)",
+        "bad_tags": [
+          "vector",
+          "digital illustration",
+          "flat",
+          "allover"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "sweet and cute are equally close moods (Phase A review, 2026-12-17)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": false,
+        "reason": "equines"
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/textures/57": {
+      "D1": {
+        "pass": false,
+        "reason": "rustic, i wonder if for colors we could add a theme, sometimes some colors are really reminiscent of places mayb ehtat should be in the prompt",
+        "bad_tags": [
+          "rustic"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "sophisticated and elegant are near-synonyms in mood (agreed with the judge in Phase A review, 2026-12-16)"
+      },
+      "D4": {
+        "pass": false,
+        "reason": "calm next to dramatic and moody, and rustic on a plain navy solid: no one story (agreed with the judge in Phase A review, 2026-12-16)"
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/holiday/45": {
+      "D1": {
+        "pass": false,
+        "reason": "flat digital",
+        "bad_tags": [
+          "flat",
+          "digital"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "\"geometric\" is used twice: subject \"geometric shapes\" and pattern \"geometric\""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/florals/5": {
+      "D1": {
+        "pass": false,
+        "reason": "chintz; allover is a bad word on any design (Phase A review, 2026-12-18)",
+        "bad_tags": [
+          "chintz",
+          "allover"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "cheerful and happy are equally close moods (Phase A review, 2026-12-17)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/geometric/18": {
+      "D1": {
+        "pass": false,
+        "reason": " canyon matte",
+        "bad_tags": [
+          "canyon",
+          "matte"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": "\"room\" is used twice: use \"powder room\" and use \"living room\"..ok with this"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": false,
+        "reason": "Blobs is an odd word; Circles and Stripes are missing from the title (agreed with the judge in Phase A review, 2026-12-18)"
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/kids/29": {
+      "D1": {
+        "pass": false,
+        "reason": "grandmillennial illustrated ink line; allover is a bad word on any design (Phase A review, 2026-12-18)",
+        "bad_tags": [
+          "grandmillennial",
+          "illustrated",
+          "ink line",
+          "allover"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "subject tags are all specific animals with no general word such as animals (rubric v2.5; Phase A review, 2026-12-17)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": false,
+        "reason": "it included Fawn Bunny Bear .. thats way more than one subject so oversaturated title iwth that.. it should just include theme if no apparent subject"
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/textures/54": {
+      "D1": {
+        "pass": false,
+        "reason": "wavy lines is pretty representative and its not there, block print? wax resist?",
+        "bad_tags": [
+          "wax resist",
+          "block print"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "relaxed and serene are equally close moods (Phase A review, 2026-12-17)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232/holiday/42": {
+      "D1": {
+        "pass": false,
+        "reason": "allover is a bad word on any design (Phase A review, 2026-12-18); digital: how the file was made, never searched (2026-12-18)",
+        "bad_tags": [
+          "allover",
+          "digital"
+        ]
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": false,
+        "reason": "sweet and cute are equally close moods (Phase A review, 2026-12-17)"
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    }
+  },
+  "note": "D1.bad_tags = the listing tags named in the D1 reason (matched by code, 2026-12-15); title words are graded in D5."
+}

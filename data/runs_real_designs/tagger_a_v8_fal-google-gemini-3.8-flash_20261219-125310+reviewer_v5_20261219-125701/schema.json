@@ -1,0 +1,191 @@
+{
+ "$defs": {
+  "Addition": {
+   "properties": {
+    "category": {
+     "enum": [
+      "subject",
+      "theme",
+      "style",
+      "pattern",
+      "mood",
+      "color",
+      "technique",
+      "use"
+     ],
+     "title": "Category",
+     "type": "string"
+    },
+    "tag": {
+     "title": "Tag",
+     "type": "string"
+    },
+    "evidence": {
+     "description": "A few words: what in the image shows it",
+     "title": "Evidence",
+     "type": "string"
+    }
+   },
+   "required": [
+    "category",
+    "tag",
+    "evidence"
+   ],
+   "title": "Addition",
+   "type": "object"
+  },
+  "TagCheck": {
+   "properties": {
+    "tag": {
+     "description": "The tag, exactly as given",
+     "title": "Tag",
+     "type": "string"
+    },
+    "evidence": {
+     "description": "A few words: what in the image shows it or brings it to mind, or 'none'",
+     "title": "Evidence",
+     "type": "string"
+    },
+    "verdict": {
+     "enum": [
+      "keep",
+      "remove"
+     ],
+     "title": "Verdict",
+     "type": "string"
+    },
+    "replacement": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "Only for a removed tag: a word from the approved list of the same category, or null",
+     "title": "Replacement"
+    },
+    "replacement_evidence": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "Only with a replacement: what in the image shows the new word",
+     "title": "Replacement Evidence"
+    }
+   },
+   "required": [
+    "tag",
+    "evidence",
+    "verdict"
+   ],
+   "title": "TagCheck",
+   "type": "object"
+  },
+  "TitleFix": {
+   "properties": {
+    "problem": {
+     "description": "What is wrong with the title or missing from it",
+     "title": "Problem",
+     "type": "string"
+    },
+    "title": {
+     "description": "The whole corrected title",
+     "title": "Title",
+     "type": "string"
+    }
+   },
+   "required": [
+    "problem",
+    "title"
+   ],
+   "title": "TitleFix",
+   "type": "object"
+  },
+  "TitleWord": {
+   "properties": {
+    "term": {
+     "description": "A word of the title, or the words that belong together (Art Nouveau), as written there",
+     "title": "Term",
+     "type": "string"
+    },
+    "evidence": {
+     "description": "What in the image shows it or brings it to mind; 'none' if nothing does",
+     "title": "Evidence",
+     "type": "string"
+    },
+    "verdict": {
+     "enum": [
+      "keep",
+      "remove"
+     ],
+     "title": "Verdict",
+     "type": "string"
+    }
+   },
+   "required": [
+    "term",
+    "evidence",
+    "verdict"
+   ],
+   "title": "TitleWord",
+   "type": "object"
+  }
+ },
+ "properties": {
+  "what_i_see": {
+   "description": "From the image alone: what is drawn, the marks, layout, scale and palette",
+   "title": "What I See",
+   "type": "string"
+  },
+  "checks": {
+   "description": "One per tag, in the order given",
+   "items": {
+    "$ref": "#/$defs/TagCheck"
+   },
+   "title": "Checks",
+   "type": "array"
+  },
+  "add": {
+   "description": "Plain, true words for lists that are short after the removals; often empty",
+   "items": {
+    "$ref": "#/$defs/Addition"
+   },
+   "title": "Add",
+   "type": "array"
+  },
+  "title_words": {
+   "description": "Every word or fixed term of the title, in order",
+   "items": {
+    "$ref": "#/$defs/TitleWord"
+   },
+   "title": "Title Words",
+   "type": "array"
+  },
+  "title_fix": {
+   "anyOf": [
+    {
+     "$ref": "#/$defs/TitleFix"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "description": "Null when every title word is kept and nothing important is missing"
+  }
+ },
+ "required": [
+  "what_i_see",
+  "checks"
+ ],
+ "title": "Review",
+ "type": "object"
+}

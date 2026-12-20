@@ -1,0 +1,36 @@
+{
+  "run_id": "tagger_a_v10_fal-google-gemini-3.8-flash_20261219-223408+reviewer_v8_20261219-224018",
+  "started": "2026-12-20T03:40:18+00:00",
+  "note": "v7 plus technique words, fills short lists to 3 itself, no refill",
+  "step": "review",
+  "reviews": "tagger_a_v10_fal-google-gemini-3.8-flash_20261219-223408",
+  "prompt": "reviewer_v8",
+  "fill_prompt": "",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.0,
+  "images": 30,
+  "git": {
+    "commit": "d9067c4",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-20T03:48:16+00:00",
+  "ok": 30,
+  "failed": 0,
+  "cost": 1.4045,
+  "short_lists": {
+    "found": 3,
+    "still_short": {
+      "holiday/45": [
+        {
+          "category": "subject",
+          "tags": [
+            "squares",
+            "blocks"
+          ],
+          "reason": "Nothing more is obvious because the design consists entirely of simple painted squares.",
+          "refused": []
+        }
+      ]
+    }
+  }
+}

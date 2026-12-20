@@ -1,0 +1,1228 @@
+{
+ "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333",
+ "labeler": "judge",
+ "rubric": "v2.7",
+ "prompt": "judge_v5",
+ "model": "fal/anthropic/claude-sonnet-5.5",
+ "temperature": 0.0,
+ "made_as": false,
+ "note": "",
+ "started": "2026-12-20T02:49:17+00:00",
+ "git": {
+  "commit": "d9067c4",
+  "uncommitted_changes": true
+ },
+ "items": {
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/florals/12": {
+   "D1": {
+    "pass": false,
+    "reason": "Several tags fail. 'plants' is too vague and says little given that flowers, leaves and vines are already named. 'stamped' and 'distressed' describe how the file was made rather than words a buyer searches. 'boho' is a close call; it can fit paisley, so I let it pass. 'block print' plausibly reads as true, so it passes. The 'colonial' theme is a stretch but plausibly searched. 'grandmillennial' fits. 'muted' as a color is acceptable.",
+    "close_call": true,
+    "bad_tags": [
+     "plants",
+     "stamped",
+     "distressed"
+    ]
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Makers fits a calico blender scale. 'classic' and 'earthy' fit the drawn design.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "Fails on mood: 'charming' and 'romantic' are not clearly near-synonyms, but 'nostalgic' and 'vintage' are in different categories, so they are fine. The real failures are title repeats. 'Paisley', 'Calico', 'Cottagecore', 'Quilt', 'Victorian' and 'Terracotta' are in the title. 'floral' is not a title word, so it is fine. 'Terracotta' in the title is a color and is covered by the rust, orange and brown tags. 'boteh' is a different word from paisley, so it passes. The subject category lists 'flowers', 'leaves', 'vines' and 'plants', which is mostly specific with some general words. Tags like 'toss' and 'trailing' are fine. No tag repeats a title word. The only issue is 'plants' being weak, which is D1. D3 passes.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Audience, style, mood, colors and use agree. The listing is a vintage calico with traditional styling, muted colors and cozy moods, with sewing uses. No glaring contradiction.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title 'Victorian Paisley Calico Cottagecore Quilt Terracotta' names paisley as the main subject, but 'Quilt' is a use word that is not clearly the best fit, and 'Victorian' is an era word not supported by the tags. 'Cottagecore' is a style word that is not in the tags but is true enough to pass. The more specific pattern word 'Chintz' is in the tags and is not in the title; the broad pattern word 'Calico' is also a real search term, so it passes. A wrong, odd or weak word: 'Victorian' is a plausible period label. Terracotta is last and defines the palette. It passes overall, but close.",
+    "close_call": true
+   },
+   "D6": {
+    "pass": true,
+    "reason": "The description is one natural sentence that evokes the look and uses words the title and tags don't use. 'Tea-stained parchment' fairly describes the cream ground. It passes.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists named.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 1001,
+    "prompt_tokens": 7413,
+    "total_tokens": 8414,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.024836
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/florals/3": {
+   "D1": {
+    "pass": true,
+    "reason": "The summary and tags match the image: a large pink peony-like bloom, golden acanthus scrolls, buds and florets on a mottled brown ground. Theme, style and technique words (french country, rococo, dark academia, gouache, painterly) are plausible and searched for this look. I found no untrue or unsearched tags.",
+    "close_call": false,
+    "bad_tags": []
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Interiors suits a large-scale heritage floral. The styles classic and maximal fit a dense, ornate, traditional scroll floral.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": false,
+    "reason": "The pattern category has only 2 tags (floral, scroll). Other true, searched words could easily be added, such as scrollwork, acanthus, large scale, tone on tone or toile-like. That falls short of about 5. Other categories are specific and general enough, and no title word is repeated in a tag. The mood tags are different feelings, not near-synonyms.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Interiors audience, classic/maximal style, victorian/traditional styles, moody/opulent moods, brown/pink/gold colors and room/drapery uses all tell one consistent heritage-floral story.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": false,
+    "reason": "The title names \"Damask\", but the design is a scrolling acanthus floral with no mirrored damask motif. Only a faint ghosted texture in the background could read that way, so the word is wrong or odd. Cabbage Rose also differs from the peony tag, though the bloom could read either way. The remaining words (Baroque, Acanthus, Romantic) fit.",
+    "close_call": true
+   },
+   "D6": {
+    "pass": true,
+    "reason": "Two natural sentences with evocative, true imagery (blush blooms, golden flourishes, aged sepia backdrop) that mostly avoid the title and tag words.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 2087,
+    "prompt_tokens": 7142,
+    "total_tokens": 9229,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.035154
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/florals/5": {
+   "D1": {
+    "pass": true,
+    "reason": "The summary and tags match the image: dense painted blooms (pink peony or zinnia types, an orange poppy-like flower, blue cornflower, forget-me-nots, pink berries, yellow sprigs, a daisy-like coneflower) on cream. The colors are all present. Daisy and zinnia are plausible readings of the daisy-like and layered round blooms. Gouache, acrylic, brushwork and hand-drawn all fit a painted look. No technical or vague words appear.",
+    "close_call": false,
+    "bad_tags": []
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Makers suits a floral toss for dresses and quilting. Whimsical and classic both fit a cheerful, chintz-like floral.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "Each category mixes specific and general words (daisy and zinnia with leaves; chintz and scattered with floral). No title word is repeated in a tag: Toss, Wildflower and Cottagecore are not reused, and cottage garden is a different term. The mood tags (lively, romantic, sweet, nostalgic, fresh) are not near-synonyms. Every category has about 5 tags or more, except spoonflower_style, which is exempt.",
+    "close_call": false
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Makers audience, whimsical and classic style, floral and chintz pattern, cheerful moods and sewing uses (dressmaking, blender, pillows) all agree with the design. Nothing contradicts glaringly. Nursery is a mild stretch but not a contradiction.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "Wildflower names the theme and subject for a mixed bouquet of many flowers, which is better than naming one flower. Toss gives the layout, Cottagecore gives the style, Cheerful gives the mood and Painted gives the technique. Quilt is a clear use for a dense floral blender. There is no filler and no color. Every word is true.",
+    "close_call": true
+   },
+   "D6": {
+    "pass": true,
+    "reason": "It is one natural sentence that pictures apparel, bedding and tabletop uses, with wording like sunny outdoor energy and ivory backdrop that the title and tags don't use. It is true to the design.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artist names appear.",
+    "close_call": false
+   },
+   "overall": true,
+   "usage": {
+    "completion_tokens": 2033,
+    "prompt_tokens": 7166,
+    "total_tokens": 9199,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.034662
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/geometric/14": {
+   "D1": {
+    "pass": false,
+    "reason": "'vector' describes how the file was made and is never searched by buyers. 'petals' is not drawn: these are fine radiating arc lines with no floral shapes. The other tags (palm fronds, fountain, rays, coastal, shade names for the sage green) are plausible readings of the design.",
+    "close_call": false,
+    "bad_tags": [
+     "vector",
+     "petals"
+    ]
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Interiors suits a large-scale wallpaper-style line pattern. classic, minimal and modern all fit the clean, sparse line art.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": false,
+    "reason": "Most categories mix specific and general words, no title word is repeated in a tag, and the mood tags are distinct. But pattern has only 2 tags (geometric, fish scale) and technique only 3 (monoline, vector, ink), even though true, searched words like line art or fine line could easily be added. Technique drops to 2 once 'vector' is removed.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Interiors audience, the minimal/classic/modern styles, the calm moods, the sage palette and the home uses all agree. The mixed style families are allowed.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "Art Deco, Fan, Scallop and Arches name the style and the single fan motif. Sage Green is last and defines the line color. No filler, and no wrong subject.",
+    "close_call": true
+   },
+   "D6": {
+    "pass": true,
+    "reason": "One natural sentence. It uses fresh words (plumes, ivory, symmetry) and fairly suggests the look and uses.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 1924,
+    "prompt_tokens": 7280,
+    "total_tokens": 9204,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.0338
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/geometric/16": {
+   "D1": {
+    "pass": false,
+    "reason": "Fails: 'vector' is a file-making term buyers never search. 'flat' and 'monoline' are technical or vague technique words that nobody types. 'chinoiserie' is not true of this design, because a Greek key is Western classical, not chinoiserie, and the rationale only says it is 'used alongside' it. The rest fit: meander, maze, labyrinth, squares, neoclassical, mediterranean, coastal, palm beach, hollywood regency and preppy are plausible. Olive and moss are close enough to sage green.",
+    "close_call": false,
+    "bad_tags": [
+     "vector",
+     "flat",
+     "monoline",
+     "chinoiserie"
+    ]
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Interiors suits a formal Greek key. 'classic' fits, and 'minimal' is acceptable for a clean two-color geometric.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "Each category mixes specific and general words, and no title word is repeated in a tag. The broad 'green' repeat is allowed. The mood tags are related but not near-synonyms. The pattern and technique categories are short at 3 tags each, but little else true could easily be added, so it passes.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Audience, style, mood and use all point to a formal, traditional interiors design. Nothing glaringly contradicts.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the subject with two terms for the same thing (Greek Key, Fretwork). It adds a true style word (Traditional) and a color that defines the two-tone design, placed last. There is no filler.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "One natural sentence that helps a buyer picture window treatments, accent chairs and roman shades. It is mostly fresh wording and is true to the design.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named. Palm Beach is a place, not a trademark.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 2052,
+    "prompt_tokens": 7146,
+    "total_tokens": 9198,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.034812
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/geometric/18": {
+   "D1": {
+    "pass": true,
+    "reason": "The motifs and colors match the image: stripes, bars, a large slate blue circle, dots, arches, terracotta, mustard and cream. The theme tags (southwestern, coastal, sunset, oasis) are moods the palette plausibly evokes. 'nature' is vague and 'oasis' is a stretch, but neither is clearly untrue. 'painterly' is borderline on flat shapes, though the slight texture supports it.",
+    "close_call": true,
+    "bad_tags": []
+   },
+   "D2": {
+    "pass": true,
+    "reason": "A large-scale bold geometric suits an interiors audience. 'earthy' and 'minimal' fit the sparse, earth-toned composition.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": false,
+    "reason": "The mood tags are distinct and no title word is repeated in a tag. However, pattern has only 3 tags (geometric, collage, scattered) and technique has only 3 (hand painted, painterly, paper cutout). True, searched options such as abstract, color block, asymmetrical or gouache could easily have been added, so these categories stop short of about 5.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Interiors audience, wall and room uses, earthy and minimal styles, warm muted colors and calm mood all tell one coherent story. The mixed style families and moods are allowed.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "'Desert' is the theme, 'Scandinavian' the style, 'Abstract' the broad subject and 'Gouache' the technique. All are plausible for this look. There is no filler and no color. No clearly better specific word is missing.",
+    "close_call": true
+   },
+   "D6": {
+    "pass": true,
+    "reason": "One natural sentence that evokes use and the palette in fresh words (amber, clay, denim, ivory). It is true to the design and is not a keyword list.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, artists, characters or trademarks appear in the title, tags or description.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 2330,
+    "prompt_tokens": 7429,
+    "total_tokens": 9759,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.038158
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/geometric/20": {
+   "D1": {
+    "pass": false,
+    "reason": "The technique tags 'vector' and 'flat' fail D1. 'vector' describes how the file was made and buyers don't search it. 'flat' is too vague to say anything about the design. 'space age' is a stretch for these arches and quarter circles, but it passes as a loosely evoked theme. The rest of the tags match the image: semicircles, arcs, squares, stripes, the palette colors and the retro themes.",
+    "close_call": false,
+    "bad_tags": [
+     "vector",
+     "flat"
+    ]
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Interiors suits a bold, large-scale retro geometric, and 'modern' fits clean geometric abstraction.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "Each category mixes specific and general words, and no title word is repeated in a tag. The mood pair 'playful' and 'lively' name slightly different feelings. Technique is a small category, but few more true technique words are available.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "The audience, style, mood, use and colors all tell one retro, graphic interiors story. Mixed styles like scandi with boho are allowed.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the main subject (Arches), the Bauhaus style and the retro theme. Accent Wall is justified because the design is bold, graphic and large scale. It has no filler, and the color is correctly left out.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "Two natural sentences using fresh words (rust, ochre, petrol blue, tailored seating, drapes) that fit the design.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "Bauhaus is an art movement, not an artist or brand. No trademarks or protected names appear.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 1780,
+    "prompt_tokens": 7306,
+    "total_tokens": 9086,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.032412
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/geometric/21": {
+   "D1": {
+    "pass": false,
+    "reason": "The tag 'vector' describes how the file was made and is never searched by buyers, so it fails. The other tags are true of the image or plausible, searched evocations: hexagon bands and bars, mustard and cobalt blue on white, retro and mod themes, and accent wall on a bold, large-scale graphic.",
+    "close_call": false,
+    "bad_tags": [
+     "vector"
+    ]
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Interiors suits a bold geometric wallpaper or home-decor print. 'modern' fits clean geometry, and 'classic' is acceptable alongside it.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": false,
+    "reason": "The mood tags 'energetic' and 'dynamic' are near-synonyms: a buyer searching one would be just as happy with the other. Only mood tags can fail for overlap, and this pair does. The other categories mix specific and general words, and the title words 'Hexagon' and 'Honeycomb' are not repeated in tags.",
+    "close_call": false
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Audience, style, mood, use and color all agree on a bold retro geometric in mustard and blue. The mixed style families (bauhaus, scandinavian, eclectic) are allowed.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the main subject (Hexagon, with Honeycomb as an alternate name for the same pattern), a true style word (Mid Century), and the two colors that define the design, placed last. There is no filler and no wrong word.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "Two natural sentences that evoke the sunny marigold and denim palette and suggest uses. They are true to the design and mostly avoid the title and tag words.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named. Bauhaus is a movement, not an artist.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 1816,
+    "prompt_tokens": 7123,
+    "total_tokens": 8939,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.032406
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/geometric/23": {
+   "D1": {
+    "pass": false,
+    "reason": "Most tags are true and searchable. The exception is 'stars': the central motifs are eight-petal flower rosettes with teardrop petals, not stars. The tagger's own note admits it is a loose search guess. 'global' is also very vague, but it is borderline and I let it pass. The rest (rosettes, sunburst, harlequin, floral, block print, linocut, the colors) fit what is drawn.",
+    "close_call": true,
+    "bad_tags": [
+     "stars"
+    ]
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Interiors suits a bold geometric in earthy tones. The 'earthy' and 'modern' styles fit the clean symmetrical layout.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "Every category mixes specific and general words. No title word is repeated in a tag, and the mood tags are related but not near-synonyms (warm/cozy/inviting pass). Each category has about 5 tags or more. Diamond is named in the title, so it isn't needed as a subject tag.",
+    "close_call": false
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Earthy, rustic, southwestern, warm and cozy, an earthy palette and home-decor uses all tell one story. The mixed style families (modern with traditional or vintage) are not a glaring contradiction.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the main subject (Diamond), true style and look words (Southwestern, Boho, Stamped), and a defining color last (Terracotta). It has no filler and no use word.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "A single natural sentence that suggests uses and the weathered clay and slate look, in words the title and tags don't use. It is true to the design.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named. 'santa fe' is a place, not a trademark.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 1883,
+    "prompt_tokens": 7452,
+    "total_tokens": 9335,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.033734
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/holiday/37": {
+   "D1": {
+    "pass": false,
+    "reason": "The image shows red and green eight-pointed starbursts and tiny gold dots on cream, and most tags fit that. 'vector' describes how the file was made and 'flat' is a flat-graphics term; buyers don't search either one. Both fail.",
+    "close_call": false,
+    "bad_tags": [
+     "vector",
+     "flat"
+    ]
+   },
+   "D2": {
+    "pass": true,
+    "reason": "A small ditsy scatter suits makers for quilting, blenders and crafts. The styles classic, whimsical and minimal all fit a sparse, tidy holiday print.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "Subject tags mix specific words (twinkles, confetti) with general ones (stars, celestial). No title word is repeated in a tag, and the mood tags name distinct feelings. Every category has enough tags, and technique is limited by what is true.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Makers audience, small-scale blender use, retro Christmas style, cheerful and nostalgic mood, and the red, green and cream colors all agree. No glaring contradiction.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the theme (Christmas), the subject (Starburst), the style (Retro), the scale (Ditsy), a true mood word (Festive) and a fitting use (Quilt). It has no filler and no color. Starburst is the best specific subject word.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "Two natural sentences that evoke the look (petite scarlet and pine stars on ecru) and suggest uses (tree skirts, placemats, pillows). They are true to the design and use mostly fresh words.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 1781,
+    "prompt_tokens": 7277,
+    "total_tokens": 9058,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.032364
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/holiday/39": {
+   "D1": {
+    "pass": true,
+    "reason": "Every tag matches the image: black cats with orange bows, jack-o'-lanterns, moon faces, stars, a lavender-purple ground, and a distressed speckled texture. Close shade names (violet, tangerine, cream) are fine. Novelty, conversational, faux texture and distressed are searched terms and none of them is a how-it-was-made word.",
+    "close_call": false,
+    "bad_tags": []
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Makers suits a Halloween print for sewing and quilting. Whimsical fits the grinning moons, pumpkins and bow-tied cats.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "No title word is repeated in a tag. Each category mixes specific and general words. Jack-o'-lantern and pumpkin are allowed overlapping subjects. The mood tags are related but not the same feeling. Pattern and technique have only 3 tags each, which is slightly thin, but the options there are limited.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Makers audience, whimsical and classic styles, retro/antique looks, spooky/playful moods, sewing uses and purple/orange/black colors all agree with each other and the design.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The design has several main motifs (cats, pumpkins, moons, stars), so the theme Halloween is the right subject word. Vintage and Nostalgic are true style words. Quilt fits the makers audience and Toss names the layout. Lavender is the defining background color and comes last.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "One natural sentence that suggests uses (treat sacks, bunting, patchwork) and the look (grinning faces, starry skies), mostly in words the title and tags don't use.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters, or artists are named. The motifs are generic Halloween imagery.",
+    "close_call": false
+   },
+   "overall": true,
+   "usage": {
+    "completion_tokens": 2038,
+    "prompt_tokens": 7273,
+    "total_tokens": 9311,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.034926
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/holiday/42": {
+   "D1": {
+    "pass": true,
+    "reason": "Every tag matches what is drawn: rabbits, patterned eggs, tulips, bell-shaped bluebells, tiny forget-me-nots, and the pastel colors. The colored pencil and sketch look is plausible. Meadow, cottagecore, grandmillennial, shabby chic and vintage are all reasonable evoked styles for this look. No technical or vague words that buyers wouldn't search.",
+    "close_call": false,
+    "bad_tags": []
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Makers suits a print at quilting and apparel scale. Whimsical and classic both fit the storybook bunnies.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "The subject tags are specific (rabbit, egg, tulip, bluebell, forget me not) with the general 'flower'. Every other category mixes specific and general words and has at least 5 tags where it should. Sweet/charming and the other mood pairs are not near-synonyms. No title word is repeated in a tag: 'rabbit' differs from 'bunny', and 'scattered' differs from 'toss'. Overlap of pink and blush pink is allowed.",
+    "close_call": false
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Makers audience, whimsical/classic styles, soft moods, pastel colors and quilt/nursery/baby/table uses all agree with one soft pastel Easter design.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "Easter is the theme (more than two subjects are shown), Bunny is the main subject, Storybook is a true style word, and Toss is the layout. There is no filler, no color, and no wrong motif. No more specific searched word is missing.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "A single natural sentence that suggests uses (gifts, rompers, dining linens) in new words (vanilla, infant). 'Woodland friends' is loose for bunnies among garden flowers and eggs, but it fairly suggests the look. 'Hand-painted' matches the watercolor appearance.",
+    "close_call": true
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters, or artist names appear.",
+    "close_call": false
+   },
+   "overall": true,
+   "usage": {
+    "completion_tokens": 2047,
+    "prompt_tokens": 7337,
+    "total_tokens": 9384,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.035144
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/holiday/48": {
+   "D1": {
+    "pass": true,
+    "reason": "The tags match the image: burgundy/wine/maroon, forest green, cream/beige and mustard pinstripes are all visible, and the twill weave supports faux woven and textured. 'Heathered' is slightly generous for a plain twill, but it is plausible and searched. No tag is untrue or a never-searched technical word.",
+    "close_call": true,
+    "bad_tags": []
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Interiors suits a woven-look plaid for upholstery, curtains and bedding. The styles 'classic' and 'earthy' fit the traditional plaid and its muted palette.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "No title word (cozy, rustic, cabin, plaid, burgundy) is repeated in a tag. The subject tags are general but fit the design, and plaid is already in the title. The mood tags (warm, nostalgic, inviting, comforting, mellow) are distinct enough, and every category has about 5 tags or more.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Interiors audience, classic/earthy style, traditional/country/farmhouse styles, warm moods, autumn/winter themes and home-textile uses all tell one coherent story.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the main subject (Plaid) and adds true mood (Cozy), style (Rustic) and theme (Cabin) words. Burgundy defines the design and comes last. There is no filler and no wrong subject.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "One natural sentence that fits the red, green and oatmeal palette and suggests blankets, upholstery and dining. It repeats 'heritage' and 'cabin' but is mostly new wording, so it passes.",
+    "close_call": true
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named, and 'tartan' and 'highland' are generic terms rather than a specific clan.",
+    "close_call": false
+   },
+   "overall": true,
+   "usage": {
+    "completion_tokens": 1996,
+    "prompt_tokens": 7283,
+    "total_tokens": 9279,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.034526
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/kids/25": {
+   "D1": {
+    "pass": true,
+    "reason": "The tags match the image: fish with seaweed sprigs, scallop shells, bubbles, wavy lines and pebble dots, in blue and tan on a pale blue ground. Theme words like nautical and coastal are fine for the palette and subject. Retro is a stretch for a Scandi-style fish print but is plausibly searched. Textured is only faintly visible but plausible.",
+    "close_call": true,
+    "bad_tags": []
+   },
+   "D2": {
+    "pass": true,
+    "reason": "A soft nursery fish print suits makers, and the uses (baby quilt, crib sheet, swaddle) are built for that audience. Whimsical fits the playful fish.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "Each category mixes specific and general words. No title word is repeated in a tag; fish is in the title and is not a subject tag. The overlapping themes (marine, underwater, aquatic) are allowed. No mood pair is a near-synonym: calm, playful, sweet, understated and charming are distinct. Categories have about 5 tags where that many fit.",
+    "close_call": false
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Makers, whimsical, soft moods, muted blue and tan colors, and nursery sewing uses all tell the same story. No glaring contradiction.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the main subject (Fish) and the theme (Ocean), plus true style and layout words (Gentle, Scandi, Toss). Nursery is a clear use fit. There is no filler and no color. No more specific, equally true word is clearly missing.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "Two natural sentences-worth of imagery: swimmers drifting and cozy children's bedding. It uses words the title and tags don't. 'Soft sky backdrop' is slightly off for an underwater scene, but it is a loose phrase that still fairly suggests the pale blue ground.",
+    "close_call": true
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named.",
+    "close_call": false
+   },
+   "overall": true,
+   "usage": {
+    "completion_tokens": 1852,
+    "prompt_tokens": 6986,
+    "total_tokens": 8838,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.032492
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/kids/29": {
+   "D1": {
+    "pass": true,
+    "reason": "The summary and tags match the image: fawn, bunnies, foxes, reading bear, owls, hedgehog, red toadstools, birds, butterflies, pink blossoms and sage foliage on cream. White is plausible for the light ground and fawn spots. Sketch and brushwork are plausible for the visible line work and painted marks. No tag is an unsearched technical term or untrue of the design.",
+    "close_call": false,
+    "bad_tags": []
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Makers suit a nursery toss print for quilts, blankets and sleepwear. The spoonflower_style tags whimsical, earthy and classic fit storybook animals in muted tones.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "Subject tags are specific, and the general word animals is already in the title, so it can't be a tag. Theme has general words (nature, forest) and specific ones (fairytale, birds). Every category has about 5 or more tags. No title word is repeated in a tag. Mood pairs such as sweet and charming or gentle and sweet are related rather than near-synonyms. Overlapping colors are allowed.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Makers, sewing uses (quilt, swaddle, crib sheet, pajamas), the soft pastel palette and the sweet, gentle moods agree. The cottagecore, vintage and rustic style tags are compatible with the whimsical storybook look.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "More than two animals are main subjects, so the theme Woodland Animals is correct. Storybook and Watercolor are true style and technique words. Nursery is a clear use fit. There is no filler and no color. No more specific true word is missing.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "Two natural sentences that picture handmade pillows, curtains, gifts and a child's bedroom. The soft muted shades are true to the design, and the wording is mostly different from the title and tags. It is generic but fair.",
+    "close_call": true
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, trademarks, protected characters or artist names appear.",
+    "close_call": false
+   },
+   "overall": true,
+   "usage": {
+    "completion_tokens": 2157,
+    "prompt_tokens": 7777,
+    "total_tokens": 9934,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.037124
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/kids/32": {
+   "D1": {
+    "pass": true,
+    "reason": "Every tag fits the image: a pink triceratops, a turquoise long-necked dinosaur, an orange dinosaur, monstera leaves, palm fronds, a hibiscus and pink blossoms on a dark navy ground. Prehistoric and jurassic are searched dinosaur themes. Painterly and gouache plausibly suit the soft, opaque rendering. Accent wall fits because this is a vivid, dense, maximalist design.",
+    "close_call": false,
+    "bad_tags": []
+   },
+   "D2": {
+    "pass": true,
+    "reason": "A kids' dinosaur jungle suits an interiors audience. Whimsical and maximal both fit the cartoon dinosaurs and the dense, edge-to-edge layout.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "No title word is repeated in a tag, and every category has about 5 or more tags. Moods are close (playful, cute, charming) but not true duplicates. The subject category has no broad word such as flowers or leaves, but dinosaur is in the title and the specific tags carry the category.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Audience, style, mood, use and color agree: a kids' interiors design that is whimsical, maximalist, playful and bright, with kids-room uses and matching colors.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the theme (Tropical Dinosaur Jungle) plus a true mood word (Lively) and a fitting use word (Nursery). There are three dinosaurs, so the broad Dinosaur is right rather than naming two. There is no filler and no color. Nursery is a plausible fit for a kids' dinosaur print.",
+    "close_call": true
+   },
+   "D6": {
+    "pass": true,
+    "reason": "Two-line natural sentence that is true to the image (friendly reptiles in dense foliage and blossoms). It mostly uses new words and pictures the design in a kid's room.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artist names appear in the listing.",
+    "close_call": false
+   },
+   "overall": true,
+   "usage": {
+    "completion_tokens": 2472,
+    "prompt_tokens": 7384,
+    "total_tokens": 9856,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.039488
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/kids/34": {
+   "D1": {
+    "pass": false,
+    "reason": "The tag 'vector' describes how the file was made and is never searched by buyers, so it fails. The other tags fit the image: a baby zebra, palm fronds, dots, sage background, and 'mint' as a close shade of the sage.",
+    "close_call": false,
+    "bad_tags": [
+     "vector"
+    ]
+   },
+   "D2": {
+    "pass": true,
+    "reason": "A repeating baby zebra nursery print suits makers. 'whimsical' fits the cartoon character.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "Each category mixes specific and general words. No title word is repeated in a tag; zebra, safari and nursery are absent from the tags. 'green' repeated as the broad color is allowed. The mood tags name distinct feelings.",
+    "close_call": true
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Audience, whimsical style, nursery uses, soft moods and the sage palette all agree. Nothing contradicts.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the main subject (Zebra) and the Safari theme, then Toss, a mood word and a use word. Sage Green defines the background and comes last. There is no filler.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "The description is one natural sentence that helps a buyer picture the use. It is true to the design and mostly avoids the tag words. 'Colt' is slightly off for a zebra but reads loosely.",
+    "close_call": true
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 1551,
+    "prompt_tokens": 6982,
+    "total_tokens": 8533,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.029474
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/textures/51": {
+   "D1": {
+    "pass": false,
+    "reason": "Most tags fit the image: rattan, wicker, weave, lattice, grid, cream, ivory, olive (a close shade of sage) and hand-drawn all pass. Palm beach, french country and chinoiserie are stretches but plausible style associations, so they pass. 'hatching' is a drawing-technique term buyers rarely type when shopping for fabric or wallpaper, so it fails as too technical. 'mesh' is a loose word for woven cane, but a buyer might plausibly search it, so it passes.",
+    "close_call": true,
+    "bad_tags": [
+     "hatching"
+    ]
+   },
+   "D2": {
+    "pass": true,
+    "reason": "Interiors suits a cane trellis wallcovering and upholstery print. 'classic' fits the traditional cane lattice.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": false,
+    "reason": "'wallpaper' in the use tags is a product word, which this rule fails. The other categories mix specific and general words, and no title word is repeated in a tag ('green' is the required broad color). The mood tags are not near-synonyms.",
+    "close_call": false
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Classic, traditional, calm and elegant moods, the muted green palette and home-decor uses all agree. The mixed style families pass.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the main subject (Cane Webbing), a true pattern word (Trellis) and a true style word (Grandmillennial). The color defines the design and comes last. There is no filler.",
+    "close_call": true
+   },
+   "D6": {
+    "pass": false,
+    "reason": "The description is mostly tag words again: 'rattan', 'muted olive', 'pillows' and 'curtains' all appear in the tags. It adds little new imagery beyond 'breezy texture' and 'dining chairs'.",
+    "close_call": true
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 2186,
+    "prompt_tokens": 7041,
+    "total_tokens": 9227,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.035942
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/textures/54": {
+   "D1": {
+    "pass": true,
+    "reason": "The tags match the image: slate or dusty blue dots, squiggles, rings, ovals and arcs on a tobacco brown ground. The mudcloth, desert and tribal themes are evoked by the palette and look. The wax resist, hand-drawn and painterly technique tags fit the soft batik-like edges. Caramel and camel are close enough shades for the warm brown. No tag is a never-searched word like vector or digital.",
+    "close_call": true,
+    "bad_tags": []
+   },
+   "D2": {
+    "pass": true,
+    "reason": "A makers audience fits a versatile batik-style blender print for quilting and apparel. Earthy fits the style. Classic is a looser fit but still acceptable.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": false,
+    "reason": "The pattern category has only 2 tags (geometric, toss). Several more true, useful ones could easily be added, such as scattered, abstract, organic, dotted or irregular. The technique category has only 3 tags and could also take more, such as batik or resist. Pattern stops well short of about 5, so D3 fails. The other categories are fine, and title repeats like brown are allowed.",
+    "close_call": false
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Makers audience, earthy style, rustic and folk style tags, cozy and calm moods, brown and blue colors, and the sewing and home uses all point the same way. There is no glaring contradiction.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the two main motifs (Dots, Squiggles), the technique look (Batik), style and mood words (Boho, Abstract), a fitting use (Quilt, which suits a blender) and the defining color last. It has no filler. Nothing in it is untrue.",
+    "close_call": true
+   },
+   "D6": {
+    "pass": true,
+    "reason": "The description is two short natural phrases that help a buyer picture the print on shirts, bandanas and kitchen linens. It uses words the title and tags don't, and fairly suggests the look.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "The listing names no brands, trademarks, characters or artists.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 2048,
+    "prompt_tokens": 7235,
+    "total_tokens": 9283,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.03495
+   }
+  },
+  "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333/textures/55": {
+   "D1": {
+    "pass": false,
+    "reason": "The tag 'black' is not true of the image. The crevices and scale borders are dark green and brown shadow, and no real black appears. The other tags are true or plausible, including the evoked themes (jungle, safari, rainforest) and the styles (gothic, dark academia, hollywood regency).",
+    "close_call": true,
+    "bad_tags": [
+     "black"
+    ]
+   },
+   "D2": {
+    "pass": true,
+    "reason": "An interiors audience suits a dramatic reptile texture, and the styles 'maximal' and 'earthy' fit the rich, dense, organic look.",
+    "close_call": false
+   },
+   "D3": {
+    "pass": true,
+    "reason": "Each category mixes specific and general words (serpent, viper and boa with reptile and scales). No title word is repeated in a tag except the broad color 'green', which is allowed. The mood tags name distinct feelings, and every category reaches about 5 tags.",
+    "close_call": false
+   },
+   "D4": {
+    "pass": true,
+    "reason": "Interiors audience, maximal style, glam and moody tags, dark green and gold colors, and the use tags all agree with one another and with the design.",
+    "close_call": false
+   },
+   "D5": {
+    "pass": true,
+    "reason": "The title names the main subject (Python Snakeskin) and adds true style and mood words (Glam, Dramatic) and Animal Print. The color Emerald Green defines the design and comes last. There is no filler.",
+    "close_call": false
+   },
+   "D6": {
+    "pass": true,
+    "reason": "One natural sentence that evokes a shimmering, opulent look and suggests uses (club chairs, window treatments, headboards) mostly in words the title and tags don't use.",
+    "close_call": false
+   },
+   "D7": {
+    "pass": true,
+    "reason": "No brands, characters or artists are named.",
+    "close_call": false
+   },
+   "overall": false,
+   "usage": {
+    "completion_tokens": 1602,
+    "prompt_tokens": 7203,
+    "total_tokens": 8805,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": 0,
+     "reasoning_tokens": 0,
+     "rejected_prediction_tokens": null,
+     "text_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "image_tokens": null,
+     "text_tokens": null
+    },
+    "cost": 0.030426
+   }
+  }
+ },
+ "failed": {},
+ "finished": "2026-12-20T02:51:59+00:00",
+ "cost": 0.6768
+}

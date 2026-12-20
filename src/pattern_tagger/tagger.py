@@ -12,7 +12,7 @@ PROMPTS = Path(__file__).parent / "prompts"
 # "fal/<model>" runs the model through fal's OpenAI-compatible OpenRouter endpoint,
 # billed to FAL_KEY. Anything else goes to instructor.from_provider (e.g. "google/gemini-3.8-flash").
 DEFAULT_MODEL = "fal/google/gemini-3.8-flash"
-DEFAULT_PROMPT = "tagger_a_v1"
+DEFAULT_PROMPT = "tagger_a_v9"  # what each version changed: docs/iteration_log.md
 # The judge will run lower (the brief: judge temperature below the generator's)
 DEFAULT_TEMPERATURE = 0.7
 FAL_OPENAI_URL = "https://fal.run/openrouter/router/openai/v1"
@@ -32,6 +32,7 @@ def make_client(model: str = DEFAULT_MODEL):
             base_url=FAL_OPENAI_URL,
             api_key="not-needed",  # fal reads the key from the Authorization header
             default_headers={"Authorization": f"Key {os.environ['FAL_KEY']}"},
+            timeout=180,  # a stuck call fails and is retried instead of hanging (the default is 10 minutes)
         )
         return instructor.from_openai(openai_client, mode=instructor.Mode.JSON), model.removeprefix("fal/")
     return instructor.from_provider(model), None

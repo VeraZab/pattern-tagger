@@ -1,0 +1,37 @@
+{
+ "florals/10|D5": {
+  "v": "agree",
+  "note": "",
+  "when": "v9 + second look v6"
+ },
+ "florals/3|D5": {
+  "v": "wrong",
+  "note": "you accepted damask here: a modern, deconstructed damask",
+  "when": "v7 + second look v1"
+ },
+ "geometric/16|D1|chinoiserie": {
+  "v": "agree",
+  "note": "",
+  "when": "v5"
+ },
+ "geometric/21|D3": {
+  "v": "agree",
+  "note": "close",
+  "when": "v9 + second look v6"
+ },
+ "textures/51|D6": {
+  "v": "agree",
+  "note": "close",
+  "when": "v9 + second look v6"
+ },
+ "textures/55|D1|black": {
+  "v": "agree",
+  "note": "",
+  "when": "v9 + second look v6"
+ },
+ "textures/60|D3": {
+  "v": "agree",
+  "note": "repeating faux is fine, but there are too few pattern tags",
+  "when": "v7 + second look v1"
+ }
+}

@@ -1,0 +1,37 @@
+{
+  "slot": 35,
+  "pattern_type": "kids",
+  "style": "earthy",
+  "audience": "makers",
+  "kind": "motif",
+  "typicality": "typical",
+  "palette": "rust, ochre and sage with cream on an oatmeal ground",
+  "scale": "medium",
+  "occasion": "",
+  "bestseller_search": "https://www.spoonflower.com/en/shop?sort=bestSelling&on=fabric&viewAs=product&fabric=petal_signature_cotton&q=earthy%20kids",
+  "motifs": "shaggy highland cows with wildflowers",
+  "template_version": "image_v3",
+  "prompt": "You are a senior surface pattern designer working with an expert fabric buyer.\nDesign one bestseller for quilters, sewists and small maker businesses: the most typical, most loved kids and novelty design\nin quilting and sewing fabric right now, with the widest appeal.\n\nThe design:\n- Style: earthy.\n- Look: warm, rustic and countryside, with sweet animals among wildflowers.\n- Pattern type: kids and novelty: motifs and characters.\n- Kind: motif: recognizable drawn things.\n- Popular motifs in this category's bestsellers right now: shaggy highland cows with wildflowers.\n- Colors: rust, ochre and sage with cream on an oatmeal ground.\n- Scale: medium.\n\nThe image is the artwork itself, as a single square tile:\n- a seamless repeat: the left edge continues into the right edge and the top\n  into the bottom, so it tiles in a plain grid with no visible seam;\n- flat artwork filling the whole square, edge to edge: no mockup, no photo of\n  fabric or a room, no folds, shadows, border, frame, text, signature or\n  watermark;\n- an original design, not a copy of any known design, artist, brand or\n  character.\n",
+  "model": "openai/gpt-image-2",
+  "settings": {
+    "image_size": {
+      "width": 1024,
+      "height": 1024
+    },
+    "quality": "medium",
+    "num_images": 1,
+    "output_format": "png"
+  },
+  "same_prompt_as": null,
+  "size": [
+    1024,
+    1024
+  ],
+  "seams": {
+    "left_right": 1.3,
+    "top_bottom": 1.2
+  },
+  "seamless": true,
+  "response": {},
+  "created": "2026-12-13T21:10:22+00:00"
+}

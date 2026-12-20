@@ -1,0 +1,618 @@
+{
+ "about": "The author's rulings on the judge's complaints. A ruling on a tag holds for that word on that design in every run. A ruling on a rule (D2 to D7) holds for the run named, because the complaint differs from run to run. score.py reads this file.",
+ "tags": {
+  "florals/10|moody": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "florals/12|carved": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "florals/12|inked": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v5"
+  },
+  "florals/2|scrolling": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "florals/2|continuous": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "florals/2|trailing": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v5"
+  },
+  "florals/3|folklore": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "geometric/14|trellis": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "geometric/14|lattice": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "geometric/16|stripes": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "geometric/16|trellis": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v5"
+  },
+  "geometric/16|chinoiserie": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "geometric/16|screen print": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "geometric/18|studio": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "geometric/18|nature": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "geometric/20|space age": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v5"
+  },
+  "geometric/20|minimalist": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v5"
+  },
+  "geometric/20|constructivism": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v5"
+  },
+  "geometric/20|serigraph": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "geometric/23|repeating": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "holiday/37|shapes": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "holiday/42|rustic": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "holiday/45|seasonal": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v5"
+  },
+  "holiday/45|sewing": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v5"
+  },
+  "kids/25|stamped": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "kids/25|block print": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "kids/34|directional": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "textures/54|mosaic": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v5"
+  },
+  "textures/54|geometric": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v5"
+  },
+  "textures/54|shapes": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "textures/55|dimensional": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "textures/55|relief": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v5"
+  },
+  "textures/55|trompe loeil": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v5"
+  },
+  "florals/12|etched": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1",
+   "note": "no clear woodcarving signs"
+  },
+  "florals/12|engraving": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1",
+   "note": "no clear engraving signs"
+  },
+  "florals/3|damask": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v1",
+   "note": "its like a modern damask deconstructed.. i guess the tag then could say something more like its an adjusted remixed damask"
+  },
+  "geometric/21|ink": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1"
+  },
+  "geometric/21|grid": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v1"
+  },
+  "holiday/37|flat color": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1"
+  },
+  "holiday/42|daffodil": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v1"
+  },
+  "kids/29|drawing": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1",
+   "note": "too vague"
+  },
+  "kids/34|flat color": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1"
+  },
+  "textures/54|shibori": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1"
+  },
+  "textures/55|digital render": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1"
+  },
+  "geometric/15|symmetrical": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3",
+   "note": "its a legit word, maybe a bit off for a stripe but not a rejection"
+  },
+  "geometric/15|graphic": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v3",
+   "note": "i think this ticking stripe is not really what one would think of for graphic, i think graphic are more modern designs this is traditional"
+  },
+  "geometric/17|graphic": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3",
+   "note": "this is a more modern design where i do aggree with graphic"
+  },
+  "holiday/38|colored pencil": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  "holiday/38|textured": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  "holiday/44|markings": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  "kids/31|anime": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  "kids/31|comic": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  "kids/31|graphic": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  "kids/31|stylized": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  "kids/33|kitsch": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  "kids/33|vintage inspired": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  "kids/33|stylized": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  "kids/33|nostalgic": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  "florals/3|ogee": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6"
+  },
+  "florals/7|climbing": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6"
+  },
+  "geometric/20|scandi": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6",
+   "note": "close"
+  },
+  "kids/29|stylized": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6"
+  },
+  "kids/29|brushwork": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6"
+  },
+  "kids/34|foal": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6"
+  },
+  "kids/34|minimalist": {
+   "v": "wrong",
+   "ruled_on": "tagger_a_v9+reviewer_v6"
+  },
+  "textures/55|black": {
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6"
+  }
+ },
+ "complaints": [
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261218-214319+reviewer_v1_20261218-215550",
+   "design": "florals/5",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261218-214319+reviewer_v1_20261218-215550",
+   "design": "florals/7",
+   "dimension": "D5",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1",
+   "note": "not a chintz, but true that some word could be found for pattern"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261218-214319+reviewer_v1_20261218-215550",
+   "design": "geometric/20",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261218-214319+reviewer_v1_20261218-215550",
+   "design": "geometric/21",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261218-214319+reviewer_v1_20261218-215550",
+   "design": "holiday/48",
+   "dimension": "D6",
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v1",
+   "note": "too strict"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261218-214319+reviewer_v1_20261218-215550",
+   "design": "textures/54",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261218-214319+reviewer_v1_20261218-215550",
+   "design": "textures/54",
+   "dimension": "D5",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261218-214319+reviewer_v1_20261218-215550",
+   "design": "textures/60",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v1",
+   "note": "it was ok to repeat faux"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "florals/4",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v3",
+   "note": "can we add those word suggestions? why the tagger did not add 3 as min to those other places we said its ok to reduce but not go below 3 and pick from list"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "geometric/13",
+   "dimension": "D5",
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3",
+   "note": "polka dot is more than fine on this one"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "geometric/19",
+   "dimension": "D3",
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3",
+   "note": "medallion or symmetrical would fit i think if they're too broad to be added its ok not to add them and in this case for this design it doesnt really apply"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "geometric/19",
+   "dimension": "D6",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "geometric/22",
+   "dimension": "D3",
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3",
+   "note": "color block is maybe the only suggestion from judge id accept here, so looks like judge does not have access to our own words we did not accept.."
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "geometric/24",
+   "dimension": "D5",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v3",
+   "note": "tile is good enough theres no real strong motif"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "holiday/44",
+   "dimension": "D5",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v3",
+   "note": "can be bedroom sheets, some people like that, but true that its not clear fit"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "kids/33",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "kids/33",
+   "dimension": "D5",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "kids/36",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "textures/50",
+   "dimension": "D3",
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "textures/52",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v7+reviewer_v3",
+   "note": "we talked about the repetition, Pattern also has only 4 tags when more true ones could easily be added (e.g. linen-like, striped)... agree for this"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "textures/56",
+   "dimension": "D3",
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261219-101136+reviewer_v3_20261219-102206",
+   "design": "textures/59",
+   "dimension": "D3",
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v3",
+   "note": "wrong about the faux rule"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6_20261219-202023",
+   "design": "florals/10",
+   "dimension": "D5",
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6_20261219-202023",
+   "design": "florals/7",
+   "dimension": "D2",
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6_20261219-202023",
+   "design": "geometric/14",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6",
+   "note": "close one"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6_20261219-202023",
+   "design": "geometric/18",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6_20261219-202023",
+   "design": "geometric/21",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6",
+   "note": "close"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6_20261219-202023",
+   "design": "holiday/48",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6",
+   "note": "also it doesnt have christmas :("
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6_20261219-202023",
+   "design": "kids/34",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6_20261219-202023",
+   "design": "kids/34",
+   "dimension": "D6",
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6_20261219-202023",
+   "design": "textures/51",
+   "dimension": "D6",
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6",
+   "note": "close"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6_20261219-202023",
+   "design": "textures/57",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "tagger_a_v9+reviewer_v6"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6_20261219-202023",
+   "design": "textures/60",
+   "dimension": "D3",
+   "v": "wrong",
+   "ruled_on": "tagger_a_v9+reviewer_v6",
+   "note": "didnt we allow repeating faux?"
+  },
+  {
+   "run": "tagger_a_v6_fal-google-gemini-3.8-flash_20261218-212559",
+   "design": "textures/60",
+   "dimension": "D3",
+   "v": "wrong",
+   "ruled_on": "general rule, 2026-12-18",
+   "note": "repeating faux is fine, and it was the only complaint"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261218-214319+reviewer_v2_20261218-222404",
+   "design": "textures/60",
+   "dimension": "D3",
+   "v": "wrong",
+   "ruled_on": "general rule, 2026-12-18",
+   "note": "repeating faux is fine, and it was the only complaint"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v6+fill_v3_20261219-203425",
+   "design": "textures/60",
+   "dimension": "D3",
+   "v": "wrong",
+   "ruled_on": "general rule, 2026-12-18",
+   "note": "repeating faux is fine, and it was the only complaint"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333",
+   "design": "florals/3",
+   "dimension": "D5",
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v1",
+   "note": "damask is fine on this design"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333",
+   "design": "florals/10",
+   "dimension": "D5",
+   "v": "agree",
+   "ruled_on": "an earlier run, same complaint"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333",
+   "design": "geometric/21",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "an earlier run, same complaint"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333",
+   "design": "textures/51",
+   "dimension": "D6",
+   "v": "agree",
+   "ruled_on": "an earlier run, same complaint"
+  },
+  {
+   "run": "tagger_a_v9_fal-google-gemini-3.8-flash_20261219-201634+reviewer_v7_20261219-214333",
+   "design": "textures/60",
+   "dimension": "D3",
+   "v": "agree",
+   "ruled_on": "an earlier run, same complaint"
+  },
+  {
+   "run": "tagger_a_v7_fal-google-gemini-3.8-flash_20261218-214319+reviewer_v2_20261218-222404",
+   "design": "geometric/20",
+   "dimension": "D3",
+   "v": "wrong",
+   "ruled_on": "rubric",
+   "note": "a Spoonflower style may repeat the title; it was the only complaint"
+  },
+  {
+   "run": "tagger_a_v10_fal-google-gemini-3.8-flash_20261219-223408+reviewer_v8_20261219-224018",
+   "design": "florals/3",
+   "dimension": "D5",
+   "v": "wrong",
+   "ruled_on": "tagger_a_v7+reviewer_v1",
+   "note": "damask is fine on this design"
+  },
+  {
+   "run": "tagger_a_v10_fal-google-gemini-3.8-flash_20261219-223408+reviewer_v8_20261219-224018",
+   "design": "textures/57",
+   "dimension": "D3",
+   "v": "wrong",
+   "ruled_on": "rubric",
+   "note": "a plain solid may repeat solid, and its pattern list stays at solid"
+  },
+  {
+   "run": "tagger_a_v10_fal-google-gemini-3.8-flash_20261219-223408+reviewer_v9_20261219-231051",
+   "design": "florals/3",
+   "dimension": "D5",
+   "v": "wrong",
+   "ruled_on": "tagger_a_v10+reviewer_v8",
+   "note": "damask is fine on this design"
+  }
+ ]
+}

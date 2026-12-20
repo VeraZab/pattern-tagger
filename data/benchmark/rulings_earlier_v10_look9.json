@@ -1,0 +1,219 @@
+{
+ "geometric/16|D1|chinoiserie": {
+  "v": "agree",
+  "note": "",
+  "when": "v5"
+ },
+ "kids/25|D1|block print": {
+  "v": "agree",
+  "note": "",
+  "when": "v5"
+ },
+ "kids/25|D1|stamped": {
+  "v": "agree",
+  "note": "",
+  "when": "v5"
+ },
+ "florals/3|D5": {
+  "v": "wrong",
+  "note": "you accepted damask here: a modern, deconstructed damask",
+  "when": "v7 + second look v1"
+ },
+ "florals/10|D1|moody": {
+  "v": "agree"
+ },
+ "florals/12|D1|carved": {
+  "v": "agree"
+ },
+ "florals/12|D1|inked": {
+  "v": "wrong"
+ },
+ "florals/2|D1|scrolling": {
+  "v": "agree"
+ },
+ "florals/2|D1|continuous": {
+  "v": "agree"
+ },
+ "florals/2|D1|trailing": {
+  "v": "wrong"
+ },
+ "florals/3|D1|folklore": {
+  "v": "agree"
+ },
+ "geometric/14|D1|trellis": {
+  "v": "agree"
+ },
+ "geometric/14|D1|lattice": {
+  "v": "agree"
+ },
+ "geometric/16|D1|stripes": {
+  "v": "agree"
+ },
+ "geometric/16|D1|trellis": {
+  "v": "wrong"
+ },
+ "geometric/16|D1|screen print": {
+  "v": "agree"
+ },
+ "geometric/18|D1|studio": {
+  "v": "agree"
+ },
+ "geometric/18|D1|nature": {
+  "v": "agree"
+ },
+ "geometric/20|D1|space age": {
+  "v": "wrong"
+ },
+ "geometric/20|D1|minimalist": {
+  "v": "wrong"
+ },
+ "geometric/20|D1|constructivism": {
+  "v": "wrong"
+ },
+ "geometric/20|D1|serigraph": {
+  "v": "agree"
+ },
+ "geometric/23|D1|repeating": {
+  "v": "agree"
+ },
+ "holiday/37|D1|shapes": {
+  "v": "agree"
+ },
+ "holiday/42|D1|rustic": {
+  "v": "agree"
+ },
+ "holiday/45|D1|seasonal": {
+  "v": "wrong"
+ },
+ "holiday/45|D1|sewing": {
+  "v": "wrong"
+ },
+ "kids/34|D1|directional": {
+  "v": "agree"
+ },
+ "textures/54|D1|mosaic": {
+  "v": "wrong"
+ },
+ "textures/54|D1|geometric": {
+  "v": "wrong"
+ },
+ "textures/54|D1|shapes": {
+  "v": "agree"
+ },
+ "textures/55|D1|dimensional": {
+  "v": "agree"
+ },
+ "textures/55|D1|relief": {
+  "v": "agree"
+ },
+ "textures/55|D1|trompe loeil": {
+  "v": "wrong"
+ },
+ "florals/12|D1|etched": {
+  "v": "agree",
+  "note": "no clear woodcarving signs"
+ },
+ "florals/12|D1|engraving": {
+  "v": "agree",
+  "note": "no clear engraving signs"
+ },
+ "florals/3|D1|damask": {
+  "v": "wrong",
+  "note": "its like a modern damask deconstructed.. i guess the tag then could say something more like its an adjusted remixed damask"
+ },
+ "geometric/21|D1|ink": {
+  "v": "agree"
+ },
+ "geometric/21|D1|grid": {
+  "v": "wrong"
+ },
+ "holiday/37|D1|flat color": {
+  "v": "agree"
+ },
+ "holiday/42|D1|daffodil": {
+  "v": "wrong"
+ },
+ "kids/29|D1|drawing": {
+  "v": "agree",
+  "note": "too vague"
+ },
+ "kids/34|D1|flat color": {
+  "v": "agree"
+ },
+ "textures/54|D1|shibori": {
+  "v": "agree"
+ },
+ "textures/55|D1|digital render": {
+  "v": "agree"
+ },
+ "geometric/15|D1|symmetrical": {
+  "v": "wrong",
+  "note": "its a legit word, maybe a bit off for a stripe but not a rejection"
+ },
+ "geometric/15|D1|graphic": {
+  "v": "agree",
+  "note": "i think this ticking stripe is not really what one would think of for graphic, i think graphic are more modern designs this is traditional"
+ },
+ "geometric/17|D1|graphic": {
+  "v": "wrong",
+  "note": "this is a more modern design where i do aggree with graphic"
+ },
+ "holiday/38|D1|colored pencil": {
+  "v": "agree"
+ },
+ "holiday/38|D1|textured": {
+  "v": "wrong"
+ },
+ "holiday/44|D1|markings": {
+  "v": "agree"
+ },
+ "kids/31|D1|anime": {
+  "v": "wrong"
+ },
+ "kids/31|D1|comic": {
+  "v": "wrong"
+ },
+ "kids/31|D1|graphic": {
+  "v": "wrong"
+ },
+ "kids/31|D1|stylized": {
+  "v": "wrong"
+ },
+ "kids/33|D1|kitsch": {
+  "v": "wrong"
+ },
+ "kids/33|D1|vintage inspired": {
+  "v": "agree"
+ },
+ "kids/33|D1|stylized": {
+  "v": "wrong"
+ },
+ "kids/33|D1|nostalgic": {
+  "v": "agree"
+ },
+ "florals/3|D1|ogee": {
+  "v": "agree"
+ },
+ "florals/7|D1|climbing": {
+  "v": "agree"
+ },
+ "geometric/20|D1|scandi": {
+  "v": "agree",
+  "note": "close"
+ },
+ "kids/29|D1|stylized": {
+  "v": "agree"
+ },
+ "kids/29|D1|brushwork": {
+  "v": "agree"
+ },
+ "kids/34|D1|foal": {
+  "v": "agree"
+ },
+ "kids/34|D1|minimalist": {
+  "v": "wrong"
+ },
+ "textures/55|D1|black": {
+  "v": "agree"
+ }
+}

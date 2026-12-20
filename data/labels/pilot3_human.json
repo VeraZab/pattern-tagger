@@ -1,0 +1,162 @@
+{
+  "run": "tagger_a_v2_fal-google-gemini-3.8-flash_20261213-183515",
+  "labeler": "human",
+  "rubric": "v2 (D1 true and useful words, D3 specific to general)",
+  "items": {
+    "tagger_a_v2_fal-google-gemini-3.8-flash_20261213-183515/geometric/22": {
+      "D1": {
+        "pass": false,
+        "reason": "canyon"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v2_fal-google-gemini-3.8-flash_20261213-183515/kids/29": {
+      "D1": {
+        "pass": false,
+        "reason": "animal repeat"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v2_fal-google-gemini-3.8-flash_20261213-183515/holiday/40": {
+      "D1": {
+        "pass": false,
+        "reason": "primitive, gingham, plaid"
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": false
+    },
+    "tagger_a_v2_fal-google-gemini-3.8-flash_20261213-183515/textures/49": {
+      "D1": {
+        "pass": true,
+        "reason": ""
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": true
+    },
+    "tagger_a_v2_fal-google-gemini-3.8-flash_20261213-183515/textures/59": {
+      "D1": {
+        "pass": true,
+        "reason": ""
+      },
+      "D2": {
+        "pass": true,
+        "reason": ""
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": ""
+      },
+      "D5": {
+        "pass": true,
+        "reason": ""
+      },
+      "D6": {
+        "pass": true,
+        "reason": ""
+      },
+      "D7": {
+        "pass": true,
+        "reason": ""
+      },
+      "overall": true
+    }
+  }
+}

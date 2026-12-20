@@ -1,0 +1,20 @@
+{
+  "run_id": "tagger_a_v8_fal-google-gemini-3.8-flash_20261219-125310+reviewer_v5_20261219-125701",
+  "started": "2026-12-19T17:57:01+00:00",
+  "note": "title check and refill, other 25 real designs",
+  "step": "review",
+  "reviews": "tagger_a_v8_fal-google-gemini-3.8-flash_20261219-125310",
+  "prompt": "reviewer_v5",
+  "fill_prompt": "fill_v1",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.0,
+  "images": 25,
+  "git": {
+    "commit": "d9067c4",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-19T17:59:24+00:00",
+  "ok": 25,
+  "failed": 0,
+  "cost": 1.4568
+}

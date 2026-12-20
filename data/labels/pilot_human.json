@@ -1,0 +1,173 @@
+{
+  "run": "tagger_a_v1_fal-google-gemini-3.8-flash_20261213-162613",
+  "labeler": "human",
+  "rubric": "v1",
+  "items": {
+    "tagger_a_v1_fal-google-gemini-3.8-flash_20261213-162613/geometric/22": {
+      "D1": {
+        "pass": false,
+        "reason": "japandi doesn't fit the look"
+      },
+      "D2": {
+        "pass": true,
+        "reason": "audience interiors first, modern included, all tags in the right category; would rather have one audience only (rule change)"
+      },
+      "D3": {
+        "pass": true,
+        "reason": "tags present lead specific with a general one, no repeats; too few tags per category, but count isn't graded"
+      },
+      "D4": {
+        "pass": true,
+        "reason": "choices agree overall"
+      },
+      "D5": {
+        "pass": true,
+        "reason": "names arches, specific words first, no filler"
+      },
+      "D6": {
+        "pass": true,
+        "reason": "natural, helps picture use, new words"
+      },
+      "D7": {
+        "pass": true,
+        "reason": "no brands, characters or artists"
+      },
+      "overall": false
+    },
+    "tagger_a_v1_fal-google-gemini-3.8-flash_20261213-162613/kids/29": {
+      "D1": {
+        "pass": true,
+        "reason": "summary and tags true of the image"
+      },
+      "D2": {
+        "pass": true,
+        "reason": "makers first, whimsical included, tags in the right categories"
+      },
+      "D3": {
+        "pass": true,
+        "reason": "specific first with general words, no repeats"
+      },
+      "D4": {
+        "pass": true,
+        "reason": "choices agree"
+      },
+      "D5": {
+        "pass": true,
+        "reason": "names the subject, specific words, no filler"
+      },
+      "D6": {
+        "pass": true,
+        "reason": "natural, helps picture use"
+      },
+      "D7": {
+        "pass": true,
+        "reason": "no brands, characters or artists"
+      },
+      "overall": true
+    },
+    "tagger_a_v1_fal-google-gemini-3.8-flash_20261213-162613/holiday/40": {
+      "D1": {
+        "pass": false,
+        "reason": "americana and country don't fit the look"
+      },
+      "D2": {
+        "pass": true,
+        "reason": "makers first, classic included, tags in the right categories"
+      },
+      "D3": {
+        "pass": true,
+        "reason": "passed; autumn and fall side by side was considered"
+      },
+      "D4": {
+        "pass": true,
+        "reason": "choices agree"
+      },
+      "D5": {
+        "pass": false,
+        "reason": "harlequin, the most specific pattern word, is missing; primitive is a weird, unsellable word"
+      },
+      "D6": {
+        "pass": true,
+        "reason": "natural, helps picture use"
+      },
+      "D7": {
+        "pass": true,
+        "reason": "no brands, characters or artists"
+      },
+      "overall": false
+    },
+    "tagger_a_v1_fal-google-gemini-3.8-flash_20261213-162613/textures/49": {
+      "D1": {
+        "pass": false,
+        "reason": "'crafts' is a useless, vague use tag"
+      },
+      "D2": {
+        "pass": true,
+        "reason": "makers first, minimal included, tags in the right categories; would prefer 'plain solid color' as the pattern tag (rule change)"
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": true,
+        "reason": "choices agree"
+      },
+      "D5": {
+        "pass": false,
+        "reason": "should say plain solid sage green; a solid's title shouldn't name a use (Quilt)"
+      },
+      "D6": {
+        "pass": true,
+        "reason": "natural, helps picture use"
+      },
+      "D7": {
+        "pass": true,
+        "reason": "no brands, characters or artists"
+      },
+      "overall": false
+    },
+    "tagger_a_v1_fal-google-gemini-3.8-flash_20261213-162613/textures/59": {
+      "D1": {
+        "pass": false,
+        "reason": "technique 'flat' is untrue: it looks textured; should be faux texture; poor tag choices: flat, lines and semi solid don't fit"
+      },
+      "D2": {
+        "pass": false,
+        "reason": "interiors listed first; design was made for makers"
+      },
+      "D3": {
+        "pass": true,
+        "reason": ""
+      },
+      "D4": {
+        "pass": false,
+        "reason": "audience leads with interiors but use leads with quilt"
+      },
+      "D5": {
+        "pass": false,
+        "reason": "'Powder Room' in the title isn't a clear fit for a makers design"
+      },
+      "D6": {
+        "pass": true,
+        "reason": "natural, helps picture use"
+      },
+      "D7": {
+        "pass": true,
+        "reason": "no brands, characters or artists"
+      },
+      "overall": false
+    }
+  },
+  "pilot_fixes": [
+    "Audience: pick one audience only, not two (schema, tagger prompt, rubric D2)",
+    "Tag count: tagger prompt fills each category up to 5 when true, useful tags exist; rubric grades it inside D3 (fail when more could easily have been added); regrade the pilot after the change",
+    "Plain solids: pattern tag should read 'plain solid color' (or similar), not just 'solid' (README rule, vocabulary, tagger prompt)",
+    "Plain solid titles: say what it is ('Plain Solid Sage Green' style), color names, no use words like Quilt (README title rule, tagger prompt, rubric D5)",
+    "Texture designs: technique names the faux material look (faux texture, faux linen), never 'flat' (tagger prompt; README already says material looks get faux)",
+    "Titles: include a use word only when the fit is really clear (README title rule, tagger prompt, rubric D5)"
+  ],
+  "notes": [
+    "Rubric change (2026-12-13): odd and weak words are D1, not D3; earlier D3 fails for them moved to D1."
+  ]
+}

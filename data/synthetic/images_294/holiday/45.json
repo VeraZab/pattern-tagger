@@ -1,0 +1,37 @@
+{
+  "slot": 45,
+  "pattern_type": "holiday",
+  "style": "modern",
+  "audience": "makers",
+  "kind": "abstract",
+  "typicality": "less typical",
+  "palette": "warm fall colors: burnt orange, mustard, olive green and cream",
+  "scale": "medium",
+  "occasion": "fall harvest",
+  "bestseller_search": "https://www.spoonflower.com/en/shop?sort=bestSelling&on=fabric&viewAs=product&fabric=petal_signature_cotton&q=modern%20fall",
+  "motifs": "a checkerboard of softly wobbly squares",
+  "template_version": "image_v3",
+  "prompt": "You are a senior surface pattern designer working with an expert fabric buyer.\nDesign one steady seller for quilters, sewists and small maker businesses: a less common holiday design\nin quilting and sewing fabric right now, loved by a narrower group of buyers.\n\nThe design:\n- Style: modern.\n- Look: clean, graphic and retro-modern, with slightly hand-drawn edges.\n- Pattern type: holiday: a seasonal or occasion design.\n- Occasion: fall harvest.\n- Kind: abstract: shapes, lines or marks, nothing recognizable.\n- A motif that sells in this category, but less often than the top ones: a checkerboard of softly wobbly squares.\n- Colors: warm fall colors: burnt orange, mustard, olive green and cream.\n- Scale: medium.\n\nThe image is the artwork itself, as a single square tile:\n- a seamless repeat: the left edge continues into the right edge and the top\n  into the bottom, so it tiles in a plain grid with no visible seam;\n- flat artwork filling the whole square, edge to edge: no mockup, no photo of\n  fabric or a room, no folds, shadows, border, frame, text, signature or\n  watermark;\n- an original design, not a copy of any known design, artist, brand or\n  character.\n",
+  "model": "openai/gpt-image-2",
+  "settings": {
+    "image_size": {
+      "width": 1024,
+      "height": 1024
+    },
+    "quality": "medium",
+    "num_images": 1,
+    "output_format": "png"
+  },
+  "same_prompt_as": null,
+  "size": [
+    1024,
+    1024
+  ],
+  "seams": {
+    "left_right": 20.59,
+    "top_bottom": 18.33
+  },
+  "seamless": false,
+  "response": {},
+  "created": "2026-12-13T03:59:54+00:00"
+}

@@ -1,0 +1,344 @@
+{
+ "$defs": {
+  "DescriptionClaim": {
+   "properties": {
+    "claim": {
+     "description": "The words of the description that name a thing in the design, as written there",
+     "title": "Claim",
+     "type": "string"
+    },
+    "where": {
+     "description": "The thing in the image that shows it, or 'none'",
+     "title": "Where",
+     "type": "string"
+    }
+   },
+   "required": [
+    "claim",
+    "where"
+   ],
+   "title": "DescriptionClaim",
+   "type": "object"
+  },
+  "MoodCheck": {
+   "properties": {
+    "tag": {
+     "description": "The mood tag, exactly as given",
+     "title": "Tag",
+     "type": "string"
+    },
+    "feeling": {
+     "description": "A few words: what a buyer who searches it hopes to find",
+     "title": "Feeling",
+     "type": "string"
+    },
+    "verdict": {
+     "enum": [
+      "keep",
+      "remove"
+     ],
+     "title": "Verdict",
+     "type": "string"
+    },
+    "too_close_to": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "Only when removed: the mood tag that stays and that a buyer would be just as happy with",
+     "title": "Too Close To"
+    }
+   },
+   "required": [
+    "tag",
+    "feeling",
+    "verdict"
+   ],
+   "title": "MoodCheck",
+   "type": "object"
+  },
+  "NarrowCheck": {
+   "properties": {
+    "tag": {
+     "description": "The tag, exactly as given",
+     "title": "Tag",
+     "type": "string"
+    },
+    "where": {
+     "description": "The thing in the image that shows it, or 'none' after a second look",
+     "title": "Where",
+     "type": "string"
+    },
+    "plainer": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "Only for a narrow word: the plainer word the same thing shows just as well, or null when only this word fits",
+     "title": "Plainer"
+    },
+    "instead": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "Only when where is none or the tag is wrong: what you do see in the place where the tag should show",
+     "title": "Instead"
+    },
+    "verdict": {
+     "enum": [
+      "keep",
+      "remove"
+     ],
+     "title": "Verdict",
+     "type": "string"
+    }
+   },
+   "required": [
+    "tag",
+    "where",
+    "verdict"
+   ],
+   "title": "NarrowCheck",
+   "type": "object"
+  },
+  "SeenWord": {
+   "properties": {
+    "category": {
+     "enum": [
+      "subject",
+      "theme",
+      "style",
+      "pattern",
+      "mood",
+      "color",
+      "technique",
+      "use"
+     ],
+     "title": "Category",
+     "type": "string"
+    },
+    "tag": {
+     "title": "Tag",
+     "type": "string"
+    },
+    "where": {
+     "description": "The place in the image where it shows",
+     "title": "Where",
+     "type": "string"
+    }
+   },
+   "required": [
+    "category",
+    "tag",
+    "where"
+   ],
+   "title": "SeenWord",
+   "type": "object"
+  },
+  "ShortList": {
+   "properties": {
+    "category": {
+     "enum": [
+      "subject",
+      "theme",
+      "style",
+      "pattern",
+      "mood",
+      "color",
+      "technique",
+      "use"
+     ],
+     "title": "Category",
+     "type": "string"
+    },
+    "left": {
+     "description": "The tags still in this category after the removals, the new title and your missing words",
+     "items": {
+      "type": "string"
+     },
+     "title": "Left",
+     "type": "array"
+    },
+    "words": {
+     "description": "Obvious words that bring it to 3, the most obvious first, and one or two spare ones",
+     "items": {
+      "$ref": "#/$defs/SeenWord"
+     },
+     "title": "Words",
+     "type": "array"
+    },
+    "why_short": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "Only when the words aren't enough to reach 3: nothing more is obvious, or the obvious word that isn't on the list",
+     "title": "Why Short"
+    }
+   },
+   "required": [
+    "category",
+    "left"
+   ],
+   "title": "ShortList",
+   "type": "object"
+  },
+  "TitleFix": {
+   "properties": {
+    "problem": {
+     "description": "What is wrong with the title or missing from it",
+     "title": "Problem",
+     "type": "string"
+    },
+    "title": {
+     "description": "The whole corrected title",
+     "title": "Title",
+     "type": "string"
+    }
+   },
+   "required": [
+    "problem",
+    "title"
+   ],
+   "title": "TitleFix",
+   "type": "object"
+  },
+  "TitleWord": {
+   "properties": {
+    "term": {
+     "description": "A word of the title, or the words that belong together (Art Nouveau), as written there",
+     "title": "Term",
+     "type": "string"
+    },
+    "evidence": {
+     "description": "What in the image shows it or brings it to mind; 'none' if nothing does",
+     "title": "Evidence",
+     "type": "string"
+    },
+    "verdict": {
+     "enum": [
+      "keep",
+      "remove"
+     ],
+     "title": "Verdict",
+     "type": "string"
+    }
+   },
+   "required": [
+    "term",
+    "evidence",
+    "verdict"
+   ],
+   "title": "TitleWord",
+   "type": "object"
+  }
+ },
+ "description": "A StrictReview that also asks whether a plainer word would do, checks the description,\nand brings short lists to 4.",
+ "properties": {
+  "what_i_see": {
+   "description": "From the image alone, the most obvious things first: what is drawn, any lettering, the marks, layout, scale and color story",
+   "title": "What I See",
+   "type": "string"
+  },
+  "checks": {
+   "description": "One per tag, in the order given",
+   "items": {
+    "$ref": "#/$defs/NarrowCheck"
+   },
+   "title": "Checks",
+   "type": "array"
+  },
+  "moods": {
+   "description": "One per mood tag that stays, every pair compared",
+   "items": {
+    "$ref": "#/$defs/MoodCheck"
+   },
+   "title": "Moods",
+   "type": "array"
+  },
+  "missing": {
+   "description": "Up to 4 words a buyer sees at first glance that the listing doesn't have; often empty",
+   "items": {
+    "$ref": "#/$defs/SeenWord"
+   },
+   "title": "Missing",
+   "type": "array"
+  },
+  "title_words": {
+   "description": "Every word or fixed term of the title, in order",
+   "items": {
+    "$ref": "#/$defs/TitleWord"
+   },
+   "title": "Title Words",
+   "type": "array"
+  },
+  "title_fix": {
+   "anyOf": [
+    {
+     "$ref": "#/$defs/TitleFix"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "description": "Null when every title word is kept and nothing important is missing"
+  },
+  "short_lists": {
+   "description": "One entry per category left with fewer than 3 tags; empty when there is none",
+   "items": {
+    "$ref": "#/$defs/ShortList"
+   },
+   "title": "Short Lists",
+   "type": "array"
+  },
+  "description_claims": {
+   "description": "One per thing the description says is in the design",
+   "items": {
+    "$ref": "#/$defs/DescriptionClaim"
+   },
+   "title": "Description Claims",
+   "type": "array"
+  },
+  "description_fix": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "description": "The whole corrected description, or null when every claim has a where",
+   "title": "Description Fix"
+  }
+ },
+ "required": [
+  "what_i_see",
+  "checks"
+ ],
+ "title": "CarefulReview",
+ "type": "object"
+}

@@ -1,0 +1,18 @@
+{
+  "run_id": "tagger_2_v17_fal-google-gemini-3.8-flash_20261220-211452",
+  "started": "2026-12-21T02:14:52+00:00",
+  "note": "Mood about 3; accent wall only on a statement design; title names what equally prominent subjects share",
+  "step": "generation",
+  "prompt": "tagger_2_v17",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.2,
+  "image_folder": "data/synthetic/images_294",
+  "images": 30,
+  "git": {
+    "commit": "2076aeb",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-21T02:19:44+00:00",
+  "ok": 30,
+  "failed": 0
+}

@@ -1,0 +1,186 @@
+{
+ "$defs": {
+  "TagReason": {
+   "properties": {
+    "tag": {
+     "title": "Tag",
+     "type": "string"
+    },
+    "why": {
+     "description": "One line: why this tag fits this design",
+     "title": "Why",
+     "type": "string"
+    }
+   },
+   "required": [
+    "tag",
+    "why"
+   ],
+   "title": "TagReason",
+   "type": "object"
+  },
+  "Tags": {
+   "description": "The tags that apply most strongly to the design: 1 to 10 per category (about 5 usually, no target for pattern and technique), most\nrelevant first. Every category needs at least one, except in a plain or textured solid (below). With 2 or more tags, a category runs\nfrom specific to general, ending with a general word (grandmillennial, then traditional).",
+   "properties": {
+    "subject": {
+     "description": "What is actually drawn in the design (fox, lemon, mushroom), or what it is doing (sleeping). In an abstract design, the shapes or marks, named as buyers search them (arches, waves, squiggles, brushstrokes, confetti), in other words than the pattern tags. Only things visible in the image: no themes, settings or guesses (woodland, forest, autumn). Empty only in a plain or textured solid (pattern: solid or textured solid). 1 to 10 tags, usually about 5. With 2 or more, run from specific to general: the most specific true word first (unless it is already in the title), ending with a general word (chintz, then floral). Use about 5 whenever that many true, useful words a buyer would search exist, fewer only when they don't; go past 5 (up to 10) only with words just as relevant; never pad with weak words (crafts, nice). Write a multi-word tag with spaces, as buyers type it (art nouveau), never with hyphens; keep a hyphen only in a word that normally has one (hand-drawn).",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 0,
+     "title": "Subject",
+     "type": "array"
+    },
+    "spoonflower_style": {
+     "description": "Which of Spoonflower's six broad styles the design fits, best fit first. At least one.",
+     "items": {
+      "enum": [
+       "minimal",
+       "classic",
+       "whimsical",
+       "maximal",
+       "modern",
+       "earthy"
+      ],
+      "type": "string"
+     },
+     "minItems": 1,
+     "title": "Spoonflower Style",
+     "type": "array"
+    },
+    "theme": {
+     "description": "The world the design belongs to or evokes (fox + mushroom + fern -> woodland; anchor + shell -> nautical; planets -> space). For an abstract design, what it reminds you of (terracotta arches -> desert, blue wavy lines -> coastal, navy stripes -> nautical). Empty only in a plain solid (pattern: solid), or in a textured solid whose texture evokes no theme (grasscloth -> coastal does). 1 to 10 tags, usually about 5. With 2 or more, run from specific to general: the most specific true word first (unless it is already in the title), ending with a general word (chintz, then floral). Use about 5 whenever that many true, useful words a buyer would search exist, fewer only when they don't; go past 5 (up to 10) only with words just as relevant; never pad with weak words (crafts, nice). Write a multi-word tag with spaces, as buyers type it (art nouveau), never with hyphens; keep a hyphen only in a word that normally has one (hand-drawn).",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 0,
+     "title": "Theme",
+     "type": "array"
+    },
+    "style": {
+     "description": "The interior, decor or trend look the design suits (grandmillennial, japandi, art deco, cottagecore, boho). Not a theme or a subject. Only a look the design clearly shows; when unsure, a general look word (retro, rustic, traditional) instead of a niche one (japandi, americana). 1 to 10 tags, usually about 5. With 2 or more, run from specific to general: the most specific true word first (unless it is already in the title), ending with a general word (chintz, then floral). Use about 5 whenever that many true, useful words a buyer would search exist, fewer only when they don't; go past 5 (up to 10) only with words just as relevant; never pad with weak words (crafts, nice). Write a multi-word tag with spaces, as buyers type it (art nouveau), never with hyphens; keep a hyphen only in a word that normally has one (hand-drawn).",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 1,
+     "title": "Style",
+     "type": "array"
+    },
+    "pattern": {
+     "description": "What kind of print the design looks like and, when it stands out, its layout, in words a buyer would search. Only what you can see in the design, and not allover (floral, stripes, damask, gingham, ditsy, toile de jouy, leopard print; solid for a plain color with nothing drawn; textured solid for one color with only a texture, like faux linen). Add a scale tag only when the scale is unusually small (micro mini, small scale) or unusually large (large scale, oversized); never tag a normal, medium scale. 1 to 10 tags, with no target number: two true words beat five with a guess. With 2 or more, run from specific to general: the most specific true word first (unless it is already in the title), ending with a general word (chintz, then floral). To add more, use plainer words for the same look, never the name of a similar one; never pad with weak words (crafts, nice). Write a multi-word tag with spaces, as buyers type it (art nouveau), never with hyphens; keep a hyphen only in a word that normally has one (hand-drawn).",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 1,
+     "title": "Pattern",
+     "type": "array"
+    },
+    "mood": {
+     "description": "The feeling the design gives (romantic, nostalgic, moody, playful; general: cute, pretty, fun). 1 to 10 tags, usually about 5. With 2 or more, run from specific to general: the most specific true word first (unless it is already in the title), ending with a general word (chintz, then floral). Use about 5 whenever that many true, useful words a buyer would search exist, fewer only when they don't; go past 5 (up to 10) only with words just as relevant; never pad with weak words (crafts, nice). Write a multi-word tag with spaces, as buyers type it (art nouveau), never with hyphens; keep a hyphen only in a word that normally has one (hand-drawn).",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 1,
+     "title": "Mood",
+     "type": "array"
+    },
+    "color": {
+     "description": "The colors as an interior designer would name them: specific color names, most dominant first (sage, terracotta, dusty rose, navy, ochre), then tone and undertone (warm, cool, muted, jewel tone, dusty). Also include at least one of Spoonflower's broad colors: blue, green, pink, black, yellow, white, brown, purple, red, grey, orange. In a plain or textured solid, color carries the listing: up to 10 tags, more shade names buyers would search for it than the title holds (pistachio, laurel, seafoam), then tone, undertone and the broad color. 1 to 10 tags, usually about 5. With 2 or more, run from specific to general: the most specific true word first (unless it is already in the title), ending with a general word (chintz, then floral). Use about 5 whenever that many true, useful words a buyer would search exist, fewer only when they don't; go past 5 (up to 10) only with words just as relevant; never pad with weak words (crafts, nice). Write a multi-word tag with spaces, as buyers type it (art nouveau), never with hyphens; keep a hyphen only in a word that normally has one (hand-drawn).",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 1,
+     "title": "Color",
+     "type": "array"
+    },
+    "technique": {
+     "description": "How the artwork looks made, in words a buyer would search (watercolor, block print, linocut, gouache, flat, hand-drawn). Only what you can see in the design, not how the file was made. The fabric is printed, so a material look gets 'faux' (faux linen, faux embroidery); a texture design (linen, grasscloth, plaster, concrete) gets a faux technique tag (faux linen, faux texture), never flat. Empty only in a plain solid (pattern: solid). In a textured solid, up to 10 tags that describe the texture (faux linen, slubby, crosshatch, nubby, heathered). 1 to 10 tags, with no target number: two true words beat five with a guess. With 2 or more, run from specific to general: the most specific true word first (unless it is already in the title), ending with a general word (chintz, then floral). To add more, use plainer words for the same look, never the name of a similar one; never pad with weak words (crafts, nice). Write a multi-word tag with spaces, as buyers type it (art nouveau), never with hyphens; keep a hyphen only in a word that normally has one (hand-drawn).",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 0,
+     "title": "Technique",
+     "type": "array"
+    },
+    "use": {
+     "description": "Where or for whom buyers would use it: room, project, season, occasion or who it is for (nursery, kitchen, quilt, christmas, baby girl; blender for a basic print makers use to coordinate). 1 to 10 tags, usually about 5. With 2 or more, run from specific to general: the most specific true word first (unless it is already in the title), ending with a general word (chintz, then floral). Use about 5 whenever that many true, useful words a buyer would search exist, fewer only when they don't; go past 5 (up to 10) only with words just as relevant; never pad with weak words (crafts, nice). Write a multi-word tag with spaces, as buyers type it (art nouveau), never with hyphens; keep a hyphen only in a word that normally has one (hand-drawn).",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 1,
+     "title": "Use",
+     "type": "array"
+    }
+   },
+   "required": [
+    "subject",
+    "spoonflower_style",
+    "theme",
+    "style",
+    "pattern",
+    "mood",
+    "color",
+    "technique",
+    "use"
+   ],
+   "title": "Tags",
+   "type": "object"
+  }
+ },
+ "properties": {
+  "design_summary": {
+   "description": "What is visibly in the design: every drawn thing and what it is doing (a fox sleeping, leaves scattered), pattern type, colors, layout, scale. Facts only.",
+   "title": "Design Summary",
+   "type": "string"
+  },
+  "audience": {
+   "description": "The one audience who would mainly buy this design. interiors = wallpaper and murals: interior designers, residential and commercial spaces; makers = fabric: quilters, sewists, crafters and small maker businesses. Choose this before titling and tagging, and let it steer the use and style tags.",
+   "enum": [
+    "interiors",
+    "makers"
+   ],
+   "title": "Audience",
+   "type": "string"
+  },
+  "title": {
+   "description": "Spoonflower design title: ideally the single most specific true word from each tag category (subject, theme, style, pattern, mood, technique, use), most relevant first, with no filler words like in, with, and, the (Cozy Cottagecore Woodland Fox Toss Watercolor Nursery). Add a color only when it defines the design (a black and white toile, an all-blush floral), in the word a buyer would describe it with (Blush, Navy), not necessarily one of Spoonflower's broad colors, and put it last. A use word (Nursery, Quilt, Accent Wall) only when the fit is really clear (Nursery on a baby animal print), never as a guess. A plain solid's title says what it is: Plain Solid, then several shade names buyers would search for its color (Plain Solid Sage Green Eucalyptus Celadon), with no use or style words. A textured solid names the texture, then several shade names (Faux Linen Texture Olive Moss Khaki), with no use or style words. Drop the least relevant categories when they don't fit. 3 to 66 characters. No punctuation; multi-word terms keep their spaces (Mid Century Modern, Lily of the Valley), and only a word that normally has a hyphen keeps it (Hand-Drawn). Title words are not used again in the tags, except that a broad color tag may repeat a color word, and a plain or textured solid may repeat solid and its texture.",
+   "maxLength": 66,
+   "minLength": 3,
+   "title": "Title",
+   "type": "string"
+  },
+  "tags": {
+   "$ref": "#/$defs/Tags"
+  },
+  "description": {
+   "description": "Spoonflower design description for buyers: 1 or 2 natural sentences, at most 150 characters, that help buyers picture using the design. Use words the title and tags don't already use (tags say dusty rose, so the description says blush); search already matches plurals and spelling variants, so those add nothing. No keyword lists.",
+   "maxLength": 150,
+   "title": "Description",
+   "type": "string"
+  },
+  "tag_rationale": {
+   "description": "One entry per tag, in the order of the categories in tags",
+   "items": {
+    "$ref": "#/$defs/TagReason"
+   },
+   "title": "Tag Rationale",
+   "type": "array"
+  },
+  "ip_risk": {
+   "description": "Risky terms (trademarks, characters, brand styles, claims), or 'none' plus a reason. Never blank.",
+   "title": "Ip Risk",
+   "type": "string"
+  }
+ },
+ "required": [
+  "design_summary",
+  "audience",
+  "title",
+  "tags",
+  "description",
+  "tag_rationale",
+  "ip_risk"
+ ],
+ "title": "Listing",
+ "type": "object"
+}

@@ -1,0 +1,18 @@
+{
+  "run_id": "tagger_2_v18_fal-google-gemini-3.8-flash_20261220-213646",
+  "started": "2026-12-21T02:36:46+00:00",
+  "note": "The judge's rules the prompt never stated clearly: title subjects, the right kind, no vague words, Accent Wall title, searched title words",
+  "step": "generation",
+  "prompt": "tagger_2_v18",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.2,
+  "image_folder": "data/synthetic/images_294",
+  "images": 30,
+  "git": {
+    "commit": "2076aeb",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-21T02:41:26+00:00",
+  "ok": 30,
+  "failed": 0
+}

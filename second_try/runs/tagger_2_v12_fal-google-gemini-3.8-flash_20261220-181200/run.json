@@ -1,0 +1,18 @@
+{
+  "run_id": "tagger_2_v12_fal-google-gemini-3.8-flash_20261220-181200",
+  "started": "2026-12-20T23:12:00+00:00",
+  "note": "Mood: when two moods are the same feeling, with three worked examples",
+  "step": "generation",
+  "prompt": "tagger_2_v12",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.7,
+  "image_folder": "data/synthetic/images_294",
+  "images": 30,
+  "git": {
+    "commit": "2076aeb",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-20T23:16:47+00:00",
+  "ok": 30,
+  "failed": 0
+}

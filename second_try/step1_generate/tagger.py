@@ -14,9 +14,11 @@ PROMPTS = Path(__file__).parent / "prompts"
 # "fal/<model>" runs the model through fal's OpenAI-compatible OpenRouter endpoint,
 # billed to FAL_KEY. Anything else goes to instructor.from_provider (e.g. "google/gemini-3.8-flash").
 DEFAULT_MODEL = "fal/google/gemini-3.8-flash"
-DEFAULT_PROMPT = "tagger_2_next"  # what each version changed: iteration_log.md
-# The judge will run lower (the brief: judge temperature below the generator's)
-DEFAULT_TEMPERATURE = 0.7
+DEFAULT_PROMPT = "tagger_2_v19"  # what each version changed: iteration_log.md
+# Low, so two runs of one prompt agree and a change in score comes from the prompt, not chance
+# (the v11 rerun at 0.7 moved D1 16 -> 8). The judge still runs lower, at 0 (the brief: judge
+# temperature below the generator's). 0.7 until tagger_2_v14's second pair of runs, 2026-12-20.
+DEFAULT_TEMPERATURE = 0.2
 FAL_OPENAI_URL = "https://fal.run/openrouter/router/openai/v1"
 
 

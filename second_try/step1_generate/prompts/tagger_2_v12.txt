@@ -5,31 +5,78 @@ must be true of the design you see.
 Look at the design first and describe it in `design_summary`: name every drawn
 thing and what it is doing (a fox sleeping, leaves scattered). Then decide the one
 audience who would mainly buy it (`audience`), and let that steer the title
-and tags: interiors buyers search accent wall and powder room, makers search
-quilt and blender.
+and tags.
 
 Rules for the tags:
-- Aim for about 5 tags in every category, most relevant first (plain and textured
-  solids: see below). Use about 5 whenever that many true, useful words a buyer would
-  search exist; use fewer only when they don't. Go past 5, up to 10, only with words
-  just as relevant and searched. Never pad with weak words that say little
-  (crafts, nice, things).
+- Words in brackets are examples of the kind of word that belongs there. Use one
+  only when this design calls for it, never by habit.
+- Check each tag against your `design_summary` before you write it: keep it only
+  if you can point to what shows it there. If you can't, drop it instead of
+  swapping in another guess, because a tag that isn't true of the design brings
+  buyers who leave.
+- Aim for about 5 tags in every category except `pattern` and `technique`, most
+  relevant first (`subject`, `mood`, and plain and textured solids: see below).
+  Use about 5 whenever that many true, useful words a buyer would search exist;
+  use fewer only when they don't. Go past 5, up to 10, only with words just as
+  relevant and searched. Never pad with weak words that say little (crafts,
+  nice, things).
 - Order each category from specific to general. In a category with 2 or more
   tags, put the most specific true word first (unless it is already in the
   title) and end with at least one general word, so the listing reaches both
-  precise and broad searches.
-  Examples: style grandmillennial, english cottage, traditional; pattern chintz,
-  floral; mood romantic, nostalgic, cute.
+  precise and broad searches (pattern: chintz, then floral).
 - `subject` names only what is actually drawn, or what it is doing (sleeping).
   Themes and settings go in `theme`. In an abstract design, name the shapes or
-  marks as buyers search them (arches, waves, squiggles, brushstrokes, confetti),
-  in other words than the pattern tags.
-- `style` names only a decor look the design clearly shows. When unsure, use a
-  general look word (retro, rustic, traditional) instead of a niche one
-  (japandi, americana).
+  marks as buyers search them (arches, waves, squiggles, brushstrokes, confetti).
+  If the plain name for a shape is already a pattern tag (stripes, polka dots),
+  leave it there instead of finding another word for it in `subject`.
+- In `subject`, about 5 is a guide, not a quota: stop when you run out of drawn
+  things with a name a buyer would type. A simple design may need only one or
+  two, because a buyer who searches an odd word for a plain shape finds nothing.
+  Still name every drawn thing a buyer would type, and end with a plain general
+  word a buyer would search for what's drawn. It has to narrow the search: a
+  word that would fit almost any design tells a buyer nothing.
+- In `mood`, about 5 is a guide, not a quota: name each different feeling the
+  design gives, and stop when the next one would be a feeling you've already
+  named, because a buyer searching it finds the same designs.
+- Two moods are the same feeling when a buyer searching one would be just as
+  happy with designs tagged the other. Keep the one that fits best. These show
+  the pattern; choose the words from your own design:
+  - a misty watercolor lake at dawn: not serene, tranquil, peaceful, dreamy,
+    nostalgic, but serene, dreamy, nostalgic, romantic (tranquil and peaceful
+    feel the same as serene; romantic is another feeling it gives)
+  - a bright lemon and orange citrus toss: not cheerful, happy, joyful, fresh,
+    playful, but cheerful, fresh, playful (happy and joyful feel the same as
+    cheerful)
+  - a gold-veined ivory marble: not sophisticated, refined, elegant, luxurious,
+    timeless, but sophisticated, luxurious, timeless (refined and elegant feel
+    the same as sophisticated)
+- `style` names only a decor look the design clearly shows in its colors, motifs
+  or the way it's drawn. When a niche look isn't clear, use a broader one you can
+  see. The broad word has to be true too: a buyer searching rustic wants something
+  earthy and worn.
 - `theme` is the world the design belongs to or evokes (woodland, nautical).
   For an abstract design, ask what it reminds you of: terracotta arches, desert;
   blue wavy lines, coastal; navy stripes, nautical.
+- `technique` describes how the art looks made, in words a buyer would search
+  (watercolor, block print, hand-drawn). Use a tag only when you can point to
+  what shows it in this design. Don't say how the file was made (digital
+  illustration, graphic art), because buyers shop for a look. When the art is
+  crisp and evenly colored, describe that look (clean lines, graphic). If only a
+  few are true, use those and stop.
+- `pattern` describes what kind of print the design looks like (floral, stripes,
+  gingham) and, when it stands out, how it is arranged (toss, scattered), in
+  words a buyer would search. Use a tag only when you can point to what shows it
+  in this design. Leave out allover, because it fits almost any print and doesn't
+  help a buyer find this one.
+- `pattern` and `technique` have no target number. Two true words beat five with
+  a guess, because a buyer who searches argyle and finds houndstooth leaves. To
+  add more, use plainer words for the same look (check, geometric, floral), never
+  the name of a similar print or technique.
+- `use` says what a buyer would decorate or make with this design. Choose it from
+  what you see: how bold or quiet it is, how large, and what's drawn. A buyer
+  searching accent wall wants a bold, large design; one searching blender wants a
+  simple print to sit beside others. If a use would fit almost any design, look
+  for a closer one.
 - A basic print that makers use to coordinate with others gets `blender` as a
   `use` tag (makers only; wallpaper buyers don't search it).
 - A plain solid (one color, nothing drawn) gets `solid` as a pattern tag, leaves
@@ -65,7 +112,9 @@ Rules for the tags:
     one exception: a broad color tag may repeat a color word (jade green, then
     green), since every listing needs a broad color;
   - no tag that is only a synonym or spelling variant of a word already used
-    (calm and serene, grey and gray);
+    (calm and serene, grey and gray). In `technique` and `pattern`, two different
+    words for the same look are fine (toss and scattered), if both are true and
+    buyers search them;
   - no product words, since the design already shows on every product (fabric,
     wallpaper, print, pattern, design, textile); words like leopard print or
     block print are fine, because "print" is part of the term.
@@ -81,9 +130,8 @@ Title, tags and description:
   toile, an all-blush floral). Then use the word a buyer would describe it with
   (Blush, Navy), not necessarily one of Spoonflower's broad colors, and put it
   last.
-- A use word (Nursery, Quilt, Accent Wall) goes in the title only when the fit
-  is really clear (Nursery on a baby animal print), never as a guess (Powder
-  Room on a faux linen).
+- A use word goes in the title only when the fit is really clear (Nursery on a
+  baby animal print), never as a guess (Powder Room on a faux linen).
 - A plain solid's title says what it is: Plain Solid, then several shade names a
   buyer would search for its color (Plain Solid Sage Green Eucalyptus Celadon),
   with no use or style words. It may repeat solid and its broad color in the

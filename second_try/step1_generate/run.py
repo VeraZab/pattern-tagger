@@ -1,7 +1,7 @@
 """Step 1 for the second try (iteration_log.md): its own copy of the first try's.
 Only takes tagger_2_* prompts and only writes to second_try/runs/.
 
-    python -m second_try.step1_generate.run data/synthetic/images_294 --prompt tagger_2_next --only 2,3,5
+    python -m second_try.step1_generate.run data/synthetic/images_294 --prompt tagger_2_v19 --only 2,3,5
 
 Images can sit in one folder per category, the pattern type (data/synthetic/images/florals/...);
 the folder name becomes the item's category. Images directly in the folder get

@@ -1,0 +1,18 @@
+{
+  "run_id": "tagger_2_v16_fal-google-gemini-3.8-flash_20261220-205327",
+  "started": "2026-12-21T01:53:27+00:00",
+  "note": "Technique: no crisp-art description, crisp art gets clean lines and graphic; every true distinctive word",
+  "step": "generation",
+  "prompt": "tagger_2_v16",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.2,
+  "image_folder": "data/synthetic/images_294",
+  "images": 30,
+  "git": {
+    "commit": "2076aeb",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-21T01:57:55+00:00",
+  "ok": 30,
+  "failed": 0
+}

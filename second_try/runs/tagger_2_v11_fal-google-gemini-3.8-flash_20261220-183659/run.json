@@ -1,0 +1,18 @@
+{
+  "run_id": "tagger_2_v11_fal-google-gemini-3.8-flash_20261220-183659",
+  "started": "2026-12-20T23:36:59+00:00",
+  "note": "v11 run again unchanged (same prompt and schema), to see whether its D1 of 16 was chance",
+  "step": "generation",
+  "prompt": "tagger_2_v11",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.7,
+  "image_folder": "data/synthetic/images_294",
+  "images": 30,
+  "git": {
+    "commit": "2076aeb",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-20T23:41:15+00:00",
+  "ok": 30,
+  "failed": 0
+}

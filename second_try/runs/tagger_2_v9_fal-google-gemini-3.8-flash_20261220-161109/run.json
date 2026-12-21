@@ -1,0 +1,18 @@
+{
+  "run_id": "tagger_2_v9_fal-google-gemini-3.8-flash_20261220-161109",
+  "started": "2026-12-20T21:11:09+00:00",
+  "note": "No more specific than the design shows: the plainer word when unsure",
+  "step": "generation",
+  "prompt": "tagger_2_v9",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.7,
+  "image_folder": "data/synthetic/images_294",
+  "images": 30,
+  "git": {
+    "commit": "2076aeb",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-20T21:15:47+00:00",
+  "ok": 30,
+  "failed": 0
+}

@@ -1,0 +1,18 @@
+{
+  "run_id": "tagger_2_v5_fal-google-gemini-3.8-flash_20261220-143220",
+  "started": "2026-12-20T19:32:20+00:00",
+  "note": "No target number of tags for pattern and technique; add more only with plainer words for the same look",
+  "step": "generation",
+  "prompt": "tagger_2_v5",
+  "model": "fal/google/gemini-3.8-flash",
+  "temperature": 0.7,
+  "image_folder": "data/synthetic/images_294",
+  "images": 30,
+  "git": {
+    "commit": "2076aeb",
+    "uncommitted_changes": true
+  },
+  "finished": "2026-12-20T19:37:10+00:00",
+  "ok": 30,
+  "failed": 0
+}

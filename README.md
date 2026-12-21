@@ -38,7 +38,7 @@ Mini-Project 1 of the newline AI Accelerator (2026): the original brief
 | 2. Quality gate | | `shared/step2_gate/` | |
 | 3. Human labels | | `shared/step3_human_labels/` | `first_try/labels/` |
 | 4. LLM judge | | `shared/step4_judge/`, rules in `shared/rubric.md` | |
-| 5. Analysis and scores | | `shared/step5_analysis/` | |
+| 5. Analysis and scores | `second_try/results_page.py`, `second_try/failure_causes.json` | `shared/step5_analysis/` | |
 | 6A. Judge calibration (done) | | `shared/step4_judge/calibration.md` | |
 | 6B. Prompt improvement | `second_try/iteration_log.md` | | `first_try/iteration_log.md`, `plan.md` |
 
@@ -49,9 +49,11 @@ The second try uses nothing from `first_try/`, and nothing in `shared/` does eit
 From the repo root. The first two call paid models.
 
 ```bash
-python -m second_try.step1_generate.run data/synthetic/images_294 --prompt tagger_2_next
+python -m second_try.step1_generate.run data/synthetic/images_294 --prompt tagger_2_v19 \
+  --only 2,3,5,7,10,12,14,16,18,20,21,23,25,28,29,32,34,35,37,39,42,43,45,48,49,51,54,55,57,60   # v3's 30 graded designs
 python -m shared.step4_judge.judge second_try/runs/<run_id>
 python -m shared.step5_analysis.score second_try/runs/<run_id>
+python -m second_try.results_page   # http://localhost:8765/second_try.html; sort the failures in second_try/failure_causes.json first
 ```
 
 ## Setup

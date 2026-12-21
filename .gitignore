@@ -52,6 +52,7 @@ data/benchmark/prompts_side.html
 data/benchmark/prompts_all.html
 data/benchmark/tagger.html
 data/benchmark/pages/
+data/benchmark/second_try.html
 data/benchmark/results*.html
 # Which shop listing each real design is (real-01 -> listing link): keep private
 data/benchmark/real_designs.json

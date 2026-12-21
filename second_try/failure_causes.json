@@ -1,0 +1,2969 @@
+{
+ "about": "Why listings failed, sorted from the judge's reasons after each run. D1 sorts each bad tag, the other checks sort each failed design.",
+ "causes": {
+  "made": [
+   "D1",
+   "Says how the file was made",
+   "digital illustration, flat graphic"
+  ],
+  "layout": [
+   "D1",
+   "Says how the print is laid out",
+   "allover"
+  ],
+  "untrue": [
+   "D1",
+   "Not true of the design",
+   "toile, plaid, cobra"
+  ],
+  "unsearched": [
+   "D1",
+   "Too vague or technical to search",
+   "quadrants, matte, turing"
+  ],
+  "accent": [
+   "D1",
+   "Accent wall on a quiet design",
+   "accent wall"
+  ],
+  "mood": [
+   "D3",
+   "Two moods that mean the same",
+   "calm + serene, sweet + cute"
+  ],
+  "repeat": [
+   "D3",
+   "Repeats a word already used",
+   "traditional + southern traditional"
+  ],
+  "short": [
+   "D3",
+   "Too few tags, or only one kind",
+   "3 theme tags, all niche"
+  ],
+  "product": [
+   "D3",
+   "Names a product",
+   "reproduction fabric"
+  ],
+  "t_theme": [
+   "D5",
+   "Should name the theme instead",
+   "Woodland Fawn Bunny Bear"
+  ],
+  "t_broad": [
+   "D5",
+   "Broad word where a specific one fits",
+   "Floral on a chintz"
+  ],
+  "t_untrue": [
+   "D5",
+   "Names something not in the design",
+   "Peony on a poppy"
+  ],
+  "t_accent": [
+   "D5",
+   "Accent Wall on a quiet design",
+   "Accent Wall"
+  ],
+  "t_odd": [
+   "D5",
+   "Odd word",
+   "Trompe Loeil, Blobs"
+  ],
+  "clash": [
+   "D4",
+   "A style that clashes with the rest",
+   "rustic on a plain navy solid"
+  ],
+  "style_fit": [
+   "D2",
+   "A Spoonflower style that doesn't fit",
+   "whimsical on a formal toile"
+  ],
+  "d_untrue": [
+   "D6",
+   "Says something not in the design",
+   "a stone bridge that is wooden"
+  ],
+  "d_vague": [
+   "D6",
+   "Says little about the design",
+   "only lists projects"
+  ],
+  "summary": [
+   "D1",
+   "The tagger's own summary misreads the design",
+   "a stone bridge that is wooden"
+  ],
+  "t_use": [
+   "D5",
+   "Use word that doesn't clearly fit",
+   "Nursery on an earthy geometric"
+  ],
+  "t_missing": [
+   "D5",
+   "Leaves out a main subject",
+   "Black Cat without the pumpkins"
+  ]
+ },
+ "runs": {
+  "tagger_a_v3_fal-google-gemini-3.8-flash_20261215-182232": {
+   "D1": {
+    "made": [
+     "digital illustration",
+     "digital",
+     "digital collage",
+     "flat graphic",
+     "flat graphics",
+     "digital vector",
+     "digital graphic",
+     "illustration",
+     "digital art",
+     "illustrated",
+     "graphic art"
+    ],
+    "layout": [
+     "allover"
+    ],
+    "accent": [
+     "accent wall"
+    ],
+    "untrue": [
+     "toile",
+     "etching",
+     "ditsy",
+     "lattice",
+     "chinoiserie",
+     "plaid",
+     "crosshatch",
+     "rustic",
+     "small scale",
+     "cobra",
+     "mosaic",
+     "gothic"
+    ],
+    "unsearched": [
+     "trompe loeil",
+     "crafting",
+     "period drama",
+     "matte",
+     "quadrants",
+     "hard edge",
+     "sharp",
+     "frock",
+     "crisscross",
+     "pen sketch",
+     "turing",
+     "craft",
+     "sewing",
+     "micro texture"
+    ]
+   },
+   "D3": {
+    "florals/12": [
+     "product"
+    ],
+    "florals/5": [
+     "mood"
+    ],
+    "geometric/14": [
+     "mood"
+    ],
+    "geometric/18": [
+     "short"
+    ],
+    "geometric/21": [
+     "mood"
+    ],
+    "holiday/39": [
+     "mood"
+    ],
+    "holiday/42": [
+     "mood"
+    ],
+    "holiday/45": [
+     "repeat"
+    ],
+    "holiday/48": [
+     "short"
+    ],
+    "kids/28": [
+     "mood"
+    ],
+    "kids/29": [
+     "mood"
+    ],
+    "kids/32": [
+     "mood"
+    ],
+    "kids/34": [
+     "mood",
+     "short"
+    ],
+    "textures/49": [
+     "mood",
+     "short"
+    ],
+    "textures/51": [
+     "repeat"
+    ],
+    "textures/54": [
+     "mood"
+    ],
+    "textures/55": [
+     "mood",
+     "repeat"
+    ],
+    "textures/57": [
+     "mood"
+    ],
+    "textures/60": [
+     "mood",
+     "repeat"
+    ]
+   },
+   "D4": {
+    "textures/57": [
+     "clash"
+    ]
+   },
+   "D5": {
+    "florals/10": [
+     "t_untrue",
+     "t_accent"
+    ],
+    "florals/2": [
+     "t_accent"
+    ],
+    "florals/3": [
+     "t_untrue"
+    ],
+    "florals/5": [
+     "t_broad"
+    ],
+    "geometric/18": [
+     "t_odd",
+     "t_theme"
+    ],
+    "holiday/43": [
+     "t_broad",
+     "t_theme"
+    ],
+    "kids/29": [
+     "t_theme"
+    ],
+    "textures/55": [
+     "t_odd"
+    ]
+   }
+  },
+  "tagger_2_v4_fal-google-gemini-3.8-flash_20261220-133849": {
+   "D1": {
+    "made": [
+     "vector art",
+     "illustration"
+    ],
+    "accent": [
+     "accent wall"
+    ],
+    "unsearched": [
+     "copperplate",
+     "matte",
+     "opaque",
+     "matte finish",
+     "orthogonal bands",
+     "crisp lines",
+     "quadrants",
+     "hard edge",
+     "clean lines",
+     "flat tint",
+     "straw",
+     "photorealistic",
+     "shaded",
+     "trompe l oeil",
+     "crafting",
+     "crossing stripes",
+     "intersecting lines",
+     "grid"
+    ],
+    "untrue": [
+     "wildflower",
+     "crackle",
+     "medallion",
+     "lattice",
+     "nested squares",
+     "chinoiserie",
+     "trellis",
+     "space age",
+     "art deco",
+     "concentric rings",
+     "gingham",
+     "harlequin",
+     "tattersall",
+     "madras",
+     "windowpane",
+     "crosshatch",
+     "faux linen",
+     "woodland",
+     "linocut",
+     "stamped",
+     "rustic",
+     "block print",
+     "bold outline",
+     "retro",
+     "bamboo",
+     "fretwork",
+     "dragon"
+    ]
+   },
+   "D2": {
+    "kids/28": [
+     "style_fit"
+    ]
+   },
+   "D3": {
+    "florals/2": [
+     "mood"
+    ],
+    "florals/5": [
+     "mood"
+    ],
+    "geometric/14": [
+     "mood"
+    ],
+    "geometric/16": [
+     "mood",
+     "short"
+    ],
+    "geometric/21": [
+     "mood"
+    ],
+    "holiday/37": [
+     "mood",
+     "short"
+    ],
+    "holiday/42": [
+     "short"
+    ],
+    "holiday/43": [
+     "mood"
+    ],
+    "holiday/48": [
+     "mood",
+     "short"
+    ],
+    "kids/25": [
+     "mood",
+     "short"
+    ],
+    "kids/28": [
+     "mood"
+    ],
+    "kids/29": [
+     "short"
+    ],
+    "kids/32": [
+     "mood"
+    ],
+    "kids/34": [
+     "mood"
+    ],
+    "kids/35": [
+     "mood"
+    ],
+    "textures/49": [
+     "mood",
+     "short"
+    ],
+    "textures/51": [
+     "mood"
+    ],
+    "textures/55": [
+     "repeat"
+    ],
+    "textures/57": [
+     "mood"
+    ],
+    "textures/60": [
+     "mood",
+     "repeat",
+     "short"
+    ]
+   },
+   "D5": {
+    "florals/10": [
+     "t_untrue"
+    ],
+    "florals/3": [
+     "t_untrue"
+    ],
+    "florals/5": [
+     "t_untrue",
+     "t_theme"
+    ],
+    "geometric/14": [
+     "t_accent"
+    ],
+    "geometric/20": [
+     "t_odd"
+    ],
+    "holiday/48": [
+     "t_odd"
+    ],
+    "kids/29": [
+     "t_theme"
+    ],
+    "kids/32": [
+     "t_theme"
+    ],
+    "textures/55": [
+     "t_odd"
+    ]
+   },
+   "D6": {
+    "geometric/18": [
+     "d_untrue",
+     "d_vague"
+    ],
+    "holiday/39": [
+     "d_untrue",
+     "d_vague"
+    ],
+    "kids/28": [
+     "d_untrue"
+    ]
+   }
+  },
+  "tagger_2_v5_fal-google-gemini-3.8-flash_20261220-143220": {
+   "D1": {
+    "made": [
+     "crisp vector",
+     "flat art",
+     "illustrative",
+     "digital brushwork"
+    ],
+    "accent": [
+     "accent wall"
+    ],
+    "unsearched": [
+     "interlocking bands",
+     "corner blocks",
+     "rectilinear paths",
+     "matte",
+     "opaque",
+     "quadrants",
+     "shapes",
+     "hard edge",
+     "crisp outlines",
+     "flat tint",
+     "linear bars",
+     "nested shapes",
+     "crisp edges",
+     "crafting",
+     "sewing",
+     "crosshatch",
+     "hide",
+     "dark",
+     "photorealistic",
+     "trompe loeil"
+    ],
+    "untrue": [
+     "woodcut",
+     "linocut",
+     "trellis",
+     "olive",
+     "crescents",
+     "mustard",
+     "rustic",
+     "deep ocean",
+     "cottagecore",
+     "traditional",
+     "cream",
+     "bamboo",
+     "anaconda",
+     "constrictor",
+     "gothic",
+     "art deco"
+    ]
+   },
+   "D3": {
+    "florals/10": [
+     "mood"
+    ],
+    "florals/2": [
+     "mood"
+    ],
+    "florals/5": [
+     "mood"
+    ],
+    "geometric/16": [
+     "mood"
+    ],
+    "geometric/21": [
+     "mood"
+    ],
+    "geometric/23": [
+     "mood"
+    ],
+    "holiday/39": [
+     "mood"
+    ],
+    "holiday/42": [
+     "mood"
+    ],
+    "holiday/43": [
+     "mood"
+    ],
+    "kids/25": [
+     "mood"
+    ],
+    "kids/32": [
+     "mood"
+    ],
+    "kids/34": [
+     "mood"
+    ],
+    "kids/35": [
+     "mood"
+    ],
+    "textures/51": [
+     "mood"
+    ],
+    "textures/54": [
+     "mood"
+    ],
+    "textures/57": [
+     "mood"
+    ],
+    "geometric/14": [
+     "mood",
+     "short"
+    ],
+    "florals/3": [
+     "short"
+    ],
+    "florals/7": [
+     "short"
+    ],
+    "geometric/18": [
+     "short"
+    ],
+    "geometric/20": [
+     "short"
+    ],
+    "textures/49": [
+     "short"
+    ]
+   },
+   "D5": {
+    "florals/10": [
+     "t_accent",
+     "t_broad"
+    ],
+    "florals/2": [
+     "t_accent"
+    ],
+    "florals/3": [
+     "t_untrue",
+     "t_accent"
+    ],
+    "geometric/14": [
+     "t_accent"
+    ],
+    "geometric/16": [
+     "t_untrue",
+     "t_accent"
+    ],
+    "geometric/20": [
+     "t_odd"
+    ],
+    "holiday/45": [
+     "t_odd"
+    ],
+    "holiday/48": [
+     "t_accent"
+    ],
+    "kids/29": [
+     "t_theme"
+    ],
+    "textures/51": [
+     "t_accent"
+    ]
+   },
+   "D6": {
+    "textures/60": [
+     "d_untrue"
+    ]
+   }
+  },
+  "tagger_2_v6_fal-google-gemini-3.8-flash_20261220-150405": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "made": [],
+    "unsearched": [
+     "period drama",
+     "matte wash",
+     "orthogonal lines",
+     "crisp",
+     "sharp",
+     "hard edge",
+     "quadrants",
+     "nested polygons",
+     "stitch marks",
+     "glimmer",
+     "shimmer",
+     "clean lines",
+     "fat quarters",
+     "boxes",
+     "intersecting bands",
+     "crosshatch",
+     "wash",
+     "brushwork",
+     "strapping",
+     "detailed",
+     "accessories",
+     "flat color"
+    ],
+    "untrue": [
+     "trellis",
+     "mosaic",
+     "blobs",
+     "block print",
+     "stamped",
+     "scandi",
+     "heifer",
+     "mustard",
+     "anaconda",
+     "viper"
+    ]
+   },
+   "D1 without a tag": {
+    "kids/28": "summary"
+   },
+   "D2": {
+    "florals/12": [
+     "style_fit"
+    ]
+   },
+   "D3": {
+    "florals/10": [
+     "mood"
+    ],
+    "geometric/16": [
+     "mood"
+    ],
+    "geometric/18": [
+     "mood"
+    ],
+    "geometric/21": [
+     "mood"
+    ],
+    "holiday/39": [
+     "mood"
+    ],
+    "holiday/42": [
+     "mood"
+    ],
+    "holiday/43": [
+     "mood"
+    ],
+    "kids/25": [
+     "mood"
+    ],
+    "kids/28": [
+     "mood"
+    ],
+    "kids/29": [
+     "mood"
+    ],
+    "kids/34": [
+     "mood"
+    ],
+    "kids/35": [
+     "mood"
+    ],
+    "textures/49": [
+     "mood"
+    ],
+    "textures/57": [
+     "mood"
+    ],
+    "florals/2": [
+     "short"
+    ],
+    "florals/3": [
+     "short"
+    ],
+    "florals/7": [
+     "short"
+    ],
+    "holiday/37": [
+     "mood",
+     "short"
+    ],
+    "kids/32": [
+     "mood",
+     "short"
+    ],
+    "textures/60": [
+     "repeat",
+     "short"
+    ]
+   },
+   "D5": {
+    "florals/3": [
+     "t_untrue"
+    ],
+    "kids/32": [
+     "t_odd"
+    ]
+   }
+  },
+  "tagger_2_v7_fal-google-gemini-3.8-flash_20261220-153831": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "made": [
+     "solid fill",
+     "flat graphic",
+     "illustrated"
+    ],
+    "unsearched": [
+     "shapes",
+     "crisp",
+     "quadrants",
+     "segments",
+     "hard edge",
+     "heritage",
+     "clean lines",
+     "matte",
+     "surface detail",
+     "printed slub",
+     "fauna",
+     "straps",
+     "craft",
+     "marks",
+     "warm undertone",
+     "spatula"
+    ],
+    "untrue": [
+     "trellis",
+     "chinoiserie",
+     "space age",
+     "ditsy",
+     "delicate line art",
+     "textured",
+     "farmland",
+     "crosshatch",
+     "mosaic"
+    ]
+   },
+   "D3": {
+    "florals/10": [
+     "short"
+    ],
+    "florals/2": [
+     "mood"
+    ],
+    "florals/3": [
+     "short"
+    ],
+    "florals/5": [
+     "mood"
+    ],
+    "geometric/14": [
+     "mood"
+    ],
+    "geometric/16": [
+     "mood"
+    ],
+    "geometric/18": [
+     "mood"
+    ],
+    "geometric/20": [
+     "mood"
+    ],
+    "geometric/21": [
+     "short",
+     "repeat"
+    ],
+    "holiday/39": [
+     "short"
+    ],
+    "holiday/45": [
+     "short"
+    ],
+    "holiday/48": [
+     "short"
+    ],
+    "kids/25": [
+     "mood",
+     "short"
+    ],
+    "kids/28": [
+     "mood"
+    ],
+    "kids/29": [
+     "mood",
+     "short"
+    ],
+    "kids/32": [
+     "mood"
+    ],
+    "kids/34": [
+     "mood",
+     "short"
+    ],
+    "kids/35": [
+     "mood"
+    ],
+    "textures/51": [
+     "mood"
+    ],
+    "textures/54": [
+     "mood"
+    ],
+    "textures/55": [
+     "short"
+    ],
+    "textures/60": [
+     "repeat",
+     "short"
+    ]
+   },
+   "D5": {
+    "florals/10": [
+     "t_untrue"
+    ],
+    "florals/3": [
+     "t_untrue"
+    ],
+    "florals/7": [
+     "t_broad"
+    ],
+    "geometric/18": [
+     "t_use"
+    ],
+    "holiday/43": [
+     "t_theme"
+    ],
+    "kids/29": [
+     "t_theme"
+    ]
+   },
+   "D6": {
+    "florals/10": [
+     "d_untrue",
+     "d_vague"
+    ],
+    "florals/2": [
+     "d_untrue"
+    ]
+   }
+  },
+  "tagger_2_v8_fal-google-gemini-3.8-flash_20261220-155711": {
+   "D1": {
+    "accent": [
+     "accent wall",
+     "nursery accent wall"
+    ],
+    "made": [
+     "retro illustration",
+     "shaded",
+     "flat illustration"
+    ],
+    "unsearched": [
+     "tonal shading",
+     "rectilinear motif",
+     "quadrants",
+     "hard edge",
+     "shapes",
+     "marks",
+     "straps",
+     "turing",
+     "detailed",
+     "clean lines"
+    ],
+    "untrue": [
+     "grandmillennial",
+     "minimalist",
+     "memphis",
+     "halftone",
+     "block print",
+     "linocut",
+     "stamped",
+     "stone bridge",
+     "retro",
+     "foal",
+     "bamboo",
+     "arches"
+    ]
+   },
+   "D3": {
+    "florals/10": [
+     "mood"
+    ],
+    "florals/5": [
+     "mood"
+    ],
+    "florals/7": [
+     "short"
+    ],
+    "geometric/14": [
+     "mood"
+    ],
+    "geometric/16": [
+     "mood"
+    ],
+    "geometric/21": [
+     "mood"
+    ],
+    "geometric/23": [
+     "mood"
+    ],
+    "holiday/37": [
+     "short",
+     "mood"
+    ],
+    "holiday/39": [
+     "mood"
+    ],
+    "holiday/42": [
+     "mood"
+    ],
+    "holiday/43": [
+     "short"
+    ],
+    "holiday/45": [
+     "short"
+    ],
+    "holiday/48": [
+     "short"
+    ],
+    "kids/25": [
+     "mood"
+    ],
+    "kids/29": [
+     "short"
+    ],
+    "kids/32": [
+     "mood"
+    ],
+    "kids/34": [
+     "mood"
+    ],
+    "textures/49": [
+     "mood"
+    ],
+    "textures/51": [
+     "mood"
+    ],
+    "textures/60": [
+     "short"
+    ]
+   },
+   "D5": {
+    "florals/10": [
+     "t_untrue"
+    ],
+    "florals/3": [
+     "t_untrue"
+    ],
+    "geometric/20": [
+     "t_odd"
+    ],
+    "holiday/39": [
+     "t_missing"
+    ],
+    "textures/54": [
+     "t_untrue"
+    ]
+   },
+   "D6": {
+    "kids/34": [
+     "d_untrue"
+    ]
+   }
+  },
+  "tagger_2_v9_fal-google-gemini-3.8-flash_20261220-161109": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "made": [
+     "flat graphic",
+     "illustrated",
+     "flat art"
+    ],
+    "unsearched": [
+     "warm muted",
+     "etched",
+     "matte",
+     "marks",
+     "hard edge",
+     "clean lines",
+     "straps",
+     "abstract marks"
+    ],
+    "untrue": [
+     "line art",
+     "woodland",
+     "trailing vine",
+     "ditsy",
+     "concentric bands",
+     "trellis",
+     "minimalist",
+     "brown",
+     "linocut",
+     "block print",
+     "chinoiserie",
+     "mosaic",
+     "moody"
+    ]
+   },
+   "D2": {
+    "florals/12": [
+     "style_fit"
+    ]
+   },
+   "D3": {
+    "florals/10": [
+     "mood",
+     "short"
+    ],
+    "florals/2": [
+     "mood"
+    ],
+    "florals/3": [
+     "short"
+    ],
+    "florals/5": [
+     "mood",
+     "short"
+    ],
+    "florals/7": [
+     "short"
+    ],
+    "geometric/16": [
+     "product"
+    ],
+    "geometric/21": [
+     "mood"
+    ],
+    "geometric/23": [
+     "short"
+    ],
+    "holiday/39": [
+     "mood"
+    ],
+    "holiday/42": [
+     "mood"
+    ],
+    "holiday/43": [
+     "short"
+    ],
+    "holiday/45": [
+     "short"
+    ],
+    "kids/25": [
+     "mood"
+    ],
+    "kids/28": [
+     "mood"
+    ],
+    "kids/32": [
+     "mood"
+    ],
+    "kids/34": [
+     "mood"
+    ],
+    "kids/35": [
+     "mood"
+    ],
+    "textures/49": [
+     "mood"
+    ],
+    "textures/54": [
+     "repeat",
+     "mood"
+    ],
+    "textures/55": [
+     "short"
+    ],
+    "textures/60": [
+     "mood",
+     "repeat",
+     "product"
+    ]
+   },
+   "D5": {
+    "florals/10": [
+     "t_broad"
+    ],
+    "geometric/18": [
+     "t_use"
+    ],
+    "geometric/23": [
+     "t_broad"
+    ],
+    "kids/32": [
+     "t_theme"
+    ]
+   }
+  },
+  "tagger_2_v10_fal-google-gemini-3.8-flash_20261220-165425": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "unsearched": [
+     "matte",
+     "quadrants",
+     "hard edge",
+     "clean lines",
+     "printed",
+     "february fourteenth",
+     "turing"
+    ],
+    "untrue": [
+     "linework",
+     "block print",
+     "linocut",
+     "stamped",
+     "safari",
+     "blender",
+     "heifer",
+     "chinoiserie",
+     "tropical",
+     "fretwork",
+     "reeds"
+    ]
+   },
+   "D1 without a tag": {
+    "kids/28": "summary"
+   },
+   "D3": {
+    "florals/10": [
+     "mood"
+    ],
+    "florals/12": [
+     "repeat"
+    ],
+    "florals/2": [
+     "mood"
+    ],
+    "florals/5": [
+     "mood"
+    ],
+    "florals/7": [
+     "short"
+    ],
+    "geometric/14": [
+     "mood"
+    ],
+    "geometric/16": [
+     "mood"
+    ],
+    "geometric/18": [
+     "short",
+     "mood"
+    ],
+    "geometric/21": [
+     "mood",
+     "short"
+    ],
+    "holiday/37": [
+     "mood",
+     "short"
+    ],
+    "holiday/39": [
+     "short"
+    ],
+    "holiday/43": [
+     "short"
+    ],
+    "holiday/48": [
+     "short"
+    ],
+    "kids/25": [
+     "mood"
+    ],
+    "kids/29": [
+     "mood"
+    ],
+    "kids/32": [
+     "mood"
+    ],
+    "kids/34": [
+     "mood"
+    ],
+    "kids/35": [
+     "short",
+     "mood"
+    ],
+    "textures/49": [
+     "mood",
+     "repeat",
+     "short"
+    ],
+    "textures/54": [
+     "mood"
+    ],
+    "textures/55": [
+     "repeat"
+    ],
+    "textures/57": [
+     "mood",
+     "short"
+    ],
+    "textures/60": [
+     "repeat",
+     "short"
+    ]
+   },
+   "D5": {
+    "florals/3": [
+     "t_untrue"
+    ],
+    "geometric/16": [
+     "t_untrue"
+    ],
+    "geometric/18": [
+     "t_odd",
+     "t_use"
+    ],
+    "holiday/39": [
+     "t_theme"
+    ],
+    "kids/29": [
+     "t_theme"
+    ],
+    "kids/32": [
+     "t_theme"
+    ]
+   },
+   "D6": {
+    "kids/28": [
+     "d_untrue"
+    ]
+   }
+  },
+  "tagger_2_v11_fal-google-gemini-3.8-flash_20261220-171215": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "made": [
+     "flat graphic",
+     "printed texture"
+    ],
+    "unsearched": [
+     "quadrants",
+     "hard edge",
+     "flat fill",
+     "flat color",
+     "crisp edges",
+     "illustrated",
+     "graphic",
+     "clean lines",
+     "fauna",
+     "straps",
+     "turing"
+    ],
+    "untrue": [
+     "peacock feather",
+     "trellis",
+     "grandmillennial",
+     "optical",
+     "cottagecore",
+     "chinoiserie"
+    ]
+   },
+   "D3": {
+    "florals/10": [
+     "mood"
+    ],
+    "florals/2": [
+     "mood"
+    ],
+    "florals/7": [
+     "short"
+    ],
+    "geometric/14": [
+     "mood"
+    ],
+    "geometric/16": [
+     "mood"
+    ],
+    "geometric/20": [
+     "mood",
+     "short"
+    ],
+    "holiday/39": [
+     "mood",
+     "short"
+    ],
+    "holiday/43": [
+     "short"
+    ],
+    "holiday/45": [
+     "short"
+    ],
+    "kids/28": [
+     "mood"
+    ],
+    "kids/32": [
+     "mood"
+    ],
+    "kids/34": [
+     "mood",
+     "short"
+    ],
+    "kids/35": [
+     "short",
+     "mood"
+    ],
+    "textures/49": [
+     "mood"
+    ],
+    "textures/55": [
+     "short"
+    ]
+   },
+   "D5": {
+    "geometric/16": [
+     "t_untrue"
+    ],
+    "geometric/18": [
+     "t_odd",
+     "t_use"
+    ],
+    "kids/29": [
+     "t_theme"
+    ]
+   },
+   "D6": {
+    "kids/34": [
+     "d_untrue"
+    ],
+    "textures/54": [
+     "d_untrue"
+    ]
+   }
+  },
+  "tagger_2_v12_fal-google-gemini-3.8-flash_20261220-181200": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "made": [
+     "drop shadow",
+     "illustrative",
+     "illustrated",
+     "flat illustration",
+     "printed texture"
+    ],
+    "unsearched": [
+     "matte",
+     "clean lines",
+     "micro mini",
+     "shapes",
+     "hard edge",
+     "tea",
+     "marks",
+     "shaded",
+     "trompe loeil",
+     "crosshatch"
+    ],
+    "untrue": [
+     "vine toss",
+     "trailing vine",
+     "ditsy",
+     "grandmillennial",
+     "trellis",
+     "chinoiserie",
+     "rustic",
+     "watercolor",
+     "cream",
+     "textured",
+     "pencil sketch",
+     "graphic"
+    ]
+   },
+   "D3": {
+    "florals/10": [
+     "short"
+    ],
+    "florals/5": [
+     "mood"
+    ],
+    "geometric/16": [
+     "short"
+    ],
+    "geometric/20": [
+     "repeat",
+     "short"
+    ],
+    "geometric/21": [
+     "mood"
+    ],
+    "geometric/23": [
+     "short"
+    ],
+    "holiday/37": [
+     "short"
+    ],
+    "holiday/39": [
+     "short"
+    ],
+    "holiday/45": [
+     "short"
+    ],
+    "kids/25": [
+     "short",
+     "mood"
+    ],
+    "kids/28": [
+     "product"
+    ],
+    "kids/29": [
+     "mood",
+     "short"
+    ],
+    "kids/32": [
+     "short"
+    ],
+    "kids/35": [
+     "short"
+    ],
+    "textures/57": [
+     "mood"
+    ],
+    "textures/60": [
+     "mood"
+    ]
+   },
+   "D5": {
+    "florals/3": [
+     "t_untrue"
+    ],
+    "florals/5": [
+     "t_theme"
+    ],
+    "holiday/39": [
+     "t_theme"
+    ],
+    "kids/29": [
+     "t_theme"
+    ],
+    "kids/32": [
+     "t_odd",
+     "t_theme"
+    ]
+   },
+   "D6": {
+    "holiday/43": [
+     "d_vague"
+    ]
+   }
+  },
+  "tagger_2_v13_fal-google-gemini-3.8-flash_20261220-182730": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "made": [
+     "illustrative",
+     "illustrated"
+    ],
+    "unsearched": [
+     "quadrants",
+     "hard edge",
+     "soft shading",
+     "shapes",
+     "intaglio",
+     "outdoor",
+     "craft projects",
+     "crafts",
+     "shading",
+     "soft",
+     "tessellation",
+     "spaced"
+    ],
+    "untrue": [
+     "greenery",
+     "engraved lines",
+     "trailing vine",
+     "medallion",
+     "trailing",
+     "lattice",
+     "crosshatch",
+     "barn owl",
+     "retro",
+     "bold line",
+     "mosaic",
+     "crackle"
+    ]
+   },
+   "D3": {
+    "florals/10": [
+     "mood",
+     "short"
+    ],
+    "florals/2": [
+     "mood"
+    ],
+    "florals/5": [
+     "mood"
+    ],
+    "geometric/14": [
+     "mood"
+    ],
+    "geometric/20": [
+     "repeat"
+    ],
+    "holiday/39": [
+     "mood"
+    ],
+    "holiday/45": [
+     "short"
+    ],
+    "kids/25": [
+     "mood",
+     "short"
+    ],
+    "kids/32": [
+     "mood"
+    ],
+    "kids/34": [
+     "mood"
+    ],
+    "kids/35": [
+     "short"
+    ],
+    "textures/51": [
+     "mood"
+    ],
+    "textures/54": [
+     "mood"
+    ],
+    "textures/60": [
+     "product"
+    ]
+   },
+   "D5": {
+    "florals/10": [
+     "t_untrue"
+    ],
+    "florals/3": [
+     "t_untrue"
+    ],
+    "geometric/14": [
+     "t_theme"
+    ],
+    "geometric/16": [
+     "t_untrue"
+    ],
+    "geometric/18": [
+     "t_odd"
+    ],
+    "holiday/43": [
+     "t_theme"
+    ],
+    "kids/29": [
+     "t_theme"
+    ],
+    "kids/32": [
+     "t_theme",
+     "t_odd"
+    ]
+   },
+   "D6": {
+    "geometric/14": [
+     "d_vague"
+    ],
+    "kids/28": [
+     "d_untrue"
+    ]
+   }
+  },
+  "tagger_2_v11_fal-google-gemini-3.8-flash_20261220-183659": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "made": [
+     "illustrated",
+     "illustrative",
+     "carved",
+     "photorealistic"
+    ],
+    "unsearched": [
+     "bloom",
+     "quadrants",
+     "hard edge",
+     "shapes",
+     "sewing",
+     "clean lines",
+     "matte",
+     "textured effect",
+     "wash",
+     "brushwork",
+     "tea",
+     "rich",
+     "detailed",
+     "marks",
+     "flora",
+     "cultural",
+     "naturalist",
+     "interlocking pathway",
+     "flat color"
+    ],
+    "untrue": [
+     "rustic",
+     "trellis",
+     "lattice",
+     "chinoiserie",
+     "crescents",
+     "line art",
+     "ditsy",
+     "crosshatch",
+     "madras",
+     "block print",
+     "stamp",
+     "textured",
+     "americana",
+     "safari",
+     "reeds",
+     "bamboo",
+     "cobra",
+     "art deco"
+    ]
+   },
+   "D3": {
+    "florals/10": [
+     "mood"
+    ],
+    "florals/2": [
+     "mood"
+    ],
+    "florals/5": [
+     "mood"
+    ],
+    "geometric/14": [
+     "product",
+     "short"
+    ],
+    "geometric/21": [
+     "mood"
+    ],
+    "geometric/23": [
+     "mood"
+    ],
+    "holiday/37": [
+     "mood"
+    ],
+    "holiday/39": [
+     "mood"
+    ],
+    "holiday/48": [
+     "short"
+    ],
+    "kids/25": [
+     "mood"
+    ],
+    "kids/28": [
+     "mood"
+    ],
+    "kids/32": [
+     "mood"
+    ],
+    "kids/34": [
+     "mood"
+    ],
+    "textures/49": [
+     "mood"
+    ],
+    "textures/51": [
+     "mood"
+    ],
+    "textures/54": [
+     "mood"
+    ],
+    "textures/55": [
+     "short"
+    ],
+    "textures/60": [
+     "mood",
+     "repeat",
+     "short"
+    ]
+   },
+   "D5": {
+    "florals/3": [
+     "t_untrue"
+    ],
+    "geometric/18": [
+     "t_odd"
+    ],
+    "geometric/23": [
+     "t_odd"
+    ]
+   },
+   "D6": {
+    "geometric/14": [
+     "d_vague"
+    ]
+   }
+  },
+  "tagger_2_v14_fal-google-gemini-3.8-flash_20261220-185146": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "layout": [
+     "repeating"
+    ],
+    "made": [
+     "illustrated",
+     "illustrative"
+    ],
+    "unsearched": [
+     "muted",
+     "matte",
+     "nested borders",
+     "concentric figures",
+     "abstract forms",
+     "lozenge",
+     "flat wash",
+     "hatch"
+    ],
+    "untrue": [
+     "gothic",
+     "ditsy",
+     "botanical",
+     "fountain",
+     "trellis",
+     "minimalist",
+     "diamond",
+     "rustic",
+     "pencil sketch",
+     "crosshatch",
+     "stamp",
+     "textured",
+     "blender",
+     "bamboo",
+     "chinoiserie",
+     "mosaic",
+     "watercolor",
+     "tan"
+    ]
+   },
+   "D3": {
+    "florals/10": [
+     "short",
+     "mood"
+    ],
+    "florals/12": [
+     "mood"
+    ],
+    "florals/2": [
+     "short"
+    ],
+    "florals/3": [
+     "short"
+    ],
+    "florals/5": [
+     "mood"
+    ],
+    "florals/7": [
+     "short"
+    ],
+    "holiday/37": [
+     "short"
+    ],
+    "holiday/42": [
+     "short",
+     "mood"
+    ],
+    "holiday/45": [
+     "short"
+    ],
+    "holiday/48": [
+     "short",
+     "mood"
+    ],
+    "kids/25": [
+     "mood"
+    ],
+    "kids/32": [
+     "short"
+    ],
+    "kids/34": [
+     "mood"
+    ],
+    "textures/49": [
+     "short"
+    ],
+    "textures/51": [
+     "repeat",
+     "mood"
+    ],
+    "textures/54": [
+     "mood"
+    ],
+    "textures/60": [
+     "product",
+     "short",
+     "mood"
+    ]
+   },
+   "D5": {
+    "florals/3": [
+     "t_untrue"
+    ],
+    "geometric/18": [
+     "t_odd"
+    ],
+    "holiday/39": [
+     "t_theme"
+    ],
+    "kids/29": [
+     "t_theme"
+    ],
+    "kids/32": [
+     "t_theme",
+     "t_broad"
+    ]
+   }
+  },
+  "tagger_2_v14_fal-google-gemini-3.8-flash_20261220-191221": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "made": [
+     "illustrated",
+     "digital painting"
+    ],
+    "unsearched": [
+     "drop shadow",
+     "layered relief",
+     "soft wash",
+     "boxes",
+     "crafting",
+     "hatch",
+     "craft",
+     "cool undertone",
+     "soft shading",
+     "flat color"
+    ],
+    "untrue": [
+     "lattice",
+     "chinoiserie",
+     "trellis",
+     "ditsy",
+     "space age",
+     "pop art",
+     "eclectic",
+     "pencil sketch",
+     "crosshatch",
+     "linocut",
+     "faux block print",
+     "textured",
+     "mosaic",
+     "block print",
+     "safari"
+    ]
+   },
+   "D3": {
+    "florals/10": [
+     "short"
+    ],
+    "geometric/16": [
+     "repeat"
+    ],
+    "geometric/18": [
+     "short"
+    ],
+    "geometric/20": [
+     "repeat",
+     "short"
+    ],
+    "geometric/21": [
+     "mood"
+    ],
+    "holiday/45": [
+     "short"
+    ],
+    "kids/32": [
+     "short"
+    ],
+    "textures/51": [
+     "mood"
+    ],
+    "textures/60": [
+     "product",
+     "repeat",
+     "short"
+    ]
+   },
+   "D5": {
+    "florals/2": [
+     "t_untrue"
+    ],
+    "florals/3": [
+     "t_untrue"
+    ],
+    "florals/7": [
+     "t_broad"
+    ],
+    "geometric/16": [
+     "t_untrue"
+    ],
+    "geometric/18": [
+     "t_odd",
+     "t_theme"
+    ],
+    "kids/32": [
+     "t_theme"
+    ]
+   },
+   "D6": {
+    "florals/10": [
+     "d_untrue",
+     "d_vague"
+    ],
+    "geometric/21": [
+     "d_vague"
+    ]
+   }
+  },
+  "tagger_2_v14_fal-google-gemini-3.8-flash_20261220-191655": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "made": [],
+    "unsearched": [
+     "nested squares",
+     "atelier",
+     "exhibition",
+     "nested frames",
+     "vintage revival",
+     "interlocking grid",
+     "clean lines",
+     "sewing",
+     "commercial art",
+     "fiber",
+     "marks",
+     "craft",
+     "graphic",
+     "flat color"
+    ],
+    "untrue": [
+     "filigree",
+     "chinoiserie",
+     "crescents",
+     "space age",
+     "rustic",
+     "line art",
+     "crosshatch",
+     "block print",
+     "linocut",
+     "stamped",
+     "safari"
+    ]
+   },
+   "D3": {
+    "florals/2": [
+     "mood"
+    ],
+    "florals/5": [
+     "short"
+    ],
+    "geometric/16": [
+     "repeat"
+    ],
+    "geometric/21": [
+     "mood"
+    ],
+    "geometric/23": [
+     "mood"
+    ],
+    "holiday/37": [
+     "product",
+     "short"
+    ],
+    "holiday/42": [
+     "short"
+    ],
+    "holiday/43": [
+     "repeat",
+     "short"
+    ],
+    "holiday/45": [
+     "short"
+    ],
+    "holiday/48": [
+     "short"
+    ],
+    "kids/25": [
+     "mood"
+    ],
+    "kids/32": [
+     "short"
+    ],
+    "textures/49": [
+     "mood"
+    ],
+    "textures/55": [
+     "short"
+    ],
+    "textures/57": [
+     "short"
+    ],
+    "textures/60": [
+     "repeat"
+    ]
+   },
+   "D5": {
+    "florals/3": [
+     "t_untrue"
+    ],
+    "geometric/16": [
+     "t_untrue"
+    ],
+    "holiday/39": [
+     "t_theme"
+    ],
+    "kids/29": [
+     "t_theme"
+    ],
+    "kids/32": [
+     "t_theme"
+    ],
+    "textures/54": [
+     "t_theme"
+    ]
+   },
+   "D6": {}
+  },
+  "tagger_2_v15_fal-google-gemini-3.8-flash_20261220-203652": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "made": [
+     "ink illustration"
+    ],
+    "unsearched": [
+     "contour drawing",
+     "hard edge",
+     "crisp lines",
+     "flat color",
+     "trompe loeil",
+     "quadrant",
+     "spokes",
+     "crests",
+     "muted tone",
+     "craft",
+     "crafting",
+     "neck bow",
+     "criss cross",
+     "tessellation",
+     "diamond geometric",
+     "bars"
+    ],
+    "untrue": [
+     "lattice",
+     "chinoiserie",
+     "trellis",
+     "muted",
+     "danish pastel",
+     "futurism",
+     "op art",
+     "space age",
+     "pop art",
+     "americana",
+     "folk",
+     "retro modern",
+     "crosshatch",
+     "clean line art",
+     "blender",
+     "mosaic",
+     "art deco"
+    ]
+   },
+   "D2": {
+    "textures/51": [
+     "style_fit"
+    ]
+   },
+   "D3": {
+    "florals/10": [
+     "mood"
+    ],
+    "geometric/14": [
+     "short"
+    ],
+    "geometric/16": [
+     "short"
+    ],
+    "geometric/18": [
+     "short"
+    ],
+    "geometric/23": [
+     "mood"
+    ],
+    "holiday/37": [
+     "mood",
+     "short"
+    ],
+    "holiday/45": [
+     "short"
+    ],
+    "holiday/48": [
+     "short",
+     "product"
+    ],
+    "kids/25": [
+     "mood"
+    ],
+    "kids/34": [
+     "short"
+    ],
+    "kids/35": [
+     "repeat"
+    ],
+    "textures/49": [
+     "mood"
+    ],
+    "textures/57": [
+     "short"
+    ],
+    "textures/60": [
+     "repeat"
+    ]
+   },
+   "D5": {
+    "florals/3": [
+     "t_untrue"
+    ],
+    "geometric/14": [
+     "t_theme"
+    ],
+    "geometric/18": [
+     "t_broad",
+     "t_odd"
+    ],
+    "kids/29": [
+     "t_theme"
+    ]
+   },
+   "D6": {}
+  },
+  "tagger_2_v16_fal-google-gemini-3.8-flash_20261220-205327": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "unsearched": [
+     "marks",
+     "six sided polygons",
+     "linear elements",
+     "interlocking grid",
+     "flat color",
+     "crafts",
+     "overlapping bands",
+     "intersecting lines",
+     "warm undertone",
+     "trompe loeil",
+     "clean lines"
+    ],
+    "untrue": [
+     "medallion",
+     "muted",
+     "lattice",
+     "trellis",
+     "space age",
+     "op art",
+     "minimalist",
+     "transitional",
+     "creepy",
+     "victorian",
+     "gourd",
+     "crosshatching",
+     "retro",
+     "bamboo",
+     "viper",
+     "gothic",
+     "graphic"
+    ]
+   },
+   "D3": {
+    "florals/5": [
+     "short"
+    ],
+    "florals/7": [
+     "short"
+    ],
+    "geometric/21": [
+     "mood"
+    ],
+    "holiday/37": [
+     "short"
+    ],
+    "holiday/39": [
+     "mood"
+    ],
+    "holiday/48": [
+     "short"
+    ],
+    "kids/29": [
+     "short"
+    ],
+    "kids/32": [
+     "mood"
+    ],
+    "kids/34": [
+     "short"
+    ],
+    "textures/49": [
+     "mood"
+    ],
+    "textures/54": [
+     "repeat",
+     "mood"
+    ],
+    "textures/55": [
+     "short"
+    ],
+    "textures/57": [
+     "short"
+    ],
+    "textures/60": [
+     "repeat",
+     "mood"
+    ]
+   },
+   "D5": {
+    "florals/10": [
+     "t_odd"
+    ],
+    "florals/3": [
+     "t_untrue"
+    ],
+    "kids/29": [
+     "t_theme"
+    ],
+    "kids/32": [
+     "t_broad",
+     "t_theme"
+    ],
+    "textures/54": [
+     "t_odd"
+    ]
+   },
+   "D6": {}
+  },
+  "tagger_2_v17_fal-google-gemini-3.8-flash_20261220-211452": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "unsearched": [
+     "ink illustration",
+     "petals",
+     "blooms",
+     "linear shapes",
+     "quadrants",
+     "hard edge",
+     "flat color",
+     "vintage revival",
+     "clean lines",
+     "shapes",
+     "intersecting bands",
+     "lines",
+     "interlocking straps",
+     "fibers",
+     "tessellation",
+     "trompe loeil",
+     "shading",
+     "creature",
+     "deep tone",
+     "rich"
+    ],
+    "untrue": [
+     "ditsy",
+     "bohemian",
+     "trellis",
+     "lattice",
+     "space age",
+     "gothic",
+     "crosshatch",
+     "textured",
+     "cottagecore",
+     "heifer",
+     "chinoiserie",
+     "mosaic"
+    ]
+   },
+   "D3": {
+    "florals/12": [
+     "short"
+    ],
+    "florals/2": [
+     "short"
+    ],
+    "geometric/14": [
+     "short"
+    ],
+    "geometric/18": [
+     "short"
+    ],
+    "geometric/20": [
+     "short"
+    ],
+    "holiday/37": [
+     "short"
+    ],
+    "holiday/45": [
+     "short"
+    ],
+    "holiday/48": [
+     "short"
+    ],
+    "kids/29": [
+     "short"
+    ],
+    "kids/32": [
+     "short"
+    ],
+    "textures/49": [
+     "mood",
+     "short"
+    ],
+    "textures/51": [
+     "mood",
+     "short"
+    ],
+    "textures/54": [
+     "short"
+    ],
+    "textures/57": [
+     "repeat"
+    ]
+   },
+   "D5": {
+    "florals/10": [
+     "t_untrue",
+     "t_accent"
+    ],
+    "florals/2": [
+     "t_odd"
+    ],
+    "florals/3": [
+     "t_untrue",
+     "t_missing"
+    ],
+    "geometric/21": [
+     "t_untrue"
+    ],
+    "holiday/39": [
+     "t_missing"
+    ],
+    "holiday/43": [
+     "t_theme"
+    ],
+    "holiday/48": [
+     "t_use"
+    ]
+   },
+   "D6": {}
+  },
+  "tagger_2_v18_fal-google-gemini-3.8-flash_20261220-213646": {
+   "D1": {
+    "unsearched": [
+     "bloom",
+     "petals",
+     "ornament",
+     "botany",
+     "clean lines",
+     "stipple",
+     "neck bow",
+     "courtship",
+     "wildlife",
+     "pebble dots",
+     "markings",
+     "sewing project"
+    ],
+    "untrue": [
+     "ditsy",
+     "grandmillennial",
+     "leaves",
+     "space age",
+     "trellis",
+     "interlocking",
+     "occult",
+     "cottagecore",
+     "safari"
+    ]
+   },
+   "D3": {
+    "florals/2": [
+     "short"
+    ],
+    "florals/3": [
+     "short"
+    ],
+    "florals/7": [
+     "short"
+    ],
+    "geometric/20": [
+     "short"
+    ],
+    "geometric/21": [
+     "short"
+    ],
+    "holiday/37": [
+     "short"
+    ],
+    "holiday/45": [
+     "short"
+    ],
+    "holiday/48": [
+     "short"
+    ],
+    "kids/28": [
+     "short"
+    ],
+    "kids/32": [
+     "short"
+    ],
+    "kids/34": [
+     "short"
+    ],
+    "kids/35": [
+     "short"
+    ],
+    "textures/49": [
+     "short"
+    ],
+    "textures/51": [
+     "short"
+    ],
+    "textures/60": [
+     "mood",
+     "repeat"
+    ]
+   },
+   "D5": {
+    "florals/3": [
+     "t_untrue"
+    ],
+    "geometric/16": [
+     "t_untrue"
+    ],
+    "textures/55": [
+     "t_accent"
+    ]
+   },
+   "D6": {
+    "geometric/14": [
+     "d_vague"
+    ],
+    "textures/51": [
+     "d_untrue"
+    ]
+   }
+  },
+  "tagger_2_v19_fal-google-gemini-3.8-flash_20261220-220342": {
+   "D1": {
+    "accent": [
+     "accent wall"
+    ],
+    "unsearched": [
+     "period drama",
+     "treillage",
+     "matte finish",
+     "quadrants",
+     "warm undertone",
+     "rhombus accents",
+     "frock",
+     "fiber",
+     "slubby"
+    ],
+    "untrue": [
+     "ditsy floral",
+     "trellis",
+     "lattice",
+     "ogee",
+     "chinoiserie",
+     "interlock",
+     "space age",
+     "art deco",
+     "white",
+     "ditsy",
+     "brown",
+     "block print",
+     "cottagecore",
+     "diamond grid"
+    ]
+   },
+   "D3": {
+    "florals/10": [
+     "short"
+    ],
+    "florals/2": [
+     "short"
+    ],
+    "florals/5": [
+     "repeat"
+    ],
+    "florals/7": [
+     "short"
+    ],
+    "geometric/14": [
+     "mood"
+    ],
+    "geometric/16": [
+     "product",
+     "short"
+    ],
+    "geometric/18": [
+     "short"
+    ],
+    "geometric/20": [
+     "short",
+     "mood"
+    ],
+    "geometric/21": [
+     "repeat",
+     "short"
+    ],
+    "geometric/23": [
+     "repeat"
+    ],
+    "holiday/39": [
+     "mood"
+    ],
+    "holiday/43": [
+     "short"
+    ],
+    "holiday/45": [
+     "short"
+    ],
+    "holiday/48": [
+     "short"
+    ],
+    "kids/25": [
+     "short"
+    ],
+    "kids/32": [
+     "short"
+    ],
+    "kids/34": [
+     "short"
+    ],
+    "textures/49": [
+     "mood",
+     "short"
+    ],
+    "textures/51": [
+     "short",
+     "mood"
+    ],
+    "textures/60": [
+     "repeat",
+     "product"
+    ]
+   },
+   "D5": {
+    "florals/12": [
+     "t_broad"
+    ],
+    "florals/3": [
+     "t_untrue",
+     "t_odd"
+    ]
+   },
+   "D6": {
+    "florals/5": [
+     "d_vague"
+    ]
+   }
+  }
+ },
+ "aims": {
+  "tagger_2_v4_fal-google-gemini-3.8-flash_20261220-133849": {
+   "causes": [
+    "made",
+    "layout"
+   ],
+   "categories": [
+    "pattern",
+    "technique"
+   ],
+   "watch": [
+    "D1",
+    "D3"
+   ],
+   "tried": "fix pattern & technique (file words and “allover”)",
+   "method": "context (say what each one means)"
+  },
+  "tagger_2_v5_fal-google-gemini-3.8-flash_20261220-143220": {
+   "causes": [
+    "untrue",
+    "unsearched"
+   ],
+   "categories": [
+    "pattern",
+    "technique"
+   ],
+   "watch": [
+    "D1",
+    "D3"
+   ],
+   "tried": "fix pattern & technique (untrue and vague words)",
+   "method": "contradiction audit (no more “about 5 tags”)"
+  },
+  "tagger_2_v6_fal-google-gemini-3.8-flash_20261220-150405": {
+   "causes": [
+    "accent",
+    "untrue",
+    "t_accent"
+   ],
+   "categories": [
+    "use",
+    "style"
+   ],
+   "watch": [
+    "D1",
+    "D3",
+    "D5"
+   ],
+   "words": [
+    "accent wall",
+    "powder room",
+    "quilt",
+    "blender",
+    "traditional",
+    "rustic"
+   ],
+   "tried": "fix use & style (default words)",
+   "method": "context (say what use means, choose from the design)"
+  },
+  "tagger_2_v7_fal-google-gemini-3.8-flash_20261220-153831": {
+   "causes": [
+    "unsearched"
+   ],
+   "categories": [
+    "subject"
+   ],
+   "watch": [
+    "D1",
+    "D3"
+   ],
+   "words": [
+    "shapes"
+   ],
+   "tried": "fix subject (vague words that fill up to 5)",
+   "method": "contradiction audit (about 5 is a guide, not a quota)"
+  },
+  "tagger_2_v8_fal-google-gemini-3.8-flash_20261220-155711": {
+   "causes": [
+    "unsearched"
+   ],
+   "categories": [
+    "subject"
+   ],
+   "watch": [
+    "D1",
+    "D3"
+   ],
+   "words": [
+    "shapes"
+   ],
+   "tried": "fix subject (a general word handed out)",
+   "method": "a rule with its reason (no example words)"
+  },
+  "tagger_2_v9_fal-google-gemini-3.8-flash_20261220-161109": {
+   "causes": [
+    "untrue"
+   ],
+   "categories": [
+    "subject",
+    "theme",
+    "style",
+    "pattern",
+    "mood",
+    "technique",
+    "use",
+    "color"
+   ],
+   "watch": [
+    "D1",
+    "D3"
+   ],
+   "tried": "fix every category (guessed, untrue words)",
+   "method": "a rule with its reason (no more specific than the design shows)",
+   "taken_out": "it didn't help, v10 starts from v8"
+  },
+  "tagger_2_v10_fal-google-gemini-3.8-flash_20261220-165425": {
+   "causes": [
+    "untrue"
+   ],
+   "categories": [
+    "subject",
+    "theme",
+    "style",
+    "pattern",
+    "mood",
+    "technique",
+    "use",
+    "color"
+   ],
+   "watch": [
+    "D1",
+    "D3"
+   ],
+   "tried": "fix every category (guessed, untrue words)",
+   "method": "self-check (each tag against the design summary)",
+   "base": "tagger_2_v8_fal-google-gemini-3.8-flash_20261220-155711"
+  },
+  "tagger_2_v11_fal-google-gemini-3.8-flash_20261220-171215": {
+   "causes": [
+    "mood"
+   ],
+   "categories": [
+    "mood"
+   ],
+   "watch": [
+    "D1",
+    "D3"
+   ],
+   "tried": "fix mood (moods that mean the same)",
+   "method": "contradiction audit (about 5 is a guide, not a quota; no mood examples)"
+  },
+  "tagger_2_v12_fal-google-gemini-3.8-flash_20261220-181200": {
+   "causes": [
+    "mood"
+   ],
+   "categories": [
+    "mood"
+   ],
+   "watch": [
+    "D1",
+    "D3"
+   ],
+   "tried": "fix mood (moods that mean the same)",
+   "method": "few-shot examples (when two moods are the same feeling)",
+   "taken_out": "v13 starts from v11"
+  },
+  "tagger_2_v13_fal-google-gemini-3.8-flash_20261220-182730": {
+   "causes": [
+    "short"
+   ],
+   "categories": [
+    "pattern",
+    "subject"
+   ],
+   "watch": [
+    "D1",
+    "D3"
+   ],
+   "base": "tagger_2_v11_fal-google-gemini-3.8-flash_20261220-171215",
+   "tried": "fix pattern & subject (too few tags)",
+   "method": "contradiction audit (no guesses, but the plain true words before stopping short)"
+  },
+  "tagger_2_v11_fal-google-gemini-3.8-flash_20261220-183659": {
+   "causes": [],
+   "categories": [
+    "subject",
+    "pattern",
+    "technique",
+    "style",
+    "mood",
+    "theme",
+    "color",
+    "use"
+   ],
+   "watch": [
+    "D1",
+    "D3",
+    "D5",
+    "D6"
+   ],
+   "base": "tagger_2_v11_fal-google-gemini-3.8-flash_20261220-171215",
+   "tried": "run v11 again, unchanged",
+   "method": "none: the same prompt and schema, to see how much a run changes by chance"
+  },
+  "tagger_2_v14_fal-google-gemini-3.8-flash_20261220-185146": {
+   "causes": [
+    "mood"
+   ],
+   "categories": [
+    "mood"
+   ],
+   "watch": [
+    "D1",
+    "D3"
+   ],
+   "base": "tagger_2_v13_fal-google-gemini-3.8-flash_20261220-182730",
+   "tried": "fix mood (moods that mean the same), on top of v13",
+   "method": "few-shot examples (when two moods are the same feeling), v12's block back"
+  },
+  "tagger_2_v14_fal-google-gemini-3.8-flash_20261220-191221": {
+   "causes": [],
+   "categories": [
+    "subject",
+    "pattern",
+    "technique",
+    "style",
+    "mood",
+    "theme",
+    "color",
+    "use"
+   ],
+   "watch": [
+    "D1",
+    "D3",
+    "D5",
+    "D6"
+   ],
+   "base": "tagger_2_v14_fal-google-gemini-3.8-flash_20261220-185146",
+   "verdict": "Temperature 0.7 to 0.2",
+   "tried": "lower the tagger's temperature, 0.7 to 0.2",
+   "method": "none: a setting, not a prompt change (v14 unchanged)"
+  },
+  "tagger_2_v14_fal-google-gemini-3.8-flash_20261220-191655": {
+   "causes": [],
+   "categories": [
+    "subject",
+    "pattern",
+    "technique",
+    "style",
+    "mood",
+    "theme",
+    "color",
+    "use"
+   ],
+   "watch": [
+    "D1",
+    "D3",
+    "D5",
+    "D6"
+   ],
+   "base": "tagger_2_v14_fal-google-gemini-3.8-flash_20261220-191221",
+   "tried": "run v14 at 0.2 again, unchanged",
+   "method": "none: the same prompt, schema and temperature, to see how much a run changes by chance"
+  },
+  "tagger_2_v15_fal-google-gemini-3.8-flash_20261220-203652": {
+   "causes": [
+    "unsearched",
+    "made"
+   ],
+   "categories": [
+    "technique"
+   ],
+   "watch": [
+    "D1",
+    "D3"
+   ],
+   "base": "tagger_2_v14_fal-google-gemini-3.8-flash_20261220-191655",
+   "tried": "fix technique (words buyers never search: edges, finish, illustrated)",
+   "method": "contradiction audit, plus a rule with its reason (only distinctive features buyers look for)"
+  },
+  "tagger_2_v16_fal-google-gemini-3.8-flash_20261220-205327": {
+   "causes": [
+    "unsearched",
+    "made"
+   ],
+   "categories": [
+    "technique"
+   ],
+   "watch": [
+    "D1",
+    "D3"
+   ],
+   "base": "tagger_2_v15_fal-google-gemini-3.8-flash_20261220-203652",
+   "tried": "fix technique (made-up phrases for crisp art)",
+   "method": "contradiction audit: crisp art gets clean lines and graphic; every true distinctive word"
+  },
+  "tagger_2_v17_fal-google-gemini-3.8-flash_20261220-211452": {
+   "causes": [
+    "mood",
+    "accent",
+    "t_theme"
+   ],
+   "categories": [
+    "mood",
+    "use"
+   ],
+   "watch": [
+    "D1",
+    "D3",
+    "D5"
+   ],
+   "base": "tagger_2_v16_fal-google-gemini-3.8-flash_20261220-205327",
+   "tried": "fix mood, use & title (moods that mean the same, accent wall on quiet designs, title should name the theme)",
+   "method": "contradiction audit: mood about 3; accent wall only with a reason; title names what equal subjects share"
+  },
+  "tagger_2_v18_fal-google-gemini-3.8-flash_20261220-213646": {
+   "causes": [
+    "unsearched",
+    "t_untrue",
+    "t_theme",
+    "t_missing",
+    "t_accent",
+    "t_odd"
+   ],
+   "categories": [
+    "subject",
+    "pattern",
+    "technique",
+    "style",
+    "theme",
+    "mood",
+    "use",
+    "color"
+   ],
+   "watch": [
+    "D1",
+    "D3",
+    "D5",
+    "D6"
+   ],
+   "base": "tagger_2_v17_fal-google-gemini-3.8-flash_20261220-211452",
+   "words": [
+    "ditsy"
+   ],
+   "tried": "add the judge's rules (title subjects, the right kind, vague words, Accent Wall and odd words in titles)",
+   "method": "rules with their reasons, from a contradiction audit against the rubric"
+  },
+  "tagger_2_v19_fal-google-gemini-3.8-flash_20261220-220342": {
+   "causes": [
+    "untrue"
+   ],
+   "categories": [
+    "style",
+    "theme",
+    "use"
+   ],
+   "watch": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+   ],
+   "base": "tagger_2_v18_fal-google-gemini-3.8-flash_20261220-213646",
+   "tried": "fix style, theme & use (words chosen for the buyer, not the design)",
+   "method": "contradiction audit: the audience steers title and tags only among words true of the design"
+  }
+ }
+}
